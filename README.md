@@ -96,3 +96,5 @@ Tujuh judul tambahan berisi rute utama, checklist tindakan dan tautan bacaan. Ke
 - Referensi kalender [P3R](https://www.powerpyx.com/persona-3-reload-100-walkthrough/), [P4G](https://steamcommunity.com/sharedfiles/filedetails/?id=2314361996), [Metaphor](https://www.powerpyx.com/metaphor-refantazio-100-walkthrough/). Rujukan sidang, investigasi, dan [Zero Escape](https://www.thonky.com/zero-escape/) juga tercantum di bawah tiap panduan.
 
 
+#   G u i d e G a m e  
+ 
