@@ -5,7 +5,7 @@ Panduan game dalam bahasa Indonesia dan Inggris. Halaman pembaca memakai React, 
 ## Buka web di komputer ini
 
 - [Panduan pemain](http://127.0.0.1:5173/) memuat kalender Persona 5 Royal dan 14 kasus Phoenix Wright.
-- [Panel Filament](http://127.0.0.1:8000/admin/guides) menyediakan pencarian, filter, dan form sunting untuk 758 entri per bahasa. Pilih filter Bahasa untuk menyunting ID atau EN. Suntingan pada satu bahasa tidak menimpa versi lainnya. Di komputer yang sudah disiapkan, kredensial awal tersimpan di `.runtime/admin.txt`. Ubah kata sandi lewat menu profil dan simpan kata sandi baru secara pribadi.
+- [Panel Filament](http://127.0.0.1:8000/admin/guides) menyediakan pencarian, filter, dan form sunting untuk 832 entri per bahasa. Pilih filter Bahasa untuk menyunting ID atau EN. Suntingan pada satu bahasa tidak menimpa versi lainnya. Di komputer yang sudah disiapkan, kredensial awal tersimpan di `.runtime/admin.txt`. Ubah kata sandi lewat menu profil dan simpan kata sandi baru secara pribadi.
 - Kalau kedua server sudah berhenti, buka terminal VS Code pada folder utama lalu jalankan `npm start`. Hentikan dengan Ctrl+C. Salinan lokal yang telah disiapkan memakai PHP di `.runtime/php`. Di instalasi baru, perintah ini memakai PHP di PATH.
 - Setelah mengedit di Filament, pilih Simpan perubahan lalu muat ulang kalender atau kasus di browser. Teks yang diubah akan menggantikan data bawaan. Kalau backend sedang mati, web pembaca masih bisa membuka konten bawaan.
 
@@ -73,3 +73,19 @@ Kalender disusun dengan merujuk pada [Steam Community](https://steamcommunity.co
 Langkah Ace Attorney dirangkum dari StrategyWiki dan RPG Site untuk [game pertama](https://www.rpgsite.net/feature/8392-phoenix-wright-ace-attorney-walkthrough-spoiler-free-guide), [Justice for All](https://www.rpgsite.net/feature/10277-phoenix-wright-justice-for-all-walkthrough-spoiler-free-ace-attorney-2-case-guide) dan [Trials and Tribulations](https://www.rpgsite.net/feature/11548-phoenix-wright-trials-tribulations-walkthrough-complete-spoiler-free-ace-attorney-3-guide). Nama tombol dan bukti dipertahankan dalam bahasa Inggris. Rute belum diuji lewat permainan penuh.
 
 Menu Info & sumber memuat tautan lain. Gambar Palace merujuk ke [Benikikyonomori](https://benikikyonomori.com/p5r/palace01/) dan [Sharbit](https://jusgameguide.wordpress.com/2020/05/11/p5r-marukis-laboratory/), peta dari [Progmemo](https://progmemo.com/category/games/pr5r/p5r-map/), ilustrasi Persona dari [AstraVoy](https://astravoy.net/persona5/personas/jack-frost). Cover dari Steam milik ATLUS / SEGA dan CAPCOM. Sampul DS dari [Ace Attorney Wiki](https://aceattorney.fandom.com/wiki/Phoenix_Wright%3A_Ace_Attorney), [VideoGamesNewYork](https://videogamesnewyork.com/phoenix-wright-ace-attorney-justice-for-all-nintendo-ds/) dan [Shopville](https://myshopville.com/products/phoenix-wright-ace-attorney-trials-and-tribulations-nintendo-ds-dsi). Semua hak gambar tetap pada pemiliknya. Pastikan izin penggunaan sebelum publikasi. Font Inter dan Plus Jakarta Sans menggunakan SIL Open Font License. Ikon dari Lucide.
+
+## Main tanpa akun
+Pengunjung langsung bisa baca, pakai Play Mode, sembunyikan spoiler, dan catat progres. Ada tiga slot lokal termasuk New Game+. Ekspor progres dari beranda sebelum membersihkan data browser atau pindah alamat. Impor mengganti slot yang dipilih setelah konfirmasi. Bookmark berlaku untuk semua slot di browser yang sama.
+
+Versi server lokal di http://127.0.0.1:8000/ menyimpan aset pembaca setelah pemasangan service worker selesai. Saat offline, pembaca memakai konten bawaan. Perubahan admin terbaru dan pengiriman masukan butuh server. Versi HTML mandiri menyertakan perubahan saat dibuat dengan node scripts/standalone.mjs --admin. Admin Filament tetap privat. Hindari menulis data pribadi dalam laporan.
+
+## Perawatan
+Di folder backend jalankan php artisan guides:backup untuk mencadangkan SQLite atau php artisan guides:export untuk JSON panduan. php artisan guides:import dengan argumen lokasi berkas JSON mengimpor panduan. Simpan cadangan di luar folder publik. Sesudah pembaruan konten bawaan jalankan php artisan guides:sync lalu dari root jalankan npm run build dan node scripts/publish-local.mjs.
+
+## Cakupan dan sumber tambahan
+Tujuh judul tambahan masih berupa panduan awal. Kalkulator belum mencakup pasangan Treasure Demon. Court Record adalah indeks bukti dari panduan, dengan ikon kategori jika diperlukan. Rujukan lanjutan tersedia di masing-masing panduan.
+- [Data fusion Royal](https://github.com/aqiu384/megaten-fusion-tool/tree/master/src/app/p5/data)
+- [Confidant dan gambar karakter](https://www.rpgsite.net/feature/5479-persona-5-royal-confidant-guide-conversation-choices-answers-romance-options-gifts-skill-unlocks)
+- [Ikon bukti Attorney Offline](https://test.attorneyoffline.de/base/evidence/)
+- Gambar sampul tambahan dari Steam. Periksa izin penggunaan aset sebelum publikasi.
+

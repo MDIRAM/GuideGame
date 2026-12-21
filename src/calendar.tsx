@@ -448,7 +448,15 @@ function MapGuide({ index, first }: { index: number; first: number }) {
     </section>
   )
 }
-export function Day({ item }: { item: Item }) {
+export function Day({
+  item,
+  mask,
+  check,
+}: {
+  item: Item
+  mask: number
+  check: (n: number) => void
+}) {
   const { en, ending, twins } = useGuide()
   const date = item.dateKey!,
     visit = palaceVisits[date],
@@ -495,6 +503,12 @@ export function Day({ item }: { item: Item }) {
       {[day, nightAuto].map((line, n) => (
         <div className={"slot slot" + n} key={n}>
           <div className="slot-name">
+            <input
+              type="checkbox"
+              aria-label={item.title + " " + (n ? "Evening" : "Daytime")}
+              checked={Boolean(mask & (1 << n))}
+              onChange={() => check(n)}
+            />
             {n ? <Moon /> : <Sun />}
             {n ? "Evening" : "Daytime / After School"}
           </div>

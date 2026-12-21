@@ -11,6 +11,18 @@ class ExampleTest extends TestCase
 {
     use RefreshDatabase;
 
+    public function test_guest_feedback_is_private(): void
+    {
+        $url = '/api/guide/feedback';
+        $this->postJson($url, [])->assertUnprocessable();
+        $input = ['type'=>'report','path'=>'#/royal/0','message'=>'Check this date'];
+        $this->postJson($url, $input)->assertCreated();
+        $this->assertDatabaseHas('submissions', $input);
+        $this->getJson('/api/guide')->assertExactJson([]);
+        $this->get('/admin/submissions')->assertRedirect('/admin/login');
+        $this->actingAs(User::factory()->create(['is_admin'=>true]))->get('/admin/submissions')->assertOk();
+    }
+
     public function test_only_admin_can_edit(): void
     {
         $this->get('/admin/guides')->assertRedirect('/admin/login');

@@ -19,7 +19,7 @@ const asURL = (name) => {
     readFileSync(resolve(dir, name)).toString("base64")
   )
 }
-let page = read("index.html")
+let page = read("index.html").replace(/<link rel="manifest"[^>]*>/g, "")
 if (process.argv.includes("--admin")) {
   const response = await fetch("http://127.0.0.1:8000/api/guide")
   if (!response.ok) throw Error("Tidak dapat membaca perubahan dari Laravel.")

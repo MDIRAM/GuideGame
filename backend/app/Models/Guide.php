@@ -25,6 +25,8 @@ class Guide extends Model
     public function fields(): array
     {
         $columns = match ($this->kind) {
+            'Game' => [1 => 'Judul', 2 => 'Sampul (public/art)', 3 => 'Versi / tanggal', 4 => 'Ringkasan'],
+            'Bab' => [1 => 'Subjudul', 2 => 'Pengantar'],
             'Kalender' => [1 => 'Daytime / After School', 2 => 'Evening', 3 => 'Jawaban kelas', 6 => 'Petunjuk lokasi'],
             'Confidant' => [1 => 'Urutan jawaban', 2 => 'Penjelasan', 3 => 'Teman', 4 => 'Romantis'],
             'Lokasi' => [2 => 'Lokasi', 3 => 'Syarat dan catatan'],

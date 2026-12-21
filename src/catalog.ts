@@ -22,6 +22,16 @@ async function loadEdits(): Promise<Changes> {
   return {}
 }
 const edits = await loadEdits()
+export function metadata(key: string, en: boolean) {
+  const meta = edits[(en ? "en-" : "") + "book-" + key]
+  const cover = meta?.v2 || ""
+  return {
+    title: meta?.v1,
+    cover: /^\.\/art\/[\w-]+\.(jpg|png|webp)$/.test(cover) ? cover : "",
+    version: meta?.v3,
+    summary: meta?.v4,
+  }
+}
 function applyEdits(name: string, raw: string) {
   return raw
     .split(/\r?\n/)
@@ -311,7 +321,9 @@ function buildCatalog(en: boolean) {
     ].join(" ")
   }
   const episodes: Chapter[] = [cases, justice, trials].flatMap((raw, volume) =>
-    chapters(raw).map(([name, ...rows], i): Chapter => {
+    chapters(raw).map(([header, ...rows], i): Chapter => {
+      const [original, override, intro = ""] = header.split("|")
+      const name = override || original
       let phase = ""
       const items: Item[] = []
       for (const row of rows) {
@@ -488,7 +500,28 @@ function buildCatalog(en: boolean) {
     },
   ]
 
-  return { en, games, contacts, twins, social, ending, palace, searchDay }
+  const extras = chapters(read("extras")).map(([head, ...lines]) => {
+    const [key, title, genre, hours, url] = head.split("|")
+    return {
+      key,
+      title,
+      genre,
+      hours,
+      url,
+      steps: lines.map((l) => l.split("|")),
+    }
+  })
+  return {
+    en,
+    games,
+    contacts,
+    twins,
+    social,
+    ending,
+    palace,
+    searchDay,
+    extras,
+  }
 }
 export const catalogs = { id: buildCatalog(false), en: buildCatalog(true) }
 export const games = catalogs.id.games

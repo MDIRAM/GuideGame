@@ -47,6 +47,7 @@ import {
   games,
   volumes,
   catalogs,
+  metadata,
   GuideContext,
   useGuide,
   route,
@@ -71,68 +72,20 @@ import {
   type Language,
   type Edition,
 } from "./library"
+import { Toolbox, Warning, Note } from "./tools"
+import covers from "./picks.json"
+import { GuestPanel, More, Extra, Feedback } from "./more"
 import { Day, Directory, Portrait, pretty } from "./calendar"
 
-type Data = {
-  theme: "dark" | "light"
-  lang: Language
-  saved: ShelfID[]
-  done: string[]
-  last: Partial<Record<ShelfID, string>>
-  ranks: Record<string, number>
-  list: boolean
-  hints: boolean
-}
-const defaults: Data = {
-  theme: "dark",
-  lang: "id",
-  saved: [],
-  done: [],
-  last: {},
-  ranks: {},
-  list: false,
-  hints: true,
-}
-const storageKey = "guiding-id.v1"
-function initial(): Data {
-  try {
-    const previousData = JSON.parse(localStorage.getItem(storageKey) || "{}")
-    const stored: Data = { ...defaults, ...previousData }
-    if (!("lang" in previousData)) {
-      const previous = stored.last.wright
-      if (previous) {
-        const entry = editionAt(games[1], Number(previous.split("/")[2]))
-        if (entry.key !== "wright") {
-          stored.last[entry.key] = previous
-          delete stored.last.wright
-        }
-      }
-      if (stored.saved.includes("wright"))
-        stored.saved = [
-          ...new Set([...stored.saved, ...shelf.slice(1).map((e) => e.key)]),
-        ]
-    }
-    if (stored.lang !== "en") stored.lang = "id"
-    return stored
-  } catch {
-    return defaults
-  }
-}
-const percent = (n: number, total: number) =>
-  n === total
-    ? 100
-    : n === 0
-      ? 0
-      : Math.min(99, Math.max(1, Math.round((n * 100) / total)))
-function toggle<T>(arr: T[], value: T) {
-  return arr.includes(value) ? arr.filter((x) => x !== value) : [...arr, value]
-}
-const State = createContext({
-  data: defaults,
-  set: (_v: Partial<Data>) => {},
-  toast: (_v: string) => {},
-})
-const useStore = () => useContext(State)
+import {
+  State,
+  initial,
+  storageKey,
+  percent,
+  toggle,
+  useStore,
+  type Data,
+} from "./guest"
 const rich = (str: string) =>
   str.split("*").map((s, i) => (i % 2 ? <b key={i}>{s}</b> : s))
 const plain = (str: string) => str.replaceAll("*", "").replace("|", " · ")
@@ -307,6 +260,7 @@ function Hero() {
   const go = (step: number) =>
     slide((p) => (p + shelf.length + step) % shelf.length)
   const last = data.last[entry.key]
+  const meta = metadata(entry.key, en)
   return (
     <section
       aria-label={en ? "Featured guide" : "Panduan pilihan"}
@@ -340,8 +294,8 @@ function Hero() {
               (entry.volume + 1) +
               (en ? " of 3" : " dari 3")}
         </div>
-        <h1>{entry.title}</h1>
-        <p>{entry.desc[data.lang]}</p>
+        <h1>{meta.title || entry.title}</h1>
+        <p>{meta.summary || entry.desc[data.lang]}</p>
         <div className="actions">
           <a className="btn" href={last || firstPage(entry)}>
             {last
@@ -394,9 +348,14 @@ function Card({ entry }: { entry: Edition }) {
   const n = total.filter((i) => data.done.includes(i.key)).length
   const pct = percent(n, total.length)
   const last = data.last[entry.key]
+  const meta = metadata(entry.key, en)
   return (
     <article className={"game-card " + g.id}>
-      <img src={entry.cover} alt={"Cover " + entry.title} className="cover" />
+      <img
+        src={meta.cover || entry.cover}
+        alt={"Cover " + entry.title}
+        className="cover"
+      />
       <div className="card-body">
         <div className="meta">
           <span className="genre">
@@ -411,9 +370,9 @@ function Card({ entry }: { entry: Edition }) {
           </span>
         </div>
         <h3>
-          <a href={last || firstPage(entry)}>{entry.title}</a>
+          <a href={last || firstPage(entry)}>{meta.title || entry.title}</a>
         </h3>
-        <p>{entry.brief[data.lang]}</p>
+        <p>{meta.summary || entry.brief[data.lang]}</p>
         <div className="card-end">
           <span>
             {n === total.length
@@ -451,12 +410,19 @@ function Library({ page }: { page: string }) {
   const subset = shelf.filter(
     (entry) => !saved || data.saved.includes(entry.key),
   )
+  const hasExtra = catalogs[data.lang].extras.some(
+    (x) =>
+      (!saved || data.saved.some((k) => k === x.key)) &&
+      (!filter || x.genre === filter) &&
+      norm(metadata(x.key, en).title || x.title).includes(norm(q)),
+  )
   const shown = subset.filter(
     (entry) => (!filter || entry.g.genre === filter) && matchesGame(entry, q),
   )
   return (
     <main className={"wrap " + (home ? "" : "library")}>
       {home && <Hero />}
+      <GuestPanel />
       <section className="collection">
         <div className="section-heading">
           <h2>
@@ -523,7 +489,7 @@ function Library({ page }: { page: string }) {
             />
           </label>
         )}
-        {shown.length ? (
+        {!shown.length && hasExtra ? null : shown.length ? (
           <div className={"cards " + (data.list ? "as-list" : "")}>
             {shown.map((entry) => (
               <Card key={entry.key} entry={entry} />
@@ -569,6 +535,7 @@ function Library({ page }: { page: string }) {
           </div>
         )}
       </section>
+      <More q={q} saved={saved} genre={filter} />
     </main>
   )
 }
@@ -599,6 +566,29 @@ function findResults(q: string, lang: Language) {
         priority: 0,
       })
   }
+  if (term)
+    for (const book of catalogs[lang].extras) {
+      const name = metadata(book.key, en).title || book.title
+      if (norm(name).includes(term))
+        output.push({
+          g: games[0],
+          title: name,
+          sub: book.genre,
+          url: "#/extra/" + book.key,
+          priority: 0,
+        })
+      else
+        book.steps.forEach(([title, body], i) => {
+          if (norm(title + " " + body).includes(term))
+            output.push({
+              g: games[0],
+              title,
+              sub: name,
+              url: "#/extra/" + book.key + "/" + i,
+              priority: 2,
+            })
+        })
+    }
   for (let g of games) {
     if (!term) continue
     for (let [c, ch] of g.chapters.entries()) {
@@ -787,7 +777,11 @@ function Finder({ close }: { close: () => void }) {
           >
             <img
               alt=""
-              src={editionAt(g, Number(url.split("/")[2]) || 0).cover}
+              src={
+                url.startsWith("#/extra/")
+                  ? covers[url.split("/")[2] as keyof typeof covers]
+                  : editionAt(g, Number(url.split("/")[2]) || 0).cover
+              }
             />
             <span>
               <strong>{title}</strong>
@@ -912,12 +906,22 @@ function Entry({
     isTopic = ch.type === "topic"
   const [open, reveal] = useState(isTopic && target)
   useEffect(() => {
+    if (data.protect && !isTopic) reveal(false)
+  }, [data.protect])
+  useEffect(() => {
     if (isTopic && target) reveal(true)
   }, [target, isTopic])
-  const answerOpen = (!isTopic && !isCase) || (isCase && !data.hints) || open
+  const answerOpen =
+    (!isTopic && !isCase) || (isCase && !data.hints && !data.protect) || open
   const key = itemKey(g, c, i),
     done = data.done.includes(key)
-  function tick() {
+  const mask = done ? 3 : Number(data.marks[key + ":slots"] || 0)
+  function changeMask(value: number) {
+    const marks = { ...data.marks, [key + ":slots"]: String(value) }
+    if ((value === 3) === done) {
+      set({ marks })
+      return
+    }
     const edition = editionAt(g, c)
     const listing = entriesFor(edition)
     const idx = listing.findIndex((v) => v.key === key)
@@ -927,6 +931,7 @@ function Entry({
       .find((v) => !data.done.includes(v.key))
     const next = remaining ? route(g, remaining.c, remaining.i) : route(g, c, i)
     set({
+      marks,
       done: toggle(data.done, key),
       last: { ...data.last, [edition.key]: done ? route(g, c, i) : next },
     })
@@ -965,14 +970,18 @@ function Entry({
             }
             aria-pressed={done}
             className="tick"
-            onClick={tick}
+            onClick={() => changeMask(done ? 0 : 3)}
           >
             {done ? <CheckCircle2 /> : <Circle />}
           </button>
         )}
         <h3>
           {isCase && <small>{String(step).padStart(2, "0")}</small>}
-          {isTopic ? pretty(item.title) : item.title}
+          {isTopic
+            ? pretty(item.title)
+            : data.protect && isCase && !answerOpen
+              ? (en ? "Step " : "Langkah ") + step
+              : item.title}
         </h3>
         {isTopic && (
           <span className="ico">
@@ -980,7 +989,7 @@ function Entry({
           </span>
         )}
       </div>
-      {item.hint && (!isCase || !answerOpen) && (
+      {item.hint && (!isCase || (!data.protect && !answerOpen)) && (
         <div className="hint">
           {isCase && <Lightbulb />}
           {item.hint}
@@ -995,7 +1004,22 @@ function Entry({
         />
       )}
       {answerOpen && isCase && <Instructions lines={item.parts} />}
-      {ch.type === "month" && <Day item={item} />}
+      {ch.type === "month" && (
+        <>
+          <Warning date={item.dateKey!} />
+          {data.protect && !open ? (
+            <button className="reveal" onClick={() => reveal(true)}>
+              {en ? "Show plans" : "Lihat kegiatan"}
+            </button>
+          ) : (
+            <Day
+              item={item}
+              mask={mask}
+              check={(n) => changeMask(mask ^ (1 << n))}
+            />
+          )}
+        </>
+      )}
       {isTopic && (
         <div className="build-art">
           <Portrait name={item.title} />
@@ -1030,7 +1054,7 @@ function Entry({
           })}
         </div>
       )}
-      {isCase && data.hints && (
+      {isCase && (data.hints || data.protect) && (
         <button
           className="reveal"
           aria-expanded={open}
@@ -1046,6 +1070,7 @@ function Entry({
               : "Lihat jawaban"}
         </button>
       )}
+      {!isTopic && <Note id={key} />}
     </article>
   )
 }
@@ -1061,6 +1086,7 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
   const [showReset, reset] = useState(false)
   const [info, toggleInfo] = useState(false)
   const entry = editionAt(g, c)
+  const meta = metadata(entry.key, en)
   const progress = entriesFor(entry)
   const n = progress.filter((it) => data.done.includes(it.key)).length
   const pct = percent(n, progress.length)
@@ -1075,19 +1101,58 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
       : ["Kalender", "Build Persona"]
     : volumes
   const url = route(g, c, here ? target : undefined)
+  const [playing, play] = useState(false)
+  const active = here
+    ? target
+    : Math.max(
+        0,
+        ch.items.findIndex((_, j) => !data.done.includes(itemKey(g, c, j))),
+      )
+
   useEffect(() => {
     // A reload should not discard the next unchecked step recorded for this chapter.
     if (isTopic || reading === url || (!here && reading?.startsWith(url + "/")))
       return
     if (reading && here && data.done.includes(itemKey(g, c, target))) return
     set({ last: { ...data.last, [entry.key]: url } })
-  }, [url])
+  }, [url, data.slot])
   const phases = [...new Set(ch.items.map((it) => it.phase))]
   const jump = (value: string) => {
     if (value === location.hash)
       document.getElementById("step-" + target)?.scrollIntoView()
     else if (value) location.hash = value
   }
+  if (playing)
+    return (
+      <main className="wrap reader focusplay">
+        <div className="rail">
+          <button onClick={() => play(false)}>
+            × {en ? "Exit" : "Keluar"}
+          </button>
+          <b>
+            {ch.name} · {active + 1}/{ch.items.length}
+          </b>
+        </div>
+        <Entry key={active} g={g} c={c} i={active} target />
+        <div className="rail">
+          <button
+            disabled={!active}
+            onClick={() => jump(route(g, c, active - 1))}
+          >
+            ← {en ? "Previous" : "Sebelumnya"}
+          </button>
+          {active + 1 < ch.items.length ? (
+            <button onClick={() => jump(route(g, c, active + 1))}>
+              {en ? "Next" : "Lanjut"} →
+            </button>
+          ) : (
+            <button onClick={() => play(false)}>
+              {en ? "Finish" : "Selesai"}
+            </button>
+          )}
+        </div>
+      </main>
+    )
   return (
     <main className={"wrap reader " + g.id + " slide-" + entry.key}>
       <div className="crumb">
@@ -1101,7 +1166,7 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
       <section className="reader-head">
         <img className="reader-bg" src={photo(g, true)} alt="" />
         <div className="reader-fade" />
-        <img className="mini-cover" src={entry.cover} alt="" />
+        <img className="mini-cover" src={meta.cover || entry.cover} alt="" />
         <div className="reader-intro">
           <div className="eyebrow">
             {royal
@@ -1110,7 +1175,7 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
                 : "Rute true ending"
               : `Phoenix Wright · Game ${(ch.volume ?? 0) + 1} ${en ? "of" : "dari"} 3`}
           </div>
-          <h1>{royal ? g.title : volumes[ch.volume!]}</h1>
+          <h1>{meta.title || (royal ? g.title : volumes[ch.volume!])}</h1>
           <div className="progress">
             <span>
               <i style={{ width: pct + "%" }} />
@@ -1121,6 +1186,15 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
         </div>
         <Save entry={entry} hero />
       </section>
+      <Toolbox
+        g={g}
+        c={c}
+        play={() => {
+          play(true)
+          jump(route(g, c, active))
+          window.scrollTo(0, 0)
+        }}
+      />
       <div className={"tabs " + (royal ? "" : "volume-tabs")}>
         {navItems.map((v, i) => (
           <a
@@ -1304,8 +1378,17 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
               </label>
             )}
           </div>
-          {royal ? (
+          {!royal && ch.intro && !data.protect && (
             <p className="intro">{ch.intro}</p>
+          )}
+          {royal ? (
+            <p className="intro">
+              {data.protect && !isTopic
+                ? en
+                  ? "Open one day at a time."
+                  : "Buka kegiatan satu hari dulu."
+                : ch.intro}
+            </p>
           ) : (
             <div className="hint-mode">
               <span>
@@ -1316,7 +1399,7 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
                 role="switch"
                 aria-checked={data.hints}
                 aria-label={en ? "Hints first" : "Petunjuk dulu"}
-                onClick={() => set({ hints: !data.hints })}
+                onClick={() => set({ hints: !data.hints, protect: false })}
               >
                 <i />
               </button>
@@ -1521,7 +1604,8 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
                       {ch.items.map((it, j) =>
                         it.phase === p ? (
                           <option key={j} value={route(g, c, j)}>
-                            {String(j + 1).padStart(2, "0")} · {it.title}
+                            {String(j + 1).padStart(2, "0")} ·{" "}
+                            {data.protect ? "…" : it.title}
                           </option>
                         ) : null,
                       )}
@@ -1612,6 +1696,13 @@ function Reader({ g, c, target }: { g: Game; c: number; target: number }) {
                   last: { ...data.last, [entry.key]: undefined },
                   done: data.done.filter(
                     (s) => !progress.some((row) => row.key === s),
+                  ),
+                  marks: Object.fromEntries(
+                    Object.entries(data.marks).filter(
+                      ([k]) =>
+                        !(royal && k.startsWith("royal:")) &&
+                        !progress.some((row) => k.startsWith(row.key + ":")),
+                    ),
                   ),
                   ...(royal ? { ranks: {} } : {}),
                 })
@@ -1721,6 +1812,17 @@ function UpButton() {
 function App() {
   const [data, write] = useState<Data>(initial)
   const [hash, change] = useState(location.hash)
+  const [back, remember] = useState("")
+  const previous = useRef(location.hash)
+  useLayoutEffect(() => {
+    if (
+      previous.current !== hash &&
+      /^#\/(royal|wright|extra)\//.test(previous.current)
+    )
+      remember(previous.current)
+    previous.current = hash
+  }, [hash])
+
   const [finding, find] = useState(false)
   const [notice, say] = useState("")
   const [bad, failed] = useState(false)
@@ -1807,19 +1909,21 @@ function App() {
   const en = data.lang === "en"
   useLayoutEffect(() => {
     document.title =
-      (g
-        ? editionAt(g, c).title + " · " + g.chapters[c].name
-        : page === "tersimpan"
-          ? en
-            ? "Saved"
-            : "Tersimpan"
-          : page
+      (id === "extra"
+        ? catalog.extras.find((b) => b.key === index)?.title || "Guiding"
+        : g
+          ? editionAt(g, c).title + " · " + g.chapters[c].name
+          : page === "tersimpan"
             ? en
-              ? "All guides"
-              : "Semua Panduan"
-            : en
-              ? "Game guides"
-              : "Panduan Game") + " — Guiding"
+              ? "Saved"
+              : "Tersimpan"
+            : page
+              ? en
+                ? "All guides"
+                : "Semua Panduan"
+              : en
+                ? "Game guides"
+                : "Panduan Game") + " — Guiding"
   }, [hash, en])
   useLayoutEffect(() => {
     const el = document.getElementById(
@@ -1828,7 +1932,8 @@ function App() {
         : "step-" + target,
     )
     if (el instanceof HTMLDetailsElement) el.open = true
-    if (el) el.scrollIntoView({ block: "start" })
+    if (document.querySelector(".focusplay")) window.scrollTo(0, 0)
+    else if (el) el.scrollIntoView({ block: "start" })
     else window.scrollTo(0, 0)
   }, [hash])
   useEffect(() => {
@@ -1849,11 +1954,19 @@ function App() {
               : "Penyimpanan browser nonaktif. Progres hanya tersedia selama halaman ini terbuka."}
           </p>
         )}
-        {g ? (
+        {back && back !== hash && (g || id === "extra") && (
+          <a className="jumpback" href={back}>
+            ↶ {en ? "Quick back" : "Kembali cepat"}
+          </a>
+        )}
+        {id === "extra" ? (
+          <Extra id={index} />
+        ) : g ? (
           <Reader key={g.id + c} g={g} c={c} target={target} />
         ) : (
           <Library key={page} page={page} />
         )}
+        <Feedback key={"feedback-"+hash} />
         <footer className="wrap">
           <span>© Guiding</span>
           <span>
@@ -1873,4 +1986,10 @@ function App() {
     </GuideContext.Provider>
   )
 }
+if (
+  import.meta.env.PROD &&
+  location.protocol !== "file:" &&
+  "serviceWorker" in navigator
+)
+  navigator.serviceWorker.register("./sw.js").catch(() => {})
 createRoot(document.getElementById("root")!).render(<App />)

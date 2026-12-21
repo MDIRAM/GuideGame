@@ -6,6 +6,7 @@ use App\Filament\Resources\Pages\ManageGuides;
 use App\Models\Guide;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\Select;
 use Filament\Resources\Resource;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
@@ -50,8 +51,16 @@ class GuideResource extends Resource
                     ->schema(function (Guide $record) {
                         $inputs = [];
                         foreach ($record->fields() as $i => $label) {
+                            if ($record->kind === 'Game' && $i === 2) {
+                                $choices = [];
+                                foreach (glob(base_path('../public/art/*.{webp,png,jpg}'), GLOB_BRACE) as $image) {
+                                    $choices['./art/'.basename($image)] = basename($image);
+                                }
+                                $inputs[] = Select::make('content.v2')->label($label)->options($choices)->searchable()->required();
+                                continue;
+                            }
                             $input = Textarea::make('content.v'.$i)->label($label)->rows(2)->autosize()
-                                ->required($record->kind !== 'Kalender' || $i === 1)
+                                ->required(match ($record->kind) {'Kalender' => $i === 1, 'Game' => $i !== 4, 'Bab' => $i === 1, default => true})
                                 ->maxLength(3000)
                                 ->rules(['regex:/^[^|\r\n]*$/u']);
                             if ($record->kind === 'Confidant' && $i === 1) {
