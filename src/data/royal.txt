@@ -1,0 +1,281 @@
+#April|Kastel pertama|Target akhir bulan • Knowledge 2, Guts 2, Proficiency 1, Kindness 2 dan Charm 2. Sisihkan uang untuk buku, DVD dan perawatan tanaman.
+9-10|Dari Yongen-Jaya, cari *Café Leblanc* dan temui Sojiro. Rapikan loteng, tidur, lalu ikuti kunjungan ke Shujin. Pakai slot save terpisah sebelum berganti hari.|||||Dari stasiun, tanya petugas di dekat gang. Periksa rumah Sakura dulu jika belum dapat petunjuk kafe. Di loteng, periksa tumpukan barang dan kasur sampai opsi tidur muncul.
+11|Naik kereta menuju Shibuya dan cari jalur Ginza ke Aoyama-Itchome. Saat masuk kastel, ikuti Morgana dan keluar lewat jalur bawah tanah.|||||Shibuya Underground Walkway → keluar lewat Station Square → masuk gedung stasiun JR. Ikuti papan Ginza Line kuning, naik tangga menuju peron. Sesampai di sekolah cari ruang guru di 2F.
+12|Cari anggota tim voli di sekolah dan ikuti tutorial pertarungan. Hubungan *Ryuji* mulai otomatis.||Villains|Ryuji1||Keluar dari sel bersama Ryuji. Setelah bertemu Morgana, ikuti penanda di minimap dan dekati pintu sel para siswa untuk mengingat wajah mereka. Pukul kelemahan musuh saat tutorial.
+13-15|Cari informasi di sekolah, ikuti peristiwa di atap dan kembali ke kastel. Rekrut Persona saat tutorial negosiasi. *Ann* bergabung lewat cerita.|||||Gunakan peta sekolah untuk berpindah lantai. Ajak bicara siswa yang terluka di Classroom Building, termasuk Mishima. Saat diminta ke atap, naik tangga dari lantai 3. Ikuti Ryuji dan Ann sampai tim kembali dari kastel.
+16|Cek klinik di Yongen-Jaya. Beli pemulih HP seperlunya dan simpan setidaknya ¥4.000.|||||Dari pintu Leblanc, ikuti ikon hati di Backstreets. Beli obat dari dokter seperlunya, lalu periksa kembali jalan keluar menuju kafe.
+17|Kunjungi toko *Untouchable* di Central Street. Simpan uang untuk kegiatan bebas.|Buat satu lockpick di meja kamar. Ini menaikkan Proficiency.||||Pilih Sell di toko senjata untuk menjual Treasure. Di kamar, meja sebelah kiri memakai Silk Yarn dan Tin Clasp untuk membuat Lockpick. Simpan sebelum menghabiskan malam.
+18|Pinjam *Pirate Legend* di perpustakaan. Beli pemutar DVD bekas di Yongen-Jaya. Temui Takemi di klinik untuk membuka Death.|Isi TTS *Semester* sebelum membersihkan lantai kamar. Ambil buku Social Thought.||Takemi1||Shujin 3F → meja pustakawan → pinjam buku. Mampir ke toko barang bekas dekat Leblanc sebelum klinik. Malamnya periksa majalah di meja pelanggan sebelum bersih-bersih.
+19|Beli *Bio Nutrients* di toko bunga Shibuya. Kejar Ryuji rank 2 dengan mendukung latihannya.|Pupuk tanaman di kamar lalu baca *Pirate Legend* bagian 1.|They’re the same|Ryuji2||Underground Mall → Rafflesia → beli nutrisi, jangan ambil shift. Kembali ke Shujin 2F. Nanti malam periksa tanaman di samping tempat tidur sebelum duduk membaca di bawah.
+20|Tamatkan Pirate Legend di kereta. Belajar di perpustakaan sekolah.|Belajar di meja pelanggan Leblanc.||||Pilih buku yang ada tanda kemajuan di kereta. Di perpustakaan, duduk di meja belajar. Untuk belajar malam, ajak bicara pelanggan yang tersisa agar mereka pulang.
+21|Belajar di perpustakaan lagi. Kalau teman sekelas menatap, kamu juga bisa dapat Guts.|Bantu Sojiro di kafe untuk membuka Hierophant.|||Sojiro1|Pilih belajar di perpustakaan, bukan meminjam buku lagi. Malamnya pilih membantu Sojiro supaya hubungan terbuka.
+22|*Kamoshida* • Amankan rute sampai harta dalam satu kunjungan. Rekrut Berith untuk Arcana Hierophant. Kumpulkan uang untuk sewa DVD dan jus hari Minggu.|Buat lockpick di meja kerja.||||Atap sekolah → Meet Up → Infiltrate Palace. Simpan di tiap safe room. Kalau SP menipis, utamakan jalur utama. Pastikan muncul konfirmasi rute aman sebelum kembali ke pintu masuk.
+23|Pinjam *The Great Thief*, jual harta di Untouchable, daftar rental dan sewa *The X Folders*. Ambil lowongan minimarket 777 di jalur bawah tanah Shibuya lalu masuk kerja.|Berendam di pemandian dekat Leblanc untuk Charm.|All of them|||Ambil brosur kerja di Underground Walkway → hubungi 777. Di Central Street kunjungi toko DVD sebelum memilih kerja di konter minimarket. Cek uang untuk Aojiru besok.
+24|Minum *Aojiru* di Underground Walkway (¥5.000). Daftar dan kerja di *Rafflesia* untuk Kindness.|Manfaatkan bonus pemandian hari Minggu.||||Beli jus di Underground Walkway dulu. Ambil lowongan toko bunga di rak brosur dan datangi Rafflesia di Underground Mall. Perlu Charm 2. Kalau kurang, prioritaskan pemandian malam ini.
+25|Baca The Great Thief di kereta. Kerja di Rafflesia. Untuk bunga besar berwarna cerah, pilih Scarlet Rose, Gold Gerbera dan Venerable Chrysanthemum.|Bawa Hierophant, bantu Sojiro rank 2. Tanyakan soal kopi dan orang yang mencurigakan.|You unquestioningly support it → You have a duty to correct it||Sojiro2|Jangan pilih shift sampai selesai belanja. Saat memilih buket, ikuti deskripsi pelanggan. Simpan Berith di stok sebelum membantu Sojiro.
+26|Belajar di perpustakaan untuk Guts dan Knowledge.|Seduh kopi di Leblanc. Bawa Persona Hierophant.||||Di Leblanc, periksa alat seduh di ujung konter dan buat kopi sendiri. Ini menambah kedekatan dengan Sojiro dan memberi pemulih SP.
+27|Belajar di perpustakaan. Cek apakah Guts sudah rank 2.|TTS *Blossom*. Temui Sojiro untuk rank 3. Pilih gilingan *medium-fine*.|Four color theorem||Sojiro3
+28|Kirim *calling card* Kamoshida dari markas.|Selesaikan The Great Thief untuk Knowledge.||||Pilih markas lewat peta sekolah → Meet Up → Send Calling Card. Sebelum konfirmasi beli obat dan atur perlengkapan. Hari berikutnya langsung dipakai untuk bos.
+29|*Kalahkan Kamoshida*. Manfaatkan pengalihan perhatian saat bos sibuk.|Tonton The X Folders bagian 1.||||Di pintu masuk kastel, pilih perjalanan cepat ke safe room terdekat ruang takhta. Isi HP sebelum masuk. Jika kalah, ganti anggota yang dikirim untuk mengambil mahkota.
+30|Baca Social Thought di kereta, pinjam *The Alluring Dancer*. Bawa Chariot dan ajak Ryuji menenangkan diri untuk rank 3.|Belajar di Leblanc.|Wonder → Child → A prodigy|Ryuji3
+#Mei|Museum dan ujian|Target • Knowledge 3, Guts 3, Proficiency 2, Kindness 2 dan Charm 2. Prioritaskan Maruki dan buka jasa Kawakami.
+1|Beli Aojiru dan stok pupuk. Datangi Takemi untuk uji klinis kedua. Butuh Guts 2.|Tamatkan *Social Thought*.||Takemi2
+2|Lihat hasil misi Kamoshida.|TTS *Golden*, lanjut belajar di Leblanc.
+3-4|Ikuti acara Golden Week.|Pakai kedua malam untuk belajar di Leblanc.
+5|Ikuti acara tim.|Pupuk tanaman lalu belajar.
+6|Temui Ann setelah sekolah. Butuh Kindness 2. Dukung niatnya membantu Shiho.|Ambil lowongan *Ore no Beko* dan kerja shift pertama. Mampir ke Untouchable untuk hadiah.||Ann2||Ambil brosur di Underground Walkway untuk Beef Bowl Shop. Ke Central Street pada malam hari, masuk toko senjata dahulu baru ambil shift agar waktu tidak habis.
+7|Ikuti tutorial *Mementos* dan selesaikan permintaan pertama.|Belajar di kafe.|Fatal woman|||Buka Requests di markas sebelum masuk. Pilih jalur Qimranut dan cari tanda target. Sesudah pertarungan, cek apakah status permintaan sudah selesai.
+8|Ikuti Mishima. Cek pesan di ponsel untuk request berikutnya.|Beli paket pupuk di TV dan minum Aojiru. Kerja lagi di Ore no Beko. Catat pesanan sesuai urutan untuk bonus Proficiency.||Mishima2||Periksa TV di loteng sebelum keluar. Saat bekerja di restoran, catat urutan empat pesanan persis seperti pelanggan datang untuk bonus.
+9|Belajar di perpustakaan sekolah.|Terima ajakan belajar Ann lewat SMS.
+10|Temui Ann dan kejar Lovers 3.|TTS *Malaise*. Belajar bareng Ryuji. Cek Knowledge 3.|The Heian period|Ann3
+11|Ujian hari pertama. Pilih nama adik lebih dulu lalu kakaknya.||Minamoto no Yoshitsune → Minamoto no Yoritomo → Yoritomo menang → The weak
+12|Ujian hari kedua.||Cognition → Both
+13|*Maruki rank 1–2*. Ikuti sesi konseling setelah ujian. Ingatkan soal kesepakatan dan tunjukkan bahwa kamu mengerti idenya.||The Devil’s Dictionary → Femme fatale|Maruki2
+14|Selesaikan ujian dan ikuti cerita.|Tamatkan The X Folders.
+15|Ikuti pertemuan dengan pelukis.|Buat alat infiltrasi untuk Proficiency.
+16|Kunjungi museum lewat alur cerita.||The placebo effect
+17|Selesaikan pengenalan Palace kedua.|Buat lockpick.
+18|Sewa *Guy McVer*. Datangi klinik Takemi untuk rank 3.|TTS *Gallery*. Dengarkan pidato Yoshida di Station Square setelah dua shift di restoran.||Takemi3||Kembalikan DVD di Central Street dan sewa penggantinya sebelum ke klinik. Untuk Sun, cari pria berpidato di dekat pintu stasiun setelah dua shift malam.
+19|Belajar di diner Central Street. Pesan *Surprise Sando* untuk Guts.|Kuis TV, pilih opsi mengganggu dengan suara. Lalu berendam.|Katsushika Hokusai
+20|*Madarame* • Masuk museum sampai terhalang pengaman. Jika ingin membuka Strength, tunjukkan Jack Frost dengan Mabufu ke si kembar.|Minta hadiah ujian ke Sojiro lalu tonton Guy McVer bagian 1.||||Mulai di markas. Di museum dekati pintu penghalang hingga tim menyimpulkan mereka butuh akses ke studio. Kunjungan berakhir di situ. Cek Velvet Room sekalian.
+21|Baca The Alluring Dancer di kereta. Lanjutkan operasi membuka penghalang museum.|Pupuk tanaman dengan Mega Fertilizer bila ada. Tamatkan Guy McVer.|1 : 1.414|||Ikuti adegan di studio. Saat kembali ke museum, periksa kontrol pengaman di ruangan yang kini terbuka. Simpan setelah anggota baru resmi bergabung.
+22|Minum Aojiru, sewa *Bubbly Hills, 90210*. Temui Ryuji untuk rank 4.|Bantu pidato Yoshida untuk membuka Sun.||Ryuji4|Yoshida1
+23|*Madarame* • Lanjut ke ruang terakhir dan pastikan rute harta terbuka.|Tonton Bubbly Hills bagian 1.|Together → Senses → Senses coming together
+24|Selesaikan The Alluring Dancer di kereta. Pinjam *The Gallant Rogue*. Kirim calling card.|Buat alat di kamar.
+25|*Kalahkan Madarame*. Siapkan serangan elemen yang berbeda untuk salinan bos.|Tamatkan Bubbly Hills.
+26|Dengarkan ibu di gang dekat supermarket dan pria tua di bangku Yongen untuk request. Temui Ann rank 4.|TTS *Pollenosis*. Kuis TV, pilih *Queen of evidence*. Coba Big Bang Burger untuk Guts.|Arthur Conan Doyle|Ann4||Mulai dari Backstreets dan cari ikon percakapan di dekat supermarket, lalu dengarkan pria di bangku. Buka Requests untuk memastikan target kucing sudah teridentifikasi.
+27|Datangi Takemi untuk rank 4.|Ikuti *Operation Maidwatch* bersama Mishima.||Takemi4||Baca pesan Mishima pada malam hari. Setujui ajakannya. Jangan langsung tidur setelah pulang dari klinik karena ini membuka rangkaian Temperance.
+28|Bantu Kawakami di depan ruang guru. Habiskan siang bersama Ann untuk rank 5.|Baca The Gallant Rogue bagian 1. Terima ajakan Ryuji.||Ann5||Sebelum menyetujui hangout Ann, pergi ke Classroom Building 2F. Bicara dengan Kawakami dan bantu mengalihkan perhatian guru lain untuk mendapatkan nomor telepon.
+29|Ikut Ryuji ke Harajuku untuk menambah kedekatan.|Minum Aojiru lalu nonton bersama Ryuji.
+30|Hubungan Faith terbuka lewat cerita.|Tamatkan The Gallant Rogue.||Yoshizawa1
+31|Beli *Tidying the Heart*. Uji klinis Takemi rank 5. Cek Guts 3.|TTS *Japanese*. Telepon Kawakami dari telepon kuning Leblanc. Siapkan ¥5.000.|John Silver|Takemi5|Kawakami1|Beli buku di Central Street sebelum klinik. Jika Guts kurang dari 3, coba Big Bang Challenge setelah TTS dan telepon Kawakami pada malam berikutnya yang tersedia.
+#Juni|Bank dan peramal|Target • Knowledge 4, empat stat lain 3. Sisihkan ¥100.000 untuk membuka layanan Chihaya di Shinjuku.
+1|Kejar Ryuji rank 5. Bawa Persona Chariot.|Buat peralatan di kamar.||Ryuji5
+2|Sewa *Wraith*, lalu coba Big Bang Challenge. Stat yang cukup membuatmu dapat bonus beberapa stat sekaligus.|Kuis TV, petugas probasi tidak dibayar. Tonton Wraith bagian 1.||||Masuk Big Bang Burger di Central Street dan pilih tantangan makan. Tingkat pertama perlu Knowledge, Guts dan Proficiency minimal 2. Pilih menu tantangan, bukan membeli burger biasa.
+3|Baca *Tidying the Heart* di kereta dan saat ada jam bebas. Temui Ryuji rank 6.|TTS *Master*. Panggil Kawakami rank 2.||Ryuji6|Kawakami2
+4|Belajar di diner, pesan Surprise Sando.|Kawakami rank 3.|The halo effect||Kawakami3
+5|Di Kichijoji, tanya semua hal di pusat informasi untuk Knowledge. Cari pria bertopi merah untuk request.|Beli konsol retro, pupuk dan Aojiru. Temui Yoshida rank 2.|||Yoshida2|Kichijoji → loket informasi dekat pintu stasiun. Buka semua topik. Cari pria bertopi merah sebelum mengakhiri kunjungan. Beli konsol di toko barang bekas Yongen.
+6|*Mementos* • Bersihkan request di Aiyatsbus area 2, 3, 6 dan 7 yang sudah teridentifikasi. Capai batas jalur.|Pupuk tanaman, main Star Forneus sesi 1.||||Markas → View Requests. Pastikan nama target sudah terungkap. Turun lewat tempat istirahat terdekat dan periksa tanda seru tiap area. Jika masih tanda tanya, cari informasi di dunia nyata dahulu.
+7|Temui Ann rank 6.|TTS *Conference*. Main biliar di Kichijoji untuk Technical dan tambahan stat acak.|The number of legs|Ann6||Kichijoji → Penguin Sniper → Play Billiards. Pilih biliar untuk Technical seluruh tim. Darts meningkatkan Baton Pass per rekan, jadi cek opsi yang dipilih.
+8|Temui Yoshizawa di Kichijoji untuk Faith 2.|Beli Expert Billiards dan Jump Cue bila dana cukup. Gunakan malam untuk stat terendah.|Controlling public thought|Yoshizawa2||Beli buku dan cue di toko olahraga Underground Mall. Cek menu Stats. Kalau Charm kurang pilih pemandian, jika Guts kurang pilih Big Bang Challenge.
+9|Ikuti acara sekolah.|Buat alat bila Proficiency masih 2, atau ikut kegiatan si kembar.
+10|Justice terbuka lewat cerita.|Telepon Kawakami untuk rank 4.||Akechi1|Kawakami4
+11|Ikuti cerita utama. Simpan sebelum melanjutkan hari.
+12|Minum Aojiru, beli *Buchiko’s Story* dan ajak Ann bertemu untuk rank 7.|Dengarkan Yoshida rank 3.||Ann7|Yoshida3
+13|Ikuti agenda sekolah.|Temui Akechi di Kichijoji untuk Justice 2.|Green||Akechi2
+14|Lanjutkan investigasi tim.|Berendam untuk Charm.
+15|Baca Expert Billiards di kereta.|Panggil Kawakami rank 5. Gunakan jam bebas sekolah untuk membaca.|Coins||Kawakami5
+16|Baca Buchiko’s Story bagian 1 saat ada kesempatan.|TTS *Wardrobe*, lalu berendam. Target Charm 3.||||Meja Leblanc → isi TTS → Backstreets → pemandian di seberang tempat cuci. Kalau opsi tinggal lebih lama muncul, sesuaikan dengan kebutuhan Guts.
+17|Ikuti cerita Shinjuku.|Jika Charm masih kurang, berendam lagi. Alternatifnya temui si kembar.||||Di Shinjuku, jalan ke Crossroads, bar dengan ikon gelas. Bicara dengan jurnalis lalu kembali bersama Ryuji. Saat dibatasi cerita, tunda pemandian ke malam bebas.
+18|Cari Yusuke di Underground Walkway untuk membuka Emperor.|Main Star Forneus sesi 2.||Yusuke1
+19|Lanjutkan kisah Kaneshiro.|Tamatkan Star Forneus.
+20|Kenali pintu masuk bank bersama tim.|Tamatkan Wraith.|Smartphone
+21|*Maruki rank 3*. Akui bantuannya, sepakati kerja sama dan hargai usahanya.|Beli Mega Fertilizer di Shinjuku serta *The Craft of Cinema* dan ABCs of Crafting. Main biliar.||Maruki3||Sebelum malam berakhir, kunjungi toko bunga Shinjuku untuk Mega Fertilizer, lalu toko buku. Pergi ke Kichijoji paling akhir karena biliar memakai waktu.
+22|Temui Ann rank 8.|TTS *Currency*, pupuk tanaman lalu ikuti ajakan latihan Ryuji rank 7.||Ann8|Ryuji7|Selesaikan TTS dan pupuk sebelum menerima SMS malam dari Ryuji. Sesi ini terjadi malam hari. Jika tidak ada pesan, pastikan Chariot sudah 6 dan tunggu undangan berikutnya.
+23|Baca The Craft of Cinema. Sewa *ICU*, temui Yusuke rank 2.|Kuis TV, pilih memesan tanpa uang. Minta ramalan Chihaya di Shinjuku.|A pope|Yusuke2||Kembali ke Shinjuku saat malam cerah. Cari meja peramal dan setujui pembacaan pertama. Kembali pada malam terpisah dengan ¥100.000.
+24|*Maruki rank 4*. Tanya soal risetnya dan tanggapi tawaran dengan antusias.|Kawakami rank 6.||Maruki4|Kawakami6
+25|Tamatkan Buchiko’s Story saat di kereta. Temui Ryuji rank 8.|Kawakami rank 7.||Ryuji8|Kawakami7
+26|Aojiru dulu. *Kaneshiro* • Buka rute ke brankas utama. Kumpulkan uang untuk batu Chihaya.|Tonton ICU bagian 1.||||Jual Treasure jika masih kurang uang. Jangan pulang sebelum gerbang brankas terakhir terbuka. Setelah selesai simpan setidaknya ¥100.000 untuk 30 Juni.
+27|Kirim calling card Kaneshiro.|Tamatkan ICU.|Dogs
+28|*Kalahkan Kaneshiro*. Jaga HP tim sebelum serangan Piggytron.|Baca ABCs of Crafting.
+29|Sewa *The Running Dead*. Temui Yoshizawa rank 3.|Main biliar. Periksa buku Billiards Magician setelah bermain.|Gold|Yoshizawa3
+30|Beli The Art of Charm. Ajak Yusuke bertemu untuk rank 3.|TTS *Front*. Beli *Holy Stone* dari Chihaya seharga ¥100.000.||Yusuke3
+#Juli|Piramida dan liburan|Target • Knowledge 4, Guts 4, Proficiency 4, Kindness 3 dan Charm 3. Kejar Kawakami rank 10 agar malam sepulang dari Metaverse bisa dipakai lagi.
+1|Pinjam *Speed Reader* di perpustakaan. Buka Priestess dengan Makoto dekat perpustakaan. Perlu Knowledge 3.|Kawakami rank 8.|Barbarian’s head|Makoto1|Kawakami8|Kembalikan buku lama di perpustakaan 3F. Pinjam Speed Reader yang baru muncul lalu temui Makoto di luar ruangan.
+2|Baca *Speed Reader* di kereta. Temui Kawakami di sekolah untuk request. Lanjut ke Yusuke rank 4.|Temui Mishima dan terima ajakan Ryuji.||Yusuke4|Mishima3|Setelah membaca Speed Reader, periksa area depan ruang guru sebelum meninggalkan sekolah. Pastikan request guru muncul di menu sebelum perjalanan 6 Juli.
+3|Habiskan waktu dengan Ryuji.|Aojiru, lalu kembali ke Chihaya untuk request *Ending the Boyfriend’s Abuse*.
+4|Baca The Art of Charm. Dengarkan siswa di gerbang untuk request. Beli *Ghost Encounters* dan temui Yusuke rank 5.|Buka Devil dengan Ohya di Crossroads, Shinjuku.|Julius dan Augustus|Yusuke5|Ohya1
+5|Temui Makoto rank 2.|Buka Star dengan Hifumi di gereja Kanda. Perlu Charm 3.||Makoto2|Hifumi1
+6|Tamatkan Ghost Encounters. *Mementos* • Aiyatsbus 5 dan Chemdah 3, 4, 7. Utamakan request Chihaya dan Kawakami.|Tonton The Running Dead bagian 1.||||View Requests → cari nama target Kawakami dan Chihaya. Selesaikan keduanya sebelum meninggalkan Mementos supaya kunjungan tanggal 7 dan 8 tidak tersendat.
+7|Pinjam *Zorro, the Outlaw*. Temui Yoshizawa rank 4.|TTS *Narcotics*. Buka Fortune dengan Chihaya.|Milky Way → makanan tradisional → mi somen|Yoshizawa4|Chihaya1
+8|Baca Zorro. Ambil Luck Reading untuk Kindness. *Maruki rank 5*, batas sementara sampai September. Puji makanan dan dengarkan penjelasannya.|Pupuk tanaman dengan Mega Fertilizer, lalu Kawakami rank 9. Bebas memilih pertemanan.||Maruki5|Kawakami9|Kunjungi stan Fortune untuk Luck Reading → Kindness sebelum aktivitas lain. Jangan pilih hangout di sana. Pupuk tanaman malam ini sebelum menelepon.
+9|Ikuti sekolah.|Hifumi rank 2.|A triangle||Hifumi2
+10|Ikuti cerita.|Tamatkan The Running Dead.
+11|Ikuti persiapan ujian.|Hifumi rank 3.|Kenangan yang bertahan lama → Infinite → Forever||Hifumi3
+12|Sewa Jail Break. Datangi Takemi rank 6.|TTS *Vacation*, Akechi rank 3. Cek Knowledge 3 dan Charm 3.|Thievery|Takemi6|Akechi3
+13|Ujian hari pertama.||64° → Zhuge Liang → kepala orang barbar → sebagai pengganti kepala
+14|Ujian hari kedua.||Red king crab → mengacaukan ekonomi
+15|Ujian hari ketiga.||Raining cats and dogs → Demon guts
+16|Bagian ujian otomatis mengikuti Knowledge.
+17|Ikuti acara tim.|Aojiru, Luck Reading untuk Charm, lalu nonton dengan Ann.
+18|Ikuti pesta kembang api.|Buat alat infiltrasi.
+19|Pinjam *The Illusory Popess*. Temui Makoto rank 3.|TTS *Finals*. Ambil hadiah ujian Sojiro, lalu maksimalkan Kawakami untuk *Special Massage*.||Makoto3|Kawakami10|Klaim hadiah dengan bicara pada Sojiro. Gunakan telepon kuning sesudahnya. Setelah Temperance 10, cek opsi pijat di telepon setiap pulang dari Palace.
+20-21|Ikuti rangkaian cerita di Yongen-Jaya.|Tonton satu bagian Jail Break tiap malam. Target Proficiency 4.
+22|Ikuti penyelidikan tim.|Tamatkan The Illusory Popess.
+23|Lanjutkan cerita.|Buat alat infiltrasi.
+24|Ikuti pertemuan dan akses piramida bersama tim.
+25|Siapkan persediaan untuk piramida.|Buat lockpick dan simpan di slot berbeda.
+26|*Futaba* • Amankan jalur ke puncak piramida.|Minta pijat Kawakami. Luck Reading Kindness, pupuk tanaman, lalu Chihaya rank 2.|||Chihaya2|Siapkan pemulih dan amunisi elemen. Di kota cari pencuri yang membawa papirus lalu kembali ke Sphinx. Sebelum memilih pulang, cek status jalur harta di layar misi.
+27|Kirim calling card dan *kalahkan bos piramida* pada hari yang sama.|Pijat, TTS *Fireworks*, lalu buka Hanged Man dengan Iwai di Untouchable. Perlu Guts 4.|||Iwai1|Tuntaskan pertarungan dahulu. Begitu kembali di Leblanc, minta pijat dari telepon kuning sebelum mencoba pergi ke Central Street.
+28|Ambil Luck Reading Guts dan duduki sofa biru di toko furnitur Kichijoji. Temui Yusuke rank 6.|Nonton bersama Makoto dan terima undangan Akechi.||Yusuke6
+29|Ke akuarium Shinagawa bersama Akechi.|Kejar stat terendah dan terima ajakan Makoto.
+30|Habiskan siang bersama Makoto.|Chihaya rank 3.|||Chihaya3
+31|Minum Aojiru dan temui Makoto rank 4.|Iwai rank 2.||Makoto4|Iwai2
+#Agustus|Mengejar tiga stat pertama|Target • Knowledge, Charm dan Proficiency mencapai 5. Guts dan Kindness minimal 4. Kalau rank Confidant bergeser, cek ketersediaan di peta dan utamakan stat.
+1|Terima ajakan Yusuke di Leblanc untuk Charm.|Hifumi rank 4.|||Hifumi4
+2|Makoto rank 5.|Temui Chihaya untuk menambah kedekatan.||Makoto5
+3|Habiskan waktu bersama Ryuji untuk Charm.|TTS *Island*. Beli Master Swordsman di Jinbocho dan temui Hifumi rank 5.|||Hifumi5
+4|Temui Yusuke di kafe untuk Charm.|Kuis TV, pilih membawa lalu mengembalikan mobil. Temui Chihaya rank 4.|||Chihaya4
+5|Kerja di 777 untuk mengidentifikasi target request.|Luck Reading Kindness, lalu nonton bersama Yusuke. Terima ajakan Ann.||||Setelah membuka pesan Mishima, ambil shift di minimarket. Jika target belum teridentifikasi, ulang shift pada 7 Agustus dan cek menu Requests.
+6|Pergi ke Meiji Shrine dengan Ann.|Iwai rank 3.|||Iwai3
+7|Luck Reading Charm, Aojiru, lalu shift berikut di 777.|Yoshida rank 4.|||Yoshida4
+8|Temui Yusuke di Leblanc untuk Charm.|TTS *Courage*. Jika Kindness tertinggal, bersihkan Leblanc.
+9|Yusuke rank 7.|*Chihaya rank 5*. Affinity Reading menambah kedekatan tanpa menghabiskan waktu.||Yusuke7|Chihaya5|Setelah Fortune 5, minta Affinity Reading sehari sekali sebelum mulai pertemuan penting. Bawa Arcana yang cocok dengan orang yang ingin didekatkan.
+10|Affinity Reading untuk Sojiro, Luck Reading Guts. Kerja di Rafflesia. Jika diminta bunga kecil berwarna lembut, pilih Justice Jasmine, Fluorescent Freesia dan Enamored Orchid.|Tuntaskan Big Bang Challenge. *Cek Knowledge 5*. Jika belum, tambahkan sesi belajar saat hujan.||||Pergi ke stan dahulu. Aktifkan dua layanan berbeda, lalu ambil shift. Untuk tantangan burger terakhir, butuh Knowledge, Guts dan Proficiency minimal 4.
+11|Ajak Yusuke di Leblanc untuk Charm.|Affinity Sojiro, Luck Kindness, pupuk tanaman. Temui Yoshida rank 5.|||Yoshida5
+12|Yusuke rank 8.|Affinity Sojiro, lalu Ohya rank 2. *Cek Charm 5* untuk melanjutkan hubungan Makoto.||Yusuke8|Ohya2
+13|Temui Ryuji untuk Guts.|Hifumi rank 6.|||Hifumi6
+14|Aojiru lalu Takemi rank 7.|Yoshida rank 6. Terima ajakan Makoto.||Takemi7|Yoshida6
+15|Kunjungi Jinbocho bersama Makoto.|Ohya rank 3.|||Ohya3
+16|Makoto rank 6. Butuh Charm 5.|Chihaya rank 6.||Makoto6|Chihaya6
+17|Ryuji rank 9.|TTS *Sunburn*. Hifumi rank 7.||Ryuji9|Hifumi7
+18|Makoto rank 7.|Kejar Proficiency dengan merakit alat jika belum mendekati rank 5.||Makoto7
+19|Ann rank 9. Pilihan teman atau pasangan tidak mengunci ending.|Mishima rank 4.||Ann9|Mishima4
+20|*Yoshizawa rank 5*. Jalur Faith akan berlanjut pada Januari.|Sewa *Mouse M.D.* dan temui Iwai rank 4.||Yoshizawa5|Iwai4
+21|Ikuti acara tim.|Tonton Mouse M.D. untuk Kindness.
+22|Ikuti cerita utama.|Sojiro rank 4.|||Sojiro4
+23|Ikuti agenda tim.|Affinity Iwai lalu Iwai rank 5. *Cek Proficiency 5*.|||Iwai5
+24|Ikuti cerita.|Temui Akechi rank 4 di Kichijoji.|||Akechi4
+25|Lanjutkan cerita.|TTS *Sweltering*, lalu Sojiro rank 5.|||Sojiro5
+26|Lanjutkan acara liburan.|Kerja di *Crossroads*, Shinjuku. Ini juga membuka informasi untuk request.||||Crossroads → bicara dengan Lala Escargot dan pilih kerja. Siapkan Proficiency dan Charm 3 serta Guts 4. Bertemu Ohya di kursi bar memakai sesi yang berbeda.
+27|Ikuti cerita.|Akechi rank 5.|||Akechi5
+28|Ikuti agenda tim.|Pupuk tanaman dan ambil Affinity untuk Chihaya. Kerja di Crossroads dan bicara dengan pelanggan yang tampak menakutkan untuk Guts.
+29|Ikuti cerita.|Sojiro rank 6.|||Sojiro6
+30|Tuntaskan kegiatan liburan.|TTS *Hacking*, temui Chihaya rank 7.|||Chihaya7
+31|Selesaikan acara sebelum sekolah dimulai.|Baca dua bab Master Swordsman.||Futaba1
+#September|Pelabuhan luar angkasa|Target • Kelima Social Stats rank 5. Cek lagi lewat menu Stats. Prioritaskan Maruki begitu batas rank 5 terbuka.
+1|Kembali ke sekolah.|Ambil request Chihaya, *Debunking the Psychic*.||||Bicara dengan Chihaya dan pilih menghabiskan waktu agar memperoleh nama target. Cek Debunking the Psychic sebelum 6 September.
+2|Beli Calling Postcard di Shibuya. Futaba rank 2, perlu Kindness 4.|TTS *Typhoon*. Temui Mishima rank 5.||Futaba2|Mishima5
+3|Ikuti sekolah.|Ambil request Hifumi, *Upstaging the Stage Mother*.|Prosperity|||Ke gereja Kanda dengan Knowledge 5. Setelah pertanyaan pembuka pilih opsi 1 bahwa cara itu tidak akan berhasil. Sisanya bebas. Pastikan request ibunya masuk.
+4|Aojiru, tanya Angry Gamer di arcade Shibuya. Ambil request Takemi *Bad Medicine*.|Gunakan malam untuk stat terendah atau ajak penyerang fisik ke Jazz Club untuk Charge.||||Central Street → arcade → Angry Gamer dahulu. Lalu ke klinik dengan Charm 4. Saat Takemi bilang tak punya sekutu, pilih 3 “I’m your ally.” untuk menjaga opsi romantis. Jawaban lain bebas.
+5|Beli kartu pos lagi. Jika Kindness tertinggal, kerja di toko bunga.|Main biliar atau tonton lanjutan Mouse M.D.
+6|*Mementos* • Dahulukan request Takemi, Chihaya dan Hifumi. Lawan target *Winners Don’t Use Cheats* di Akzeriyyuth 5 sekali untuk membuka jalur Shinya. Kembali nanti setelah belajar tekniknya.||Chronostasis|||Setelah serangan terus meleset, tinggalkan pertarungan sesuai arahan tim. Tanyakan King di arcade Shibuya saat kembali ke kota, kemudian ke Akihabara ketika kota itu terbuka.
+7-13|Ikuti perjalanan sekolah. Pilih teman jalan yang kamu suka pada 10 September. Semua pilihan aman untuk ending.
+14|Lanjutkan agenda sekolah.||Money loans for collateral
+15-16|Ikuti alur cerita yang menghubungkan tim dan target berikutnya. Belum ada pilihan ending.
+17|Ikuti acara tim sepulang sekolah.||Cats eating human tongues
+18|Lanjutkan cerita.|Selesaikan *Master Swordsman*. Cek Guts 5.
+19|Beli kartu pos dan temui Yusuke rank 9.|TTS *Festival*. Temui Hifumi rank 8.||Yusuke9|Hifumi8
+20|Temui Makoto rank 8. Mulai sekarang cek ketersediaan konselor sekolah.|Ohya rank 4.||Makoto8|Ohya4
+21|Temui Shinya di arcade Akihabara, minta bantuan Futaba di depan Leblanc lalu kembali ke Shinya untuk membuka Tower. *Cek Kindness 5*.|Kirim kartu pos ke Ohya. Temui Akechi rank 6 setelah anggota tim baru bergabung.|Central Europe|Shinya1|Akechi6|Pergi ke arcade Akihabara → minta Shinya mengajar → kembali ke Futaba di Yongen → kembali ke anak itu. Malamnya masukkan kartu pos lewat kotak pos di Yongen sebelum bertemu Akechi di Leblanc.
+22|Ikuti undangan Hifumi ke Akihabara atau kejar stat yang kurang.|Kuis TV, jawab sepuluh tahun penjara. Temui Yoshida rank 7.|||Yoshida7
+23|*Maruki rank 6* di Practice Building. Tawarkan kopi, setujui permintaannya dan tanyakan apa yang terjadi.|Ohya rank 5.||Maruki6|Ohya5
+24|Futaba rank 3. Gunakan Luck Reading jika masih butuh Kindness.|Lihat menu Stats. Jika ada yang belum 5, pilih kegiatan di Social Stats di atas kalender.|20 putih dan 12 hitam|Futaba3
+25|Makoto rank 9 atau kerja di toko bunga jika Kindness kurang.|Jazz Club untuk Concentrate atau kejar stat yang tertinggal.||Makoto9
+26|Temui Shinya rank 2.|Buat item kerusakan elemen untuk Baton Pass saat melawan Okumura.||Shinya2||Di meja kerja loteng, pilih alat tempur. Siapkan beberapa item Psy dan Wind satu sasaran agar rekan tanpa elemen yang tepat bisa memulai Baton Pass.
+27|*Maruki rank 7*. Jika belum siap naik, gunakan Affinity Reading dan kejar pada Oktober.|Chihaya rank 8.||Maruki7|Chihaya8
+28|Futaba rank 4. Cek stok item angin dan Psy.|TTS *Ranking*, Hifumi rank 9.|Phantom → Vibration → Syndrome|Futaba4|Hifumi9
+29|*Okumura* • Amankan rute ke harta lewat jalur produksi dan airlock.|Pijat Kawakami. Kuis TV, pilih membocorkan kejahatan orang lain. Temui Ohya.|Imperial Household Agency||Ohya6
+30|Kirim calling card.|Siapkan tim untuk beberapa gelombang robot. Simpan sebelum pertarungan.||||Sebelum mengirim kartu, siapkan Haru untuk Psy dan Morgana untuk Wind. Tambahkan pemegang Dekaja jika ada. Jangan habiskan seluruh item elemen pada gelombang awal.
+#Oktober|Ujian dan kasino|Pertahankan kelima stat di rank 5. Sisakan beberapa hari untuk dua kunjungan ke kasino, lalu prioritaskan Councillor dan Justice.
+1|*Kalahkan Okumura*. Lihat urutan kelemahan di panduan Palace di bawah. Habisi satu gelombang dalam dua putaran.|Baca buku untuk stat yang kurang.
+2|Maksimalkan Yusuke jika tersedia.|Yoshida rank 8.||Yusuke10|Yoshida8
+3|Ikuti kunjungan khusus lewat cerita.||Stars
+4|Temui Ryuji hingga rank 10.|Pakai kartu pos untuk Hifumi lalu temui Chihaya.||Ryuji10|Chihaya9
+5|Kirim kartu pos ke Iwai dan temui Futaba.|Maksimalkan Hifumi jika sudah siap.||Futaba5|Hifumi10
+6|Temui Shinya di Akihabara.|TTS *Black*. Maksimalkan Chihaya bila siap.|Joseph-Ignace Guillotin|Shinya3|Chihaya10
+7|Temui Ann hingga rank 10.|Mishima di Akihabara.||Ann10|Mishima6
+8|Temui Makoto hingga rank 10.|Iwai di toko senjata.||Makoto10|Iwai6
+9|Ikuti acara tim.|Kejar Iwai atau rakit alat.|||Iwai7
+10|Temui Shinya.|TTS *Halloween*, temui Ohya di Crossroads.||Shinya4|Ohya7
+11|Ikuti acara sekolah.||Bouba
+12-13|Cerita utama mengambil sebagian besar waktu.|Jika Knowledge masih kurang, belajar di Leblanc tiap malam yang tersedia.
+14|*Cek Maruki*. Prioritaskan konseling sampai rank 9. Jika masih 6, kejar rank 7 hari ini. Jika jadwal konseling aman, temui Takemi.|Temui Sojiro rank 7. Butuh Kindness 5.||Takemi8|Sojiro7|Jika Councillor sudah 7 atau lebih dan konseling tidak perlu dikejar hari ini, ambil sesi Takemi 8 setelah Bad Medicine. Bila Maruki baru 6, prioritaskan dia.
+15|Temui Shinya.|Ambil request Iwai di Untouchable jika sudah tersedia.||Shinya5||Ke Untouchable dengan Guts 5. Di pertemuan tambahan setelah rank 7 pilih 2 → 1 → bebas. Tuntaskan Shady Deal in the Shadows untuk membuka rank 8.
+16|Temui Futaba.|Lanjutkan Sojiro sampai mendapat request.||Futaba6|Sojiro8
+17|Ujian hari pertama.||32 sisi → sebelumnya satu warna → foto hitam putih
+18|Ujian hari kedua.||Charles-Henri Sanson → profesi turun-temurun
+19|Ujian hari ketiga.||Slave labor → 3 bees in all of Europe
+20|Penyelesaian ujian otomatis.|Baca buku atau buat alat infiltrasi.
+21|Ikuti cerita.|Ambil Affinity Reading jika Confidant prioritas belum siap naik.
+22|Ikuti agenda tim.|Gunakan slot malam untuk Akechi bila belum rank 6 dan dia tersedia.|15
+23|Ikuti alur utama.|Temui Mishima.
+24|Lihat hasil ujian dan temui Sojiro untuk hadiah.|Ambil request Ohya jika siap.|Memory bias|||Setelah Devil 7, kembali ke Crossroads dan pilih bicara dengan Ohya. Pastikan Fighting for Truth masuk daftar sebelum masuk Mementos berikutnya.
+25-29|Ikuti rangkaian festival sekolah dan pengenalan kasino. Pilihan teman festival bebas.|Pada malam bebas, utamakan Justice 6, lalu siapkan bekal.
+30|Temui Shinya untuk menambah rank Tower.|Temui Yoshida sebelum masa kampanyenya berakhir.||Shinya6|Yoshida9
+31|Cek Maruki dahulu. Jika sudah aman, temui Haru di atap sekolah untuk membuka Empress.|TTS *Stalls*. Periksa lagi lima stat dan siapkan save terpisah untuk November.||Haru1
+#November|Batas waktu Councillor|Wajib • Councillor rank 9 paling lambat 17 November. Justice 8 untuk adegan tambahan. Jangan lewatkan pilihan tanggal 20.
+1|Jika Maruki masih kurang, utamakan dia saat tersedia. Alternatifnya, temui Futaba di depan Leblanc untuk request Sojiro. Siapkan Joker untuk duel.|Temui Sojiro setelah request selesai.|||Sojiro9|Bicara langsung dengan Futaba di luar Leblanc untuk The Money-grubbing Uncle. Pergi bersamanya tanpa mengumpulkan semua tim. Siapkan pemulih sebelum memulai.
+2|Prioritaskan Maruki bila muncul, lalu Futaba untuk membuka request berikutnya.|*Akechi rank 7*. Saat diminta bergabung, jawab *You’re my rival*. Tegaskan lagi persaingan kalian di telepon.|A share of stolen goods|Futaba7|Akechi7
+3|Temui Shinya atau kejar stat terakhir.|Maksimalkan Sojiro bila siap.||Shinya7|Sojiro10
+4|*Maruki rank 8* atau lebih. Tanya maksudnya, ucapkan terima kasih untuk makanan dan tegaskan kesepakatan.|TTS *Reward*. Temui Mishima.|A sword|Maruki8|Mishima7|Kalau Maruki sudah aman, temui Shinya untuk rank 8. Setelah menerima SMS, tuntaskan A Mother’s Aggression di Mementos sebelum rank 9.
+5|*Mementos* • Kembali ke Akzeriyyuth 5 setelah bertemu Shinya. Tuntaskan request teman yang terbuka, termasuk Iwai, Ohya dan Futaba.|Pijat lalu temui Iwai jika request selesai.|||Iwai8|Di markas, periksa juga The Killer Who Cleans Up Trash untuk kartu High Counter dan The Lovesick Cyberstalking Girl untuk resep Bugs. Seusai Tower 1, pakai Down Shot pada gamer curang.
+6|Ambil undangan Asakusa atau benahi stat terakhir.|Selesaikan Sun bersama Yoshida bila tersedia.|||Yoshida10
+7|Cari Maruki jika belum rank 9. Bawa Persona Councillor dan gunakan Affinity Reading sebelumnya.|Temui Ohya atau Akechi bila tersedia.||Maruki9|Ohya8|Cek kartu Councillor di menu Confidants. Jika masih 8, mampir ke Fortune lebih dulu bila layanan tersedia lalu temui Maruki di Practice Building 1F. Sisakan tanggal 11, 16 dan 17 sebagai cadangan. Jika Councillor sudah 9 dan request Shinya selesai, lanjutkan Tower.
+8|Cek Maruki dulu. Alternatifnya, Haru di atap sekolah. Perlu Proficiency 5 untuk rank 2.|Temui Iwai.|Any age|Haru2|Iwai9
+9|Utamakan Councillor, lalu Futaba.|Mishima atau Affinity Reading untuk Justice.||Futaba8|Mishima8
+10|Temui Futaba atau Confidant tim yang hampir maksimal.|Temui Ohya di Shinjuku.|Mata gagak sulit dilihat|Futaba9|Ohya9
+11|*Target aman Maruki rank 9*. Jika tidak ada di sekolah, cek lagi 14–17 November. Alternatifnya temui Haru.|Gunakan Affinity Reading untuk Akechi jika belum siap duel. Lanjutkan Ohya jika tersedia.||Haru3|Ohya10
+12|Selesaikan rank Futaba bila bisa.|Temui Iwai atau siapkan Persona yang tahan Bless dan Curse untuk duel.|Karena suaranya sintetis|Futaba10|Iwai10
+13|Temui Takemi di klinik.|Cek Yoshida bila belum maksimal. Simpan sebelum dua hari di kasino.||Takemi9
+14|*Sae* • Telusuri kasino sampai High Limit Lobby. Keluar saat harus mengubah persepsi di dunia nyata.|Pijat, TTS *Bashing*. Temui Mishima.|Karena ketinggian||Mishima9|Lantai anggota harus dibuka sebelum tim kembali ke dunia nyata. Kalau tim menolak maju setelah memperoleh High Limit Card, ikuti rencana mengunjungi gedung pengadilan dahulu.
+15|Kembali ke kasino setelah kunjungan dunia nyata. *Pastikan rute ke harta terbuka*.|Pijat untuk memulihkan slot malam. *Akechi rank 8* • menangkan duel dan jawab *I accept*.|Kepalanya dipajang||Akechi8|Masuk lagi lewat safe room terakhir. Setelah keluar dari kasino minta pijat, simpan terpisah, bawa Persona tahan serangan fisik, Bless dan Curse. Joker akan duel sendirian.
+16|Ke markas untuk membahas calling card yang dijadwalkan otomatis. Jika Councillor belum 9, *temui Maruki hari ini*.|Siapkan save cadangan. Cek rank Akechi untuk bonus.
+17|*Batas akhir Maruki rank 9*. Cek menu Confidants. Jika tertinggal satu rank, temui dia sebelum mengganti hari.|Kesempatan terakhir mengejar Justice 8 jika tersedia.|Cochleoid|Maruki9
+18|*Councillor rank 10 otomatis* jika syarat terpenuhi. Jika tidak, muat save sebelum 18 November untuk rute Royal.|Persiapkan bos dan simpan.||Maruki10
+19|*Kalahkan bos kasino*. Saat roulette berjalan, perhatikan trik pada meja. Simpan di slot terpisah ketika diminta sebelum interogasi.|||||Pisahkan save dari tanggal 17. Saat game menawarkan save setelah pelarian, gunakan slot baru sehingga kamu bisa mengulang interogasi tanpa melawan bos lagi.
+20|*Pilihan ending*. Jangan ungkap identitas teman. Jawab *No* atau *Never heard of them*, lalu *There were no such people*. Ikuti rencana tim soal ponsel.
+21-23|Ikuti konsekuensi interogasi. Jika kredit sudah tampil, muat save sebelumnya dan lindungi identitas tim.|Saat punya waktu, pulihkan stok alat.
+24|Ikuti cerita utama.|Kuis TV, ketua majelis yang memutuskan. Gunakan malam bebas untuk Confidant.
+25-26|Kejar Haru di atap sekolah. Gunakan Affinity Reading bila belum siap naik.|Temui Confidant yang masih membutuhkan request.||Haru4,Haru5||Urutan sesi Haru yang disarankan adalah rank 4 pada 25 November lalu 5 pada 26 November. Kalau belum UP, gunakan Affinity Reading sebelum berbicara.
+27|Jika berteman, temui Takemi. Gunakan sisa waktu untuk stat yang tertinggal.|Jika berpacaran, cek klinik malam ini untuk rank 10. Jika sudah selesai, siapkan bekal.||Takemi10
+28|Kunjungi Haru.|TTS *Charisma*, lalu aktivitas bebas.||Haru6
+29-30|Mulai memetakan kapal. Di hari bebas, prioritaskan Haru atau Confidant tim sebelum Desember.|Periksa stok pemulih SP dan kemampuan debuff.||Haru7
+#Desember|Kapal dan kedalaman Mementos|Amankan harta kapal sebelum tenggat dan tolak tawaran pada 24 Desember. Sisakan save sebelum masuk Mementos.
+1-3|Kejar Haru, Shinya atau Yoshizawa. Dahulukan Faith 5 jika ingin melanjutkan hubungan pada Januari.|TTS *Influenza* pada 2 Desember. Pakai malam lain untuk biliar atau kelengkapan tim.||Haru8,Haru9,Shinya10||Urutan opsional jika semua tersedia, Haru 8 pada 1 Desember, Haru 9 tanggal 2, lalu Shinya 10 tanggal 3. Jika jadwal bergeser, ubah rank di panduan dialog.
+4|Cek semua Social Stats. Ambil Luck Reading lalu kerjakan stat terakhir bila perlu.|Jazz Club untuk Heat Riser jika tim memerlukannya.
+5-6|Maksimalkan Haru atau Confidant tim. Bila butuh dua kunjungan ke kapal, mulai sekarang.|Buat alat infiltrasi, terutama item elemen dan pemulih.||Haru10
+7|Selesaikan kegiatan yang tertunda.|TTS *Illuminate*. Gunakan Affinity Reading untuk anggota tim.
+8|Kejar anggota tim yang hampir maksimal.|Kuis TV, pilih percobaan pembunuhan.
+9-10|Cadangan untuk menyusuri kapal lebih awal. Bila sudah menemukan rute, kamu boleh menuntaskannya lebih cepat.|Gunakan pijat Kawakami setelah masuk Metaverse.
+11|Periksa bekal, Persona dan perlengkapan semua anggota tim.|Jazz Club untuk Debilitate.
+12|*Shido* • Kumpulkan lima surat dan amankan jalan menuju harta. Ketika merenung soal Akechi, pilih *I want to keep our promise* untuk jalur bonus.|TTS *Approval* bila tersedia.||||Cek jumlah surat di menu sebelum kembali ke aula utama. Siapkan Joker untuk duel, simpan di safe room dan pastikan jalur ke Treasure sudah terbuka sebelum keluar.
+13|Cadangan untuk menutup jalur kapal jika belum selesai. Jangan tunda lagi.|Gunakan save berbeda dan siapkan penyembuh.
+14|Kirim kartu dan *kalahkan Shido*. Siapkan Joker untuk fase satu lawan satu.|Malam bebas. Jika tenaga habis, gunakan telepon Leblanc untuk pijat lalu beli bekal di klinik saat tersedia.
+15|Pastikan kapal sudah selesai. Lanjutkan hubungan yang tertinggal.|Kuis TV, pilih larangan untuk buronan.
+16|Masuk Mementos bila butuh level, uang atau request. Buka jalur Sheriruth hingga penghalang terakhir.|Pijat lalu lengkapi peralatan tim.||||Gunakan markas untuk menyelesaikan request tersisa. Turun sampai paling bawah Sheriruth dan aktifkan tempat istirahat. Selesaikan Strength 10 sebelum rangkaian akhir tahun.
+17-18|Hari cadangan untuk Faith 5, Social Stats dan anggota tim.|Siapkan suplai pemulih HP, SP dan status.
+19|Ikuti agenda cerita.|TTS *Christmas*. Belajar jika Knowledge belum 5.
+20|Ujian akhir tahun hari pertama.||D → lebih dari satu miliar yen → kepalanya dipajang → pertunjukan publik
+21|Ujian hari kedua.||Hearts → Attend
+22|Selesaikan ujian. *Cek Faith 5* untuk konten bonus dan selesaikan persiapan terakhir.|Buat kopi di konter Leblanc atau rapikan stok pemulih sebelum pertempuran akhir tahun.|Japan → Dreadnought
+23|Cek hasil ujian. Pastikan kamu punya save terpisah untuk besok.|Temui Sojiro untuk hadiah ujian.
+24|*Mementos Depths* • Capai dasar penjara, ikuti cerita dan *tolak kesepakatan* di Velvet Room. Satukan tim, naik ke puncak dan menangkan pertarungan.|||||Di dasar penjara buka pintasan. Kembali ke pintu masuk untuk pulih jika perlu. Setelah percakapan di Velvet Room cari anggota tim di sel sebelum meninggalkan area.
+25-31|Ikuti acara akhir tahun. Pilihan teman bebas. Dengan Councillor maksimal, cerita akan berlanjut ke semester ketiga.
+#Januari|Semester ketiga|Tolak tawaran 9 Januari. Rute terakhir membutuhkan kunjungan ke Palace, Mementos dan kembali ke Palace. Jangan sisakan semuanya untuk satu hari.
+1-2|Ikuti perayaan tahun baru dan kejadian yang terasa berbeda. Simpan sebelum memasuki lokasi baru.
+3-8|Ikuti penanda peta. Temui rekan satu per satu dan ajak mereka mengingat kenyataan semula.|||||Setiap hari tanya Morgana, buka peta kota dan pilih lokasi dengan ikon anggota tim yang aktif. Bicara sampai adegan selesai sebelum lanjut ke hari berikutnya. Contoh urutan yang bisa dicoba sesuai ikon aktif di peta.
+9|*Tolak tawaran* untuk menetap di realitas baru dengan opsi pertama, *I can’t accept this reality*. Pertahankan keputusanmu saat dikonfirmasi.
+10|Ikuti pertemuan tim dan siapkan rencana infiltrasi.
+11|*Laboratorium* • Capai ruang monitor saat misi cerita. Ada penghalang yang terhubung ke Mementos.||Jumlahnya sangat banyak → Eight Million Gods|||Dekati pintu di depan auditorium, kalahkan penjaga, naiki tumpukan kotak dan gunakan grappling hook ke lift. Berhenti saat tim meminta penyelidikan Mementos.
+12|Ikuti cerita sampai kegiatan bebas dibuka lagi.
+13|Temui Ann untuk awakening ketiga jika Lovers sudah 10. Jika belum, lanjutkan hubungannya.|Persiapkan pemulih dan manfaatkan waktu bebas untuk stat tersisa.
+14|Temui Ryuji untuk awakening atau lanjutkan rank.|TTS *Resolution*.|Iwate
+15|Temui Futaba jika Hermit sudah maksimal. Alternatifnya, cek request baru.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.
+16|Temui Yusuke untuk awakening ketiga atau lanjutkan Emperor.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.
+17|Temui Makoto untuk awakening ketiga atau lanjutkan Priestess.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.
+18|Temui Haru untuk awakening ketiga atau lanjutkan Empress.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.|Impressive
+19|*Yoshizawa rank 6* jika sudah mencapai Faith 5 sebelum liburan. Bawa Persona Faith.|TTS *Dionysus*.||Yoshizawa6
+20|Hari cadangan untuk tim atau masuk Mementos lebih awal jika jalur Da’at sudah tersedia.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.
+21|Kejar Yoshizawa rank 7.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.|A snake|Yoshizawa7
+22|Kejar Yoshizawa rank 8.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.||Yoshizawa8
+23|Kejar Yoshizawa rank 9. Pilihan hubungan bebas.|TTS *Lachesis*.||Yoshizawa9
+24|Temui anggota tim yang tertinggal atau lengkapi stok sebelum Mementos.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.|Kind-hearted → Negative → Resentful
+25|Targetkan Faith 10. Kalau belum dekat, utamakan misi utama.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.||Yoshizawa10
+26|*Mementos* • Masuk jalur Da’at dan capai *Cognitive Control Room*. Aktifkan panel agar penghalang di laboratorium terbuka.|Malam bebas. Siapkan kopi di konter Leblanc untuk memulihkan SP, atau cek Jazz Club di Kichijoji jika ingin melatih anggota tim.||||Dari markas pilih Mementos. Ikuti penanda Da’at sampai ruang kontrol di ujung jalur. Periksa konsol dan tunggu konfirmasi penghalang berubah sebelum pulang.
+27|*Laboratorium* • Kembali ke penghalang, selesaikan tes dan puzzle warna sampai jalur ke harta terbuka. Cek status misi sebelum keluar.|TTS *Orochi*.|Teman dari teman dari teman|||Gunakan safe room di dekat monitor. Periksa pintu yang sebelumnya terkunci. Catat rekaman dan jawaban tes dari panduan di bawah. Jangan pulang sebelum rute ke Treasure dinyatakan aman.
+28-29|Hari cadangan untuk laboratorium. Pastikan status misi menyatakan rute ke harta sudah ditemukan.|Pada 29 Januari, Jazz Club menawarkan Spell Master untuk menghemat SP.
+30-31|Periksa ulang rute dan maksimalkan anggota tim yang masih tertinggal. Siapkan beberapa Persona dengan variasi elemen.|Simpan sebelum rangkaian terakhir.
+#Februari|Keputusan terakhir|Rute harta harus siap sebelum 2 Februari. Gunakan save terpisah sebelum percakapan malam.
+1|*Hari terakhir mengamankan rute*. Jika sudah beres, gunakan kesempatan untuk memperkuat tim dan membeli item SP.|Cek peralatan, item pemulih dan Persona cadangan.
+2|Jika Faith maksimum, temui Yoshizawa. Calling card mengikuti cerita.|*Tolak tawaran terakhir* lewat opsi pertama, *I can’t*. Tegaskan pada Akechi bahwa tim akan menghentikan Maruki. Jangan menerima realitas pengganti.
+3|*Pertarungan terakhir*. Putus tentakel melalui kelemahan dan Baton Pass. Fokus ke pusat saat pertahanan terbuka. Ikuti fase lanjutan sampai selesai.|||||Bawa empat penyerang dengan elemen berbeda, cadangan item pemulih SP serta penyembuh status. Baca larangan tiap giliran sebelum memilih serangan.
+4-13|Kalender melompat mengikuti cerita. Tidak ada kegiatan wajib untuk membuka ending.
+14|Acara Valentine. Pilihan pasangan tidak mengubah jalur ending.
+15-28|Waktu berlalu otomatis hingga epilog. Tidak ada target stat tambahan.
+#Maret|Epilog|Jalur utama selesai. Kamu masih bisa berpamitan dan menyiapkan data untuk New Game Plus.
+1-13|Ikuti lompatan waktu cerita. Tidak ada hari bebas yang perlu diatur.
+14|Acara White Day mengikuti pilihan hubunganmu.
+15-18|Ikuti transisi menuju akhir tahun ajaran.
+19|Berpamitan dengan Confidant yang tersedia. Kunjungi teman rank 10 untuk menerima kenang-kenangan sebelum kembali ke Leblanc.|||||Mulai dari Yongen, cek Shibuya, sekolah, Kanda, Shinjuku, Kichijoji dan Akihabara di peta. Selesaikan semua tanda perpisahan yang kamu inginkan sebelum memilih pulang.
+20|Selesaikan percakapan terakhir dan tonton kredit sampai habis. Simpan *clear data* di slot baru agar save sebelumnya tetap ada.

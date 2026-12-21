@@ -1,0 +1,353 @@
+.language {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 3px;
+  border-radius: 10px;
+}
+.language button {
+  font-size: 12px;
+  color: var(--dim);
+  line-height: 1;
+  font-weight: 650;
+  width: 34px;
+  height: 30px;
+  border-radius: 7px;
+}
+.language button:hover {
+  color: var(--ink);
+  background: var(--soft);
+}
+.language button[aria-pressed="true"] {
+  background: var(--gold);
+  color: #161616;
+}
+.navtools {
+  gap: 14px;
+}
+.navwrap {
+  gap: clamp(30px, 4.3vw, 76px);
+}
+.reader.wright .mini-cover {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+}
+.results img {
+  object-fit: cover;
+}
+.cards:not(.as-list) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.cards:not(.as-list) .game-card {
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  border-radius: 16px;
+}
+.cards:not(.as-list) .cover {
+  width: 100%;
+  height: auto;
+  max-width: none;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  object-position: 50% 0%;
+  border-radius: 0;
+  margin: 0;
+}
+.cards:not(.as-list) .royal .cover {
+  object-position: 50% 28%;
+}
+.cards:not(.as-list) .card-body {
+  padding: 18px;
+  flex: 1;
+  justify-content: flex-start;
+}
+.cards:not(.as-list) .game-card h3 {
+  font-size: clamp(18px, 1.42vw, 22px);
+  margin: 10px 0 8px;
+}
+.cards:not(.as-list) .game-card p {
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.cards:not(.as-list) .game-card .save {
+  background: #0e1019c9;
+  color: white;
+  top: 10px;
+  right: 10px;
+  border: 1px solid #ffffff30;
+  width: 33px;
+  height: 35px;
+  backdrop-filter: blur(8px);
+  border-radius: 9px;
+}
+.cards:not(.as-list) .game-card .save.marked {
+  color: var(--gold);
+}
+.cards:not(.as-list) .save svg {
+  width: 18px;
+}
+.cards:not(.as-list) .card-end {
+  padding-top: 16px;
+}
+.cards:not(.as-list) .genre {
+  font-size: 11px;
+  padding: 6px 8px;
+}
+.cards:not(.as-list) .count {
+  font-size: 12px;
+}
+.as-list .wright .cover {
+  object-fit: contain;
+  aspect-ratio: 1;
+  background: var(--bg);
+}
+.hero.wright .hero-inner p {
+  max-width: min(49%, 490px);
+}
+@media (max-width: 1110px) {
+  .navwrap {
+    gap: 26px;
+  }
+  .navtools {
+    gap: 9px;
+  }
+  nav {
+    gap: 22px;
+  }
+  .navtools .search {
+    max-width: 190px;
+  }
+  .cards:not(.as-list) .card-body {
+    padding: 14px;
+  }
+  .cards:not(.as-list) {
+    gap: 13px;
+  }
+  .cards:not(.as-list) .meta {
+    gap: 6px;
+  }
+}
+@media (min-width: 901px) and (max-width: 990px) {
+  .navtools .search {
+    width: 39px;
+    padding: 0;
+    justify-content: center;
+  }
+  .navtools .search span,
+  .navtools kbd {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .cards:not(.as-list) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .reader.wright .mini-cover {
+    width: 90px;
+    height: 90px;
+  }
+}
+@media (max-width: 720px) {
+  .navwrap {
+    gap: 0;
+  }
+  .language button {
+    width: 29px;
+    height: 25px;
+    font-size: 11px;
+  }
+  .navtools {
+    gap: 7px;
+  }
+  .hero.wright .hero-inner p {
+    max-width: 455px;
+  }
+  .cards:not(.as-list) {
+    gap: 12px;
+  }
+  .cards:not(.as-list) .game-card h3 {
+    max-width: none;
+    padding: 0;
+    font-size: 17px;
+  }
+  .cards:not(.as-list) .cover {
+    aspect-ratio: 1.28;
+  }
+  .cards:not(.as-list) .card-body {
+    padding: 13px;
+  }
+  .cards:not(.as-list) .game-card p {
+    display: none;
+  }
+  .cards:not(.as-list) .game-card .save {
+    height: 30px;
+    width: 29px;
+    top: 6px;
+    right: 6px;
+  }
+  .cards:not(.as-list) .meta .dot,
+  .cards:not(.as-list) .count svg {
+    display: none;
+  }
+  .cards:not(.as-list) .meta {
+    justify-content: space-between;
+    width: 100%;
+    gap: 2px;
+  }
+  .cards:not(.as-list) .card-end {
+    padding-top: 6px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .cards:not(.as-list) .card-end > span {
+    font-size: 12px;
+  }
+  .cards:not(.as-list) .card-end small {
+    font-size: 11px;
+  }
+  .cards:not(.as-list) .genre {
+    font-size: 10px;
+    padding: 5px;
+  }
+  .cards:not(.as-list) .count {
+    font-size: 11px;
+  }
+}
+@media (max-width: 420px) {
+  .cards:not(.as-list) {
+    gap: 10px;
+  }
+  .cards:not(.as-list) .card-body {
+    padding: 10px 11px 13px;
+  }
+  .cards:not(.as-list) .game-card h3 {
+    font-size: 15px;
+  }
+  .navtools {
+    gap: 4px;
+  }
+  .navtools .ico,
+  .navtools .search {
+    width: 31px;
+  }
+}
+@media (max-width: 360px) {
+  .navtools .ico,
+  .navtools .search {
+    width: 26px;
+  }
+  .brand {
+    font-size: 21px;
+    gap: 5px;
+  }
+  .brand img {
+    width: 32px;
+  }
+  .cards:not(.as-list) .genre,
+  .cards:not(.as-list) .count {
+    font-size: 9px;
+  }
+  .cards:not(.as-list) .card-body {
+    padding-inline: 8px;
+  }
+}
+.cards:not(.as-list) .cover {
+  aspect-ratio: 1/1;
+}
+.cards:not(.as-list) .game-card .save {
+  top: auto;
+  bottom: 14px;
+  right: 12px;
+  background: transparent;
+  color: var(--dim);
+  border: none;
+  backdrop-filter: none;
+}
+.cards:not(.as-list) .game-card .save:hover,
+.cards:not(.as-list) .game-card .save.marked {
+  color: var(--accent);
+}
+.cards:not(.as-list) .card-end {
+  padding-right: 32px;
+  flex-wrap: wrap;
+}
+.cards:not(.as-list) .game-card .card-end small {
+  font-size: 11px;
+}
+.hero.slide-justice .hero-art,
+.reader.slide-justice .reader-bg {
+  left: 46%;
+  width: 114%;
+  object-position: 0% 12%;
+}
+.hero.slide-trials .hero-art,
+.reader.slide-trials .reader-bg {
+  left: 0;
+  width: 102%;
+  object-position: 90% 27%;
+}
+.hero.slide-justice .shade,
+.reader.slide-justice .reader-fade {
+  background:
+    linear-gradient(90deg, #111823 44%, #121b28e0 47%, transparent 59%),
+    linear-gradient(0deg, #0709189c, transparent 32%);
+}
+@media (max-width: 720px) {
+  .hero.slide-justice .hero-art,
+  .hero.slide-trials .hero-art {
+    width: 100%;
+    left: 0;
+    object-position: 0% 20%;
+  }
+  .hero.slide-trials .hero-art {
+    object-position: 97% 30%;
+  }
+  .hero.slide-justice .shade {
+    background: linear-gradient(
+      0deg,
+      #111319 42%,
+      #111319db 50%,
+      transparent 78%
+    );
+  }
+  .cards:not(.as-list) .game-card .save {
+    bottom: 5px;
+    right: 4px;
+  }
+  .cards:not(.as-list) .card-end {
+    padding-right: 22px;
+  }
+}
+@media (max-width: 370px) {
+  .cards:not(.as-list) .card-end > span {
+    font-size: 11px;
+    gap: 3px;
+  }
+  .cards:not(.as-list) .card-end svg {
+    display: none;
+  }
+}
+.cards:not(.as-list) .wright .cover {
+  aspect-ratio: 1.08;
+  object-fit: contain;
+  object-position: 50% 50%;
+  background: #fff;
+}
+.cards:not(.as-list) .royal .cover {
+  aspect-ratio: 1.08;
+}
+.cards:not(.as-list) .game-card.wright:last-child .cover {
+  background: var(--panel);
+}
+.results img {
+  border-radius: 6px;
+}

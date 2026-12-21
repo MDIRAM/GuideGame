@@ -1,0 +1,155 @@
+#Ryuji|Chariot|Shujin → Classroom Building 2F, koridor luar kelas. Saat libur cari di arcade Central Street, Shibuya.|Mulai otomatis pada 12 April. Simpan Persona Chariot seperti Agathion. Saat rank 6, tunggu pesan malam untuk menyelidiki pelatih.
+2|1---|Bilang kamu mengandalkannya. Pertanyaan tentang tim lama dan telepon bebas.
+3|111|Ajak berdamai → tenangkan Ryuji → bilang kamu paham kenapa dia marah.
+4|21|Tanya apakah dia khawatir soal temannya → puji kemajuan latihannya.
+5|2121|Tebak bubuk protein → dia terlihat bimbang → kritik sikap pelatih → yakinkan kamu akan membantu.
+6|3-1--3|Tawarkan tempat latihan di rumahmu → setujui idenya di pertanyaan ketiga → saat ditelepon, tanyakan apakah dia seharusnya membalas pukulan.
+7|211|Terima SMS malam. Ajak bicara Takeishi → bilang keputusan Ryuji keren → dorong dia mencoba. Jika terlewat, cek undangan berikutnya.
+8|--122|Kamu cuma menonton → ledek dia soal penampilannya → tanya apakah masalahnya selesai.
+9|13-11|Tanya apakah dia sudah puas → cegah dia → setujui pendapatnya → beri selamat.
+#Takemi|Death|Yongen-Jaya → Backstreets → Takemi Medical Clinic. Minta ikut uji klinis pada siang hari.|Butuh Guts 2 untuk sesi kedua dan Charm 4 untuk permintaan setelah rank 7. Kalau memilih pacaran, cek klinik pada malam hari untuk rank 10.
+2|111|Keluhkan masalah jantung → setujui uji coba → bilang kondisimu baik.
+3|--11|Tidak keberatan melanjutkan → bantah kalau ditanya apakah kamu terpaksa.
+4|211|Percayakan pasien pada Takemi → katakan dia terlihat senang → janji mengevaluasi kesalahan.
+5|--11|Bilang itu kabar baik → tanya tentang Miwa.
+6|--21|Bilang itu cocok dengannya → yakinkan bahwa dia bisa mengandalkanmu.
+7|--13|Sarankan istirahat. Untuk menjaga opsi romantis, di telepon pilih bahwa kamu senang dia melakukannya. Di pertemuan tambahan pilih opsi 3 saat ia kehabisan sekutu, lalu tuntaskan Bad Medicine.
+8|-211|Sesudah request, bilang belum berakhir → pilih demi Miwa saat ditanya alasanmu (penting untuk romansa) → dukung Takemi.
+9|3-|Akui perjuanganmu berat. Saat dia menanyakan alasan kamu masih datang, pilih salah satu jalur.|Pilih alasan terkait pemeriksaan medis. Kalau sudah menyatakan cinta, setujui usulnya untuk menganggapnya lelucon. Di telepon, bilang kamu senang kalian menuntaskannya.|Pilih 1 ingin bertemu dengannya → 1 menyatakan cinta → 1 tegaskan kamu serius. Di telepon pilih 2, dia juga bekerja keras.
+#Sojiro|Hierophant|Yongen-Jaya → Café Leblanc. Bicara dengan Sojiro di balik konter saat malam dan pilih membantu di kafe.|Buat kopi lewat alat seduh di konter untuk menambah kedekatan. Cerita menahan kemajuan setelah rank 4 sampai akhir Agustus. Rank 7 perlu Kindness 5.
+2|1211|Tanya pembuatan kopi → curigai pria tadi → ingin disukai perempuan → nyatakan paham.
+3|121|Pilih gilingan medium-fine → tanya apakah ada masalah → pilih jawaban pertama di telepon.
+4|121|Minta penjelasan lanjut → telepon Sojiro → jawab sudah mengerti.
+5|3212|Bilang kamu ketagihan → tanya keunikan ibunya → usahanya terbayar → sarankan gizi seimbang.
+6|3313|Setiap orang punya selera → suruh pria itu diam → membela keputusan menyelamatkan Futaba → tawarkan bantuan.
+7|1--3|Dia mungkin benar → di telepon tanya bagaimana rasanya jadi ayah.
+8|22|Pilih hidangan kari → katakan kamu melindungi Futaba. Untuk The Money-grubbing Uncle, bicara dengan Futaba di luar Leblanc siang hari dan masuk berdua.
+9|12-|Seusai request, puji hasilnya → bilang ia punya putri yang hebat.
+#Ann|Lovers|Shibuya → Underground Mall. Cari Ann di lorong pertokoan dekat pintu ke Underground Walkway setelah sekolah.|Rank 1 lewat cerita. Butuh Kindness 2 untuk melanjutkan. Jika kurang, beri pupuk tanaman di loteng dan kerja di Rafflesia.
+2|222--|Puji keteguhan Shiho → Ann mungkin benar → bilang kamu tak bisa mengabaikannya.
+3|----3--221|Saat latihan mental, minta berhenti di pertanyaan kelima. Setelah itu tanya pengalaman Ann → kebebasan itu menarik → jawab mungkin.
+4|121131|Kamu paham → tertawa → minta dia bercerita → setujui idenya → semangati → katakan kamu berlatih tiap hari.
+5|221--|Sarankan menyerah → puji kemampuan Mika → bilang gerakannya anggun.
+6|1--11|Sepertinya begitu → hibur dia saat diminta saran → komentari betapa senangnya Ann.
+7|2--21|Dia mengagumimu → beri semangat di akhir sesi → yakinkan dia bisa.
+8|2---1|Puji nyalinya → di telepon setujui kesimpulannya.
+9|---|Setelah tiga jawaban bebas, perhatikan percakapan tentang kesepian di atap.|Pilih 2 “You have the others.” Ann tetap berteman denganmu.|Pilih 1 “You have me.” Lanjutkan dengan jawaban bebas lalu pilih 2 di telepon untuk meyakinkannya.
+#Maruki|Councillor|Shujin → Practice Building 1F → dekat ruang kesehatan. Temui setelah sekolah, terutama Senin dan Jumat.|Penentu semester ketiga. Capai rank 5 sebelum libur bila memungkinkan. Rank 6 baru bisa dikejar mulai 20 September. Targetkan rank 9 paling lambat 17 November.
+2|2-1-1|Rank 1 otomatis sebelum sesi ini. Ingatkan soal kesepakatan → bebas → teorinya masuk akal → bebas → terima permintaannya.
+3|11-1-1|Akui hasil bantuannya → setujui kerja sama → pilih yang terasa perlu → hargai kerja kerasnya.
+4|-13--11|Setuju → tanya apakah itu topik risetnya → bilang terdengar seru → kabarkan kamu baik-baik saja.
+5|1-3121|Puji hidangan → akui dia benar → inderamu tertipu → setuju → kamu tak keberatan.
+6|21-3--1|Tawarkan secangkir lagi → sanggupi → saat ia merasa buntu, tantang dia untuk menyerah → opsi pertama di telepon.
+7|x|Jawaban bebas. Bawa Councillor juga saat mengejar rank berikutnya.
+8|2113-1-1|Tanya maksudnya → sambut ajakan makan → ucapkan terima kasih → sebut kesepakatan kalian → beri selamat → setuju → bebas → sebut dia teman baik di telepon.
+9|-1|Jawaban pembuka bebas, lalu bilang kamu sedikit sedih. Cek Councillor 9 di Confidants. Rank 10 otomatis pada 18 November.
+#Kawakami|Temperance|Café Leblanc → telepon kuning dekat tangga. Panggil jasa maid pada malam tersedia. Siapkan ¥5.000 per panggilan berbayar.|Ikuti Operation Maidwatch bersama Mishima, lalu bantu guru ini di luar ruang guru Shujin 2F. Perlu Guts 3 untuk panggilan pertama. Setelah rank 10, minta Special Massage agar bisa keluar malam sesudah Metaverse.
+2|12---|Akui pengaruhnya → tolak tegas → sisanya bebas.
+3|1-2-1|Setuju → janji akan lebih sering memanggilnya → ucapkan terima kasih di telepon.
+4|-13-|Kritik sikap kasar → ingatkan dia untuk menyayangi diri sendiri.
+5|11---3|Bilang menyenangkan → tunjukkan simpati → tawari dia juga.
+6|21-3|Sarankan beristirahat → tanya keadaannya → ulangi pertanyaan tentang kesehatannya di telepon.
+7|33-|Jangan bayar mereka → pilih “Think this through more.” agar jalur romantis tetap terbuka. Kamu masih bisa memilih teman nanti.
+8|32-----|Tanya apakah itu sungguh keinginannya → hargai keputusannya. Temui di sekolah setelahnya untuk A Teacher Maid to Suffer. Bereskan di Mementos.
+9|1-|Bantah kekhawatirannya. Pilihan ketiga dan berikutnya menentukan hubungan.|Pilih 2 ingin terus bertemu → terima batas profesional dengan “Got it.” → semangati dia di telepon.|Pilih 2 ingin terus bertemu → 2 tegaskan ucapanmu → 2 tekankan kalian pria dan wanita.
+#Yoshizawa|Faith|Kichijoji → Promenade, dekat arcade. Periksa undangan ponsel dan ikon kartu di peta pada siang hari.|Mulai otomatis 30 Mei. Capai rank 5 sebelum liburan Desember. Lanjutkan di semester ketiga dengan Persona Faith.
+2|11---1|Latihan baru dimulai → setujui lain kali → puji hasilnya di telepon.
+3|1112-----|Tanya soal bekal → kamu tersentuh → tanya apakah semua untuknya → bilang rasanya unik.
+4|21-1-1-121|Tanya barang yang dicari → puji kesan modern → tentu saja → ikuti naluri → semua pernah mengalaminya → coba bersama → kamu senang mendengarnya.
+5|1-2-11-1|Kamu terkejut → persilakan dia mencoba → beri selamat → tekankan pentingnya hal itu → pilih berenang. Batas sementara sampai Januari.
+6|x|Semua dialog tatap muka bebas. Di telepon pilih 2, dorong dia untuk menghadapi kenyataan.
+7|--11-13|Tanya apakah dia baik-baik saja → sangkal keraguannya → tentu saja → kamu suka tantangan.
+8|1-2-----22|Dekati dia → kamu ada untuknya → puji kemajuannya → sebut toko barang bekas saat dihubungi.
+9|--1-3-|Hitung setelah kalian menentukan tempat bertemu. Pilih tentu saja → bebas → persilakan ia bicara → bebas. Saat ia menyatakan perasaan, pilih jalur.|Pilih 1 agar tetap berteman → katakan dia bisa mengandalkanmu → yakinkan kamu selalu mendukungnya.|Pilih 2 “I love you too.” Dua jawaban berikutnya bebas. Di telepon pilih 1, biasakan diri.
+#Akechi|Justice|Kichijoji → depan Penguin Sniper pada malam hari. Untuk rank 6, cek Leblanc saat ia datang berkunjung.|Rank 1 otomatis pada 10 Juni. Siapkan Knowledge 3 dan Charm 3 untuk rank 3. Rank 7 perlu Knowledge 4 dan bulan November. Target bonus rank 8 sebelum 18 November.
+2|1---33|Katakan ia tampak sibuk → kamu melihat banyak hal → tanyakan apakah sebagai rival.
+3|-1---2|Seharusnya sudah bisa ditebak → tanya apakah kegiatan tadi menyenangkan.
+4|-311-12|Klub ini cocok untukmu → minta rekomendasi → puji tempatnya → cukup sering → kamu mulai paham.
+5|-11--|Tanya pengalamannya dengan senjata → apakah dia mencari sosok pahlawan.
+6|3211-13|Sudah lama → akui beratnya pengalamannya → ini belum seberapa → kamu juga → setujui dia → akui kesalahanmu.
+7|1--2-33|Itulah serunya → kamu tak mau kalah → pilih “You’re my rival.” saat ditawari bergabung → tegaskan lagi persaingan lewat telepon. Utamakan teks rival jika urutan berbeda.
+8|-----121|Menangkan duel sendirian → kamu pasti tak kalah → goda dia soal kekalahan → “I accept.” Di kapal, pilih untuk menepati janji.
+9|x|Naik lewat peristiwa di kapal jika syarat rank 8 terpenuhi. Ikuti adegan untuk rank 10.
+#Yusuke|Emperor|Shibuya → Underground Walkway, dekat kios jus. Cari dia setelah sekolah atau siang di hari libur.|Sesi pertama membawa tim ke Mementos untuk melawan Slime. Bawa sihir dan pemulih. Perlu Proficiency 4 untuk rank 6.
+2|111|Sebut karyanya unik → kamu tak sabar → dia sudah cukup membantu.
+3|3-2-1|Jangan dipikirkan → ini tak seperti dirinya → dukung semangatnya.
+4|211|Tanya kenapa naik perahu → cinta banyak bentuknya → jangan patah semangat.
+5|313|Tawarkan diri jadi model → kamu yakin dia bisa → masih ada harapan.
+6|1--11|Bilang suasananya membuat nostalgia → mungkin dia bersimpati → ada wibawa dalam dirinya.
+7|-211|Tanya maksudnya → kebenaran ada dalam dirinya → tenangkan dia.
+8|33|Pilih Ann → puji perkembangan Yusuke.
+9|11|Kasih seorang ibu pada putranya → katakan ia sudah berubah.
+#Makoto|Priestess|Shujin → Classroom Building 3F di luar perpustakaan. Saat libur cek gerbang sekolah.|Butuh Knowledge 3 untuk mulai dan Charm 5 untuk melanjutkan ke rank 6. Jika belum cukup, utamakan pemandian, ujian dan pekerjaan 777.
+2|12-1|Puji pengetahuannya → bilang situasinya berbahaya → sangat setuju.
+3|121|Ada salah paham → dia bisa berubah → keduanya tampak cocok.
+4|1--13|Itu tak biasa bagimu → tanya alasan memakainya → puji tujuannya.
+5|313|Pria itu mencurigakan → kamu siap membantu → coba hubungi dia.
+6|3--1|Bentuk cinta beragam → katakan padanya kalian sedang berkencan.
+7|---1--11|Kisah itu mengerikan → bersedia jika dia juga bersedia → tentu saja.
+8|11|Dia bicara begitu ke semua perempuan → setujui dengan tegas.
+9|--21|Yakinkan tindakannya tepat lalu sebut kamu pelanggan tetap. Tunggu pembicaraan soal belajar tentang cinta.|Pilih 1, ia akan menemukan seseorang suatu hari. Saat ditelepon, katakan kamu tak keberatan.|Pilih 2, tawarkan diri sebagai teman belajar → 1, akui perasaanmu → 1, kamu mau melakukan apa pun untuknya.
+#Chihaya|Fortune|Shinjuku → stan peramal pada malam cerah. Pilih menghabiskan waktu bersama untuk rank, atau layanan ramalan untuk bonus instan.|Datang untuk diramal, beli Holy Stone ¥100.000 pada kunjungan kedua, lalu kembali untuk Ending the Boyfriend’s Abuse. Tuntaskan di Mementos sebelum membuka rank 1.
+2|3221|Semangati klien → dorong dia mengubah takdir → buka pikiran untuk perubahan → tentu saja. Jika pertanyaan berulang, pilih lagi sesuai isi.
+3|21|Sarankan mengikuti kata hati → ingatkan perempuan itu bisa direbut pencuri. Dialog lain bebas.
+4|-3---2|Percaya pada diri sendiri → kamu tidak banyak membantu.
+5|1--|Puji kerja kerasnya. Sekarang gunakan Affinity Reading sebelum menemui teman yang belum bertanda UP.
+6|---32|Untuk menjaga opsi romantis, pilih 3 “You’re just Chihaya to me.” → sarankan dia jujur pada diri sendiri.
+7|31|Jawab sepertinya tidak → tanya apakah dia akan baik-baik saja. Temui lagi untuk Debunking the Psychic dan selesaikan di Mementos.
+8|2-22|Kamu tahu → untuk opsi romantis, saat ditanya suka perempuan lebih tua, pilih ya dengan tegas → semua berkat kehendaknya.
+9|-2|Bilang takdir bisa diubah. Saat dia tanya alasan kamu terus datang, pilih jalur.|Pilih 1 karena suka diramal. Saat ditelepon, bilang memang berencana datang lagi.|Pilih 2 karena ingin bersama dia. Di telepon pilih 1, kamu juga ingin mendengar suaranya.
+#Hifumi|Star|Kanda → gereja, duduk di bangku depan pada malam hari. Minta belajar shogi.|Perlu Charm 3 untuk mulai. Setelah rank 7, capai Knowledge 5 lalu kembali. Tolak cara sang ibu di pertanyaan kedua dan selesaikan Upstaging the Stage Mother sebelum rank 8.
+2|1-3|Bilang menarik → tanya apakah ia sebenarnya tidak mau.
+3|121|Cocok sekali dengannya → tanya apakah dia kesulitan → tantang dia.
+4|121|Kamu tak keberatan → bilang mereka keren → kamu mau mencobanya.
+5|222|Ibunya menyeramkan → sarankan berhenti → akui beratnya situasi.
+6|212|Tanya apa itu menjengkelkan → masih suka shogi → mungkin hanya bayanganmu.
+7|32|Mungkin bergantung keberuntungan → kamu percaya padanya.
+8|3-1|Syukuri perubahan hati ibunya → dukung keputusan Hifumi.
+9|13|Dorong bermain maksimal → puji keputusan layaknya ratu. Saat ditanya tujuanmu belajar, pilih jalur.|Pilih 1 ingin lebih kuat → ajak menang pada pertandingan selanjutnya.|Pilih 2 ingin di sisinya → 1 ingin pacaran. Jawaban terakhir bebas.
+#Iwai|Hanged Man|Shibuya → Central Street → Untouchable. Pada malam hari tanyakan soal tas yang disimpannya.|Perlu Guts 4 untuk membuka hubungan. Setelah rank 7 butuh Guts 5. Di pertemuan tambahan pilih 2 → 1 → bebas lalu selesaikan Shady Deal in the Shadows.
+2|--2|Tanyakan apa yang harus dilakukan berikutnya.
+3|-13-|Sudah tahu latar belakangnya → ingatkan soal kesepakatan.
+4|---31|Minta imbalan → setuju.
+5|-231|Kritik dia → tetap datang demi senjata → dia benar.
+6|--231|Pilih topik perempuan → minta dibelikan sesuatu → katakan umur kalian sama.
+7|22-1|Tentu saja → dia pintar → terima tantangan.
+8|221|Tidak tahu → mungkin bisa dipertimbangkan → kamu paham.
+9|3----11|Tanyakan apakah masih hidup → puji tekad Kaoru → ayah dan anak mirip.
+#Ohya|Devil|Shinjuku → bar Crossroads. Malam hari, duduk dengan Ohya untuk memberi informasi. Meminta kerja ke Lala memulai shift yang berbeda.|Buka setelah perjalanan ke Shinjuku. Jika ingin pilihan romantis, dukung perannya saat berpura-pura menjadi pasangan di rank 4 dan puji dirinya di rank 7.
+2|3-2|Sebut Mishima → ini demi artikel.
+3|3--3|Jangan berasumsi → tanya apa ia difitnah.
+4|x|Saat ditanya apakah kalian pacaran, pilih 1 untuk mengiyakan. Di telepon pilih 1, serahkan padamu. Pertanyaan lain bebas.
+5|---21|Itu tak termaafkan → kamu tak keberatan.
+6|-1213|Dia pasti tidak menyukaimu → percayalah padanya → semangati → janji mencari informasi lagi.
+7|-221|Jangan terpancing → tegaskan dia menarik apa adanya untuk menjaga opsi romantis → beri semangat. Kembali untuk request Fighting for Truth.
+8|---31|Setelah request, tawarkan ikut → doakan keberhasilan.
+9|-21-|Tanya apakah dia mau menyerah → kamu tak bisa meninggalkannya. Saat ia membahas pura-pura pacaran, pilih jalur.|Pilih 2, kamu tidak menganggapnya serius. Kalau ditanya lagi, tegaskan niatmu sebatas membantu.|Pilih 1 kamu serius → 1 nyatakan cinta kepada Ichiko → di telepon pilih 1 ingin mendengar suaranya.
+#Futaba|Hermit|Yongen-Jaya → jalan di depan Leblanc pada siang hari.|Mulai lewat cerita akhir Agustus. Perlu Kindness 4 untuk rank 2. Bedakan permintaan orang tua teman Futaba dan permintaan paman untuk Sojiro.
+2|21-1|Idenya bagus → bisa jika bekerja sama → yakinkan dia akan berhasil.
+3|313|Kamu baru mau mencarinya → senang bertemu lagi → kalian berusaha bersama.
+4|2-31|Lakukan bersama → menurutmu lucu → lakukan perlahan.
+5|-131|Kamu rasa ia benar → karena dia tokoh utama → ia sudah hebat.
+6|21-1|Pasti mengejutkan → dulu ia belum tahu → tanya apakah ia kabur lagi.
+7|11|Kecam orang tuanya → kamu akan melakukannya demi Futaba. Selesaikan Daughter’s Just a Meal Ticket di Mementos.
+8|11-1|Luar biasa → Futaba juga bekerja keras → beri selamat.
+9|121|Dia sudah dewasa → tanya keadaannya → kalau dia mau. Saat ditanya kenapa kamu begitu peduli, pilih jalur.|Pilih 1, kalian rekan satu tim. Lanjutkan dengan jawaban bebas.|Pilih 2, karena mencintainya → tiga jawaban bebas → 3, tanya apakah kamu harus mengatakannya lagi.
+#Shinya|Tower|Akihabara → arcade pada siang hari. Cari anak yang bermain gim tembak-menembak.|Tanya Angry Gamer di Shibuya, hadapi target Winners Don’t Use Cheats di Akzeriyyuth 5. Setelah terpaksa mundur, tanya tentang King di arcade Shibuya, temui Shinya, minta bantuan Futaba, kembali ke Shinya.
+2|22211|Jangan bandingkan kalian → pegawainya kasar → tanya apakah dia mengagumi mereka → kamu juga → janji berlatih.
+3|---11|Beri semangat → setuju.
+4|32|Dukung dia bicara → balas kekalahan.
+5|1221|Agak aneh → dia pasti bisa → perlu strategi baru → kamu mendukungnya.
+6|--221|Kamu percaya padanya → kamu tidak membencinya → tentu saja tidak.
+7|x|Semua jawaban bebas.
+8|23--|Sangkal anggapannya → percayalah pada mereka. Tunggu SMS A Mother’s Aggression dan tuntaskan request sebelum lanjut.
+9|121-|Senang mendengarnya → masuk akal → dia mau menang dengan cara apa pun.
+#Haru|Empress|Shujin → Rooftop. Temui Haru di dekat petak tanaman pada siang hari.|Mulai 31 Oktober. Perlu Proficiency 5 untuk membantu di kebun pada sesi kedua. Cek tanaman siap panen saat bertemu.
+2|2313|Tanya soal membuka kafe → orang itu mencurigakan → masalahnya rumit → pilih Jewel Melon.
+3|2121|Mereka tak akan tahu → kamu tidak mau ikut → belum → puji jawabannya.
+4|31-333|Pasti luar biasa → kamu tidak bisa membiarkannya → tanya langsung → belum yakin → ajak ngopi lagi.
+5|2333|Ada yang berkata jujur → pasti ada cara lain → kamu rasa tidak → sarankan mencubit diri sendiri.
+6|112-21|Menarik → kamu baru tahu → itu buruk → minta Haru tetap kuat → ia bisa bicara kapan saja.
+7|-3--2|Tanya keinginannya sendiri → kamu akan mendukungnya.
+8|1-12|Tanya soal tanah → dukung usahanya → dia memang suka merawat.
+9|-11|Bilang dia pasti bisa → jawab sama-sama. Saat membahas kesan orang lain tentang hubungan kalian, pilih jalur.|Pilih 1, kalian terlihat seperti teman baik. Di telepon, bilang dia terdengar gembira.|Pilih 2, kamu juga menyukai Haru. Di telepon pilih 2, kamu ingin mendengar suaranya.
+#Mishima|Moon|Malam di Central Street Shibuya, lalu Shinjuku dan akhirnya Akihabara. Cek ikon kartu di peta.|Terbuka otomatis 6 Mei. Buka SMS Phan-Site sebelum kedaluwarsa dan selesaikan request darinya. Pilihan dialog bebas, tidak perlu Persona Moon.
+#Yoshida|Sun|Shibuya → Station Square. Cari pria berpidato pada malam Minggu saat tidak hujan.|Kerja dua malam di Ore no Beko. Temui setelah pidato lalu datang lagi untuk membantu. Pilihan bebas, tidak perlu Persona Sun. Selesaikan sebelum kampanye berakhir pada November.

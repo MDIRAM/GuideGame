@@ -1,0 +1,155 @@
+#Ryuji|Chariot|Shujin → Classroom Building 2F, outside your classroom. On days off, try the arcade on Central Street in Shibuya.|Starts automatically April 12. Keep a Chariot Persona like Agathion. At rank 6, wait for a nighttime text to investigate the coach.
+2|1---|Say you’re counting on him. Any answer works for the old team and the call.
+3|111|Suggest making peace → calm Ryuji down → say you get why he’s mad.
+4|21|Ask if he’s worried about his friend → praise his training progress.
+5|2121|Guess protein powder → he looks torn → call out the coach → promise to help.
+6|3-1--3|Offer your place for training → agree on question three → on the phone, ask if he should’ve hit back.
+7|211|Accept his evening text. Talk to Takeishi → say Ryuji’s decision was cool → encourage him to try. Missed it? Watch for the next invite.
+8|--122|You were just watching → tease him about his looks → ask if it’s all sorted.
+9|13-11|Ask if he’s satisfied → stop him → agree with him → congratulate him.
+#Takemi|Death|Yongen-Jaya → Backstreets → Takemi Medical Clinic. Ask to join a clinical trial during the day.|You need Guts 2 for the second trial and Charm 4 for the request after rank 7. Dating her? Check the clinic at night for rank 10.
+2|111|Mention heart trouble → agree to the trial → say you’re feeling fine.
+3|--11|You’re happy to continue → say nobody’s forcing you.
+4|211|Trust Takemi with the patient → she looks happy → promise to reflect on your mistakes.
+5|--11|That’s great news → ask about Miwa.
+6|--21|It suits her → tell her she can count on you.
+7|--13|Suggest a break. For romance, say you’re glad she did it on the phone. At the extra meeting, pick 3 when she says she has no allies, then clear Bad Medicine.
+8|-211|After the request, say it’s not over → say you did it for Miwa (important for romance) → back Takemi up.
+9|3-|Admit it was tough. Choose your route when she asks why you keep coming back.|Say it’s for the checkups. If you already confessed, agree to treat it as a joke. On the phone, say you’re glad you pulled it off.|Pick 1 to see her → 1 to say you love her → 1 to say you mean it. On the phone, pick 2 to say she worked hard too.
+#Sojiro|Hierophant|Yongen-Jaya → Café Leblanc. Talk to Sojiro behind the counter at night and offer to help.|Brew coffee at the counter to get closer. Rank 4 is the cap until late August. Rank 7 takes Kindness 5.
+2|1211|Ask how to brew coffee → that guy looked suspicious → you want girls to like you → say you get it.
+3|121|Pick medium-fine → ask if something’s wrong → pick the first reply on the phone.
+4|121|Ask for more details → call Sojiro → say you understand.
+5|3212|Say you’re hooked → ask what made her mom special → his work paid off → suggest a balanced diet.
+6|3313|Everyone has their tastes → tell the guy to shut up → stand by saving Futaba → offer help.
+7|1--3|He might be right → on the phone, ask how it feels to be a dad.
+8|22|Pick the curry dish → say you were protecting Futaba. For The Money-grubbing Uncle, talk to Futaba outside Leblanc during the day and go as a pair.
+9|12-|After the request, praise the result → he’s got a great daughter.
+#Ann|Lovers|Shibuya → Underground Mall. Look for Ann near the Underground Walkway entrance after school.|Rank 1 comes from the story. Get Kindness 2 to continue. Feed the attic plant and work at Rafflesia if you’re short.
+2|222--|Praise Shiho’s determination → Ann might be right → you couldn’t ignore her.
+3|----3--221|During mental training, ask her to stop on question five. Then ask about Ann’s experience → freedom sounds fun → say maybe.
+4|121131|You understand → laugh → ask her to tell you → agree → cheer her on → you train every day.
+5|221--|Suggest giving up → praise Mika’s skills → say her moves are graceful.
+6|1--11|Looks that way → cheer her up when she asks for advice → mention how happy Ann looks.
+7|2--21|She looks up to you → encourage her near the end → tell her she can do it.
+8|2---1|Praise her guts → agree with her conclusion on the phone.
+9|---|The first three replies are up to you. Watch for the rooftop talk about loneliness.|Pick 2, “You have the others.” You’ll stay friends.|Pick 1, “You have me.” Any reply next, then pick 2 on the phone to reassure her.
+#Maruki|Councillor|Shujin → Practice Building 1F, near the nurse’s office. Try after school, especially Mondays and Fridays.|This unlocks the third semester. Aim for rank 5 before summer break. Rank 6 opens September 20. Hit rank 9 by November 17.
+2|2-1-1|Rank 1 happens automatically before this session. Remind him of the deal → any → his theory makes sense → any → accept his request.
+3|11-1-1|Acknowledge his help → agree to team up → pick what feels necessary → appreciate his hard work.
+4|-13--11|Agree → ask if that’s his research topic → sounds fun → tell him you’re doing fine.
+5|1-3121|Compliment the food → he’s right → your senses fooled you → agree → you don’t mind.
+6|21-3--1|Offer another cup → say yes → when he’s stuck, challenge him to give up → first reply on the phone.
+7|x|Any reply works. Bring a Councillor Persona for the next rank too.
+8|2113-1-1|Ask what he means → accept the meal → thank him → mention your deal → congratulate him → agree → any → call him a good friend on the phone.
+9|-1|Open however you like, then say you’re a little sad. Check for Councillor 9 in Confidants. Rank 10 happens automatically on November 18.
+#Kawakami|Temperance|Café Leblanc → yellow phone by the stairs. Call the maid service on available evenings. Set aside ¥5,000 per paid call.|Join Mishima for Operation Maidwatch and help Kawakami outside the Shujin 2F faculty office. You need Guts 3 for the first call. At rank 10, request Special Massage to go out after Metaverse trips.
+2|12---|Acknowledge her influence → firmly refuse → any replies after that.
+3|1-2-1|Agree → promise to call more often → thank her on the phone.
+4|-13-|Call out the rude behavior → remind her to take care of herself.
+5|11---3|Say it’s fun → show sympathy → offer her some too.
+6|21-3|Suggest a break → ask how she’s doing → check on her again by phone.
+7|33-|Tell her to stop paying them → pick “Think this through more.” to keep romance open. You can still stay friends later.
+8|32-----|Ask if that’s what she really wants → respect her choice. See her at school for A Teacher Maid to Suffer and clear it in Mementos.
+9|1-|Reassure her. Your choices from question three decide the relationship.|Pick 2 to keep seeing her → respect her boundaries with “Got it.” → cheer her on by phone.|Pick 2 to keep seeing her → 2 to say you mean it → 2 to say you’re a man and a woman.
+#Yoshizawa|Faith|Kichijoji → Promenade, near the arcade. Check your phone invites and the map’s card icon during the day.|Starts automatically May 30. Reach rank 5 before winter break. Bring a Faith Persona to continue in the third semester.
+2|11---1|Training’s just started → agree to next time → praise her results on the phone.
+3|1112-----|Ask about lunch → you’re touched → ask if it’s all for her → say it tastes unique.
+4|21-1-1-121|Ask what she’s looking for → praise the modern look → of course → trust your gut → we’ve all been there → try together → glad to hear it.
+5|1-2-11-1|You’re surprised → let her try → congratulate her → stress how much it matters → pick swimming. This is the cap until January.
+6|x|Any in-person replies work. Pick 2 on the phone to encourage her to face reality.
+7|--11-13|Ask if she’s okay → counter her doubts → of course → you like a challenge.
+8|1-2-----22|Walk up to her → you’re there for her → praise her progress → mention the secondhand shop on the phone.
+9|--1-3-|Start counting after picking a meeting spot. Of course → any → let her talk → any. Pick your route when she confesses.|Pick 1 to stay friends → she can count on you → reassure her you’ve got her back.|Pick 2, “I love you too.” Any two replies next. On the phone pick 1 about getting used to it.
+#Akechi|Justice|Kichijoji → outside Penguin Sniper at night. For rank 6, watch for his visit to Leblanc.|Rank 1 starts June 10. You need Knowledge 3 and Charm 3 for rank 3. Rank 7 needs Knowledge 4 and November. Hit rank 8 before November 18 for bonus scenes.
+2|1---33|He looks busy → you see a lot → ask if he means as rivals.
+3|-1---2|Should’ve known → ask if he had fun.
+4|-311-12|The club suits him → ask for a recommendation → praise the place → pretty often → you’re getting the hang of it.
+5|-11--|Ask about his gun experience → ask if he’s looking for a hero.
+6|3211-13|It’s been a while → that sounds tough → this is nothing → same here → agree → admit your mistake.
+7|1--2-33|That’s the fun part → you won’t lose → pick “You’re my rival.” when he asks you to join → repeat it by phone. Look for the rival line if the order differs.
+8|-----121|Win the solo duel → no way you’d lose → tease him about losing → “I accept.” On the ship, choose to keep your promise.
+9|x|With rank 8 done, the ship events raise your rank. Follow the scenes to rank 10.
+#Yusuke|Emperor|Shibuya → Underground Walkway by the juice stand. Try after school or daytime on days off.|The first meeting takes you to Mementos to fight Slime. Bring magic and healing items. Rank 6 needs Proficiency 4.
+2|111|His work is unique → you can’t wait → he’s helped enough.
+3|3-2-1|Don’t sweat it → this isn’t like him → support his enthusiasm.
+4|211|Ask why you’re in a boat → love comes in many forms → keep going.
+5|313|Offer to model → you know he can do it → there’s still hope.
+6|1--11|It feels nostalgic → maybe he sympathizes → he has an air of authority.
+7|-211|Ask what he means → the truth is inside him → reassure him.
+8|33|Pick Ann → praise Yusuke’s progress.
+9|11|A mother’s love for her son → tell him he’s changed.
+#Makoto|Priestess|Shujin → Classroom Building 3F, outside the library. On days off, check the school gate.|Start with Knowledge 3. Rank 6 needs Charm 5. Use the bathhouse, exams and shifts at 777 to catch up.
+2|12-1|Praise her knowledge → that sounds dangerous → strongly agree.
+3|121|There’s a misunderstanding → she can change → they seem like a good match.
+4|1--13|That’s unusual for her → ask why she wears it → praise her goal.
+5|313|He seems suspicious → you’re ready to help → try contacting him.
+6|3--1|Love comes in many forms → tell her you’re dating.
+7|---1--11|That’s awful → you’re in if she is → of course.
+8|11|He says that to every girl → strongly agree.
+9|--21|Tell her she did the right thing, then say you’re a regular. Wait for the talk about learning how love works.|Pick 1. She’ll find someone someday. On the phone, tell her you don’t mind.|Pick 2 to be her study partner → 1 to admit your feelings → 1 to say you’d do anything for her.
+#Chihaya|Fortune|Shinjuku → fortune teller’s booth on clear nights. Spend time with her for ranks or get a reading for an instant boost.|Get a reading, buy the ¥100,000 Holy Stone on visit two and return for Ending the Boyfriend’s Abuse. Clear it in Mementos to unlock rank 1.
+2|3221|Encourage the client → urge them to change fate → be open to change → of course. Repeat the matching reply if a question loops.
+3|21|Suggest following their heart → warn that a thief could steal her away. Other replies are up to you.
+4|-3---2|Believe in yourself → you didn’t help much.
+5|1--|Praise her hard work. Use Affinity Reading before visiting friends who don’t have an UP marker.
+6|---32|For romance, pick 3, “You’re just Chihaya to me.” → tell her to be honest with herself.
+7|31|Probably not → ask if she’ll be okay. Come back for Debunking the Psychic and finish it in Mementos.
+8|2-22|You know → for romance, give a definite yes when asked if you like older women → it’s all thanks to her willpower.
+9|-2|Say fate can change. Pick a route when she asks why you keep coming back.|Pick 1 because you like readings. On the phone, say you planned to come back.|Pick 2 because you want to be with her. On the phone, pick 1 to say you wanted to hear her voice too.
+#Hifumi|Star|Kanda → church. Sit on the front pew at night and ask to learn shogi.|Start with Charm 3. After rank 7, reach Knowledge 5 and return. Reject her mom’s approach on question two and clear Upstaging the Stage Mother before rank 8.
+2|1-3|Sounds interesting → ask if she’d rather skip it.
+3|121|It suits her perfectly → ask if she’s struggling → challenge her.
+4|121|You don’t mind → they’re cool → you’d like to try.
+5|222|Her mom’s scary → suggest stopping → that sounds tough.
+6|212|Ask if it’s annoying → you still like shogi → maybe you imagined it.
+7|32|Maybe it’s luck → you believe in her.
+8|3-1|You’re glad her mom changed → support Hifumi’s choice.
+9|13|Encourage her to give it everything → praise her queenly decision. Pick your route when she asks why you’re learning.|Pick 1 to get stronger → suggest winning the next match.|Pick 2 to stay by her side → 1 to date her. Last reply is up to you.
+#Iwai|Hanged Man|Shibuya → Central Street → Untouchable. Ask about the bag at night.|Start with Guts 4. After rank 7, get Guts 5. At the extra meeting, pick 2 → 1 → any and clear Shady Deal in the Shadows.
+2|--2|Ask what you should do next.
+3|-13-|You know his background → remind him of the deal.
+4|---31|Ask for a reward → agree.
+5|-231|Call him out → you’re here for the guns → he’s right.
+6|--231|Pick the topic about girls → ask him to buy you something → you’re the same age.
+7|22-1|Of course → he’s smart → accept the challenge.
+8|221|No idea → you’ll consider it → you understand.
+9|3----11|Ask if he’s alive → praise Kaoru’s resolve → like father, like son.
+#Ohya|Devil|Shinjuku → Crossroads bar. Sit with Ohya at night to share info. Asking Lala for work starts a separate shift.|Unlocks after the Shinjuku trip. To keep romance open, play along as a couple at rank 4 and compliment her at rank 7.
+2|3-2|Mention Mishima → it’s for the article.
+3|3--3|Don’t jump to conclusions → ask if she was framed.
+4|x|When asked if you’re dating, pick 1 for yes. On the phone, pick 1 to leave it to you. Other replies are up to you.
+5|---21|That’s unforgivable → you don’t mind.
+6|-1213|He must dislike you → trust her → cheer her on → promise to find more info.
+7|-221|Don’t take the bait → say she’s attractive as she is to keep romance open → encourage her. Come back for Fighting for Truth.
+8|---31|After the request, offer to come along → wish her luck.
+9|-21-|Ask if she’s giving up → you can’t leave her. Pick a route when she mentions fake dating.|Pick 2 to say you weren’t serious. If asked again, say you only meant to help.|Pick 1 to say you meant it → 1 to tell Ichiko you love her → 1 on the phone to hear her voice.
+#Futaba|Hermit|Yongen-Jaya → outside Leblanc during the day.|Starts in the story in late August. Rank 2 needs Kindness 4. Her friend’s parents and Sojiro’s uncle request are separate targets.
+2|21-1|Great idea → you can do it together → tell her she’ll pull it off.
+3|313|You were about to look for her → good to see her again → you’re in this together.
+4|2-31|Do it together → it’s cute → take it slow.
+5|-131|She’s probably right → she’s the main character → she’s doing great.
+6|21-1|That must’ve been a shock → she didn’t know then → ask if she ran away again.
+7|11|Call out the parents → you’ll do it for Futaba. Clear Daughter’s Just a Meal Ticket in Mementos.
+8|11-1|Amazing → Futaba worked hard too → congratulate her.
+9|121|She’s grown up → ask how she’s doing → if she wants. Pick your route when she asks why you care so much.|Pick 1 because you’re teammates. Answer however you like after that.|Pick 2 because you love her → three free replies → 3 to ask if you should say it again.
+#Shinya|Tower|Akihabara → arcade during the day. Find the kid playing a shooter.|Ask the Angry Gamer in Shibuya. Fight the Winners Don’t Use Cheats target in Akzeriyyuth 5. After retreating, ask about King in the Shibuya arcade. Meet Shinya, ask Futaba for help and return to Shinya.
+2|22211|Don’t compare us → the clerk was rude → ask if he admires them → same here → promise to practice.
+3|---11|Encourage him → agree.
+4|32|Encourage him to speak up → get a rematch.
+5|1221|A little weird → he can do it → time for a new strategy → you’ve got his back.
+6|--221|You trust him → you don’t hate him → of course not.
+7|x|Pick any replies.
+8|23--|Challenge his assumption → trust them. Wait for the A Mother’s Aggression text and clear the request before continuing.
+9|121-|Glad to hear it → makes sense → he wanted to win at any cost.
+#Haru|Empress|Shujin → Rooftop. Find Haru by the planters during the day.|Starts October 31. You need Proficiency 5 to garden at the second meeting. Check for crops to harvest whenever you visit.
+2|2313|Ask about opening a café → that person’s suspicious → it’s complicated → pick Jewel Melon.
+3|2121|They won’t know → you don’t want to go → not yet → praise her answer.
+4|31-333|That must be amazing → you can’t let that happen → ask directly → still unsure → suggest coffee again.
+5|2333|Someone’s telling the truth → there must be another way → you don’t think so → suggest pinching herself.
+6|112-21|Interesting → that’s news to you → that’s bad → tell Haru to stay strong → she can talk to you anytime.
+7|-3--2|Ask what she wants → you’ll back her up.
+8|1-12|Ask about the soil → support her efforts → she loves taking care of things.
+9|-11|She can do it → you’re welcome. Pick your route when she brings up how people see you two.|Pick 1 because you look like good friends. On the phone, say she sounds happy.|Pick 2 to say you like Haru too. On the phone, pick 2 to hear her voice.
+#Mishima|Moon|At night, try Shibuya’s Central Street, then Shinjuku and eventually Akihabara. Check the map’s card icon.|Unlocks automatically May 6. Read Phan-Site texts before they expire and clear his requests. Any reply works. No Moon Persona needed.
+#Yoshida|Sun|Shibuya → Station Square. Find the man giving speeches on dry Sunday nights.|Work two nights at Ore no Beko. Meet him after his speech and come back to help. Any reply works. No Sun Persona needed. Finish before his campaign ends in November.

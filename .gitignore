@@ -1,0 +1,15 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+.runtime/
+backend/public/reader/
+backend/public/reader.html
+backend/public/art/
+backend/public/assets/
+backend/public/mark.svg
+backend/public/js/
+backend/public/css/
+backend/public/fonts/
