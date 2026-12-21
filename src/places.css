@@ -1,0 +1,114 @@
+.places {
+  min-width: 0;
+  max-width: 100%;
+  margin: 12px 0 16px;
+}
+.place-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: start;
+}
+.places .place-list button {
+  padding: 0;
+  display: block;
+  text-align: left;
+  border: none;
+  background: none;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.45;
+  cursor: zoom-in;
+  width: min(180px, calc((100% - 12px) / 2));
+  font-weight: 600;
+}
+.places .place-list button:only-child {
+  width: min(216px, 100%);
+}
+.places .shot {
+  display: block;
+  position: relative;
+  margin-bottom: 6px;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #14161e;
+}
+.shot svg {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background: #111b;
+  color: white;
+}
+.place-list b,
+.places button:hover {
+  color: var(--accent);
+}
+.places button:hover img {
+  outline: 2px solid var(--accent);
+}
+.places dialog {
+  width: min(760px, 94vw);
+  max-height: 94dvh;
+  color: var(--ink);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  margin: auto;
+  padding: 14px;
+}
+.places dialog::backdrop {
+  background: #020409d9;
+}
+.places dialog div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 14px;
+}
+.places dialog button {
+  border-radius: 10px;
+  color: inherit;
+  padding: 8px;
+  background: none;
+  cursor: pointer;
+}
+.places dialog button:disabled {
+  opacity: 0.35;
+}
+.places dialog img {
+  width: 100%;
+  max-height: 66dvh;
+  object-fit: contain;
+  display: block;
+  margin: 12px auto;
+}
+body:has(.places dialog[open]) {
+  overflow: hidden;
+}
+.places .return-trip {
+  font-size: 13px;
+  color: var(--dim);
+  margin: 10px 0 0;
+}
+.places .shot:has(img[alt="Ruang Mia"]),
+.places .shot:has(img[alt="Mia’s Office"]) {
+  background: #0a1220;
+  border-radius: 10px;
+}
+.kit .places .place-list button {
+  display: block;
+  border: none;
+  padding: 0;
+  white-space: normal;
+}

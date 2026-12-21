@@ -8,6 +8,8 @@ Artisan::command('guides:sync', function () {
     $files = [
         'royal' => 'Kalender', 'contacts' => 'Confidant', 'strength' => 'Strength',
         'builds' => 'Build', 'extra' => 'Referensi',
+        'reload'=>'Walkthrough', 'golden'=>'Walkthrough', 'great'=>'Walkthrough', 'apollo'=>'Walkthrough',
+        'dangan'=>'Walkthrough','zero'=>'Walkthrough','metaphor'=>'Walkthrough',
         'extras' => 'Ringkas', 'wright' => 'Kasus', 'justice' => 'Kasus', 'trials' => 'Kasus',
     ];
     DB::transaction(function () use ($files) {
@@ -39,7 +41,7 @@ Artisan::command('guides:sync', function () {
                     'wright' => 'Ace Attorney',
                     'justice' => 'Justice for All',
                     'trials' => 'Trials and Tribulations',
-                    default => 'Persona 5 Royal',
+                    default => $books[$file][0] ?? 'Persona 5 Royal',
                 };
                 foreach ($lines as $index => $line) {
                     if (!$line || $line[0] === '@') {

@@ -1,0 +1,415 @@
+#Apollo Justice · 1 · Turnabout Trump
+Sidang · 1 · The Competition|Press · #2 → #3 → #4~Present · #6 → Deadly Bottle|121
+Sidang · 2 · That Fateful Night|Present · #5 → Autopsy Report~Present · #3 → Crime Photo 2
+Sidang · 3 · Serious Competition|Press · #2~Press harder · desak lagi~Add to testimony · tambahkan ke kesaksian~Present · #3 → Chips photo~Pilih · Both were right
+Sidang · 4 · The Final Hand|Press · #3~Present · #3 → Chips Photo~Point · kartu korban di kanan~Pilih · view victim’s hand~Examine · sisi belakang kartu~Pilih · after the murder~Pilih · someone else
+Sidang · 5 · The Best Laid Traps|Press · #4~Press harder · desak lagi~Perceive · Olga → leher~Present · Deadly Bottle~Present · #5 → Wright’s Cell Phone~Present · Kristoph Gavin
+Sidang · 6 · Appetite Before Murder|Press · #3~Examine · contents of the Deadly Bottle~Present · #3 → Deadly Bottle~Present · #5 → Crime Photo 1
+Sidang · 7 · That Fateful Night|Press · #5~Present · Bloody Ace~Point · korban → putar kursi~Pilih · Killer → kotak cokelat di depan korban → geser lemari tinggi~Pilih · Witness #2~Present · Olga’s Photo~Examine · Deadly Bottle
+Sidang · 8 · Post Trial Wrap-Up|Present · Bloody Ace
+#Apollo Justice · 2 · Turnabout Corner
+Hari 1 - Investigasi · 1 · Wright and Co. Law Offices|Talk · Trucy|7
+Hari 1 - Investigasi · 2 · Hickfield Clinic|Talk · Phoenix Wright~Move · Wright Talent Agency|99 98
+Hari 1 - Investigasi · 3 · Wright Talent Agency|Talk · Eldoon~Move · Accident Scene|98
+Hari 1 - Investigasi · 4 · Accident Scene|Talk · Little Plum~Geser ke kanan. Ambil kaca spion di tempat sampah.~Examine · tempat sampah~Examine · petugas di sebelah tempat sampah~Talk · Little Plum~Move · Scene of the Stand Theft|101
+Hari 1 - Investigasi · 5 · Scene of the Stand Theft|Talk · Eldoon~Examine · mangkuk di tanah~Examine · mobil polisi di kiri~Talk · Eldoon~Move · Meraktis Clinic Garage|101 102
+Hari 1 - Investigasi · 6 · Meraktis Clinic – Garage|Examine · mobil → ponsel → knalpot → sisa kaca spion~Present · Mirror~Move · Eldoon's House → Wright Anything Agency → Hickfield Clinic|102 101 98 99
+Hari 1 - Investigasi · 7 · Hickfield Clinic|Talk · Wright~Move · Wright Anything Agency|99 98
+Hari 1 - Investigasi · 8 · Wright Anything Agency|Talk · Tiala~Move · Kitaki Mansion|98
+Hari 1 - Investigasi · 9 · People Park|Talk · Ema~Examine · gerobak mi|104
+Hari 1 - Investigasi · 10 · Hickfield Clinic|Talk · Wright~Move · Wright Anything Agency|99 98
+Hari 1 - Investigasi · 11 · Wright Anything Agency|Examine · topi di rak~Move · Kitaki Mansion → People Park|98 104
+Hari 1 - Investigasi · 12 · People Park|Present · White Powder → Ema~Talk · Ema~Present · Guy Eldoon → Ema~Talk · Ema~Examine · pisau~Pilih · sidik jari paling gelap → Wocky Kitaki → Analyze~Examine · tempat sampah|104
+Hari 1 - Investigasi · 13 · People Park|Move · Kitaki Mansion → Wright Anything Agency → Detention Center|104 98 97
+Hari 1 - Sidang · 1 · Wocky Kitaki’s "Truth"|Press · #3 → #4 → #5
+Hari 1 - Sidang · 2 · A Night in the Park|Present · #5 → Autopsy Report
+Hari 1 - Sidang · 3 · A Night in the Park 2|Present · #5 → Pistol~Present · Knife
+Hari 1 - Sidang · 4 · From Shot to Call|Pilih · bebas~Press · #3~Perceive · I used my cell phone → tangan~Minta lihat ponselnya.~Present · Mirror
+Hari 1 - Sidang · 5 · Stickler’s "Truth"|Press · #4~Present · #5 → noodle stand~Point · kiri atas korban~Present · Trucy’s Panties~Present · final blow → Stickler’s
+Hari 2 - Investigasi · 1 · Wright Anything Agency|Talk · Tiala~Move · Detention Center|98 97
+Hari 2 - Investigasi · 2 · Detention Center|Talk · Stickler~Move · Wright Anything Agency → Eldoon’s House|97 98 101
+Hari 2 - Investigasi · 3 · Eldoon’s House|Talk · Eldoon|101
+Hari 2 - Investigasi · 4 · Kitaki Mansion|Talk · Little Plum~Geser ke kanan. Ambil kaca spion di tempat sampah.~Examine · cat di bawah sandal~Move · Wright Anything Agency → the Detention Center|98 97
+Hari 2 - Investigasi · 5 · Detention Center|Talk · Wocky~Present · gun|97
+Hari 2 - Investigasi · 6 · People Park|Talk · Ema|104
+Hari 2 - Investigasi · 7 · Meraktis Clinic|Examine · mangkuk dan sandal biru di lantai~Examine · pintu di kiri layar|106
+Hari 2 - Investigasi · 8 · Meraktis Clinic – Office|Examine · lampu dan brankas~Present · fingerprint powder~Examine · amplop di atas~Move · Meraktis Clinic → Eldoon's House → Kitaki Mansion → People Park|107 106 101 104
+Hari 2 - Investigasi · 9 · People Park|Present · slippers → Ema~Present · sandals~Pilih · Got one right here~Move · Kitaki Mansion → Wright Anything Agency → Hickfield Clinic|104 98 99
+Hari 2 - Investigasi · 10 · Hickfield Clinic|Talk · Wright~Move · Wright Anything Agency → Detention Center|99 98 97
+Hari 2 - Investigasi · 11 · Detention Center|Talk · Wocky~Present · Wocky’s Chart → Wocky~Move · Wright Anything Agency → Eldoon’s House|97 98 101
+Hari 2 - Investigasi · 12 · Eldoon’s House|Present · Wocky’s Chart → Eldoon|101
+Hari 2 - Sidang · 1 · Wocky’s Plan|Press · #5~Pilih · There was another~Present · Wocky’s Chart~Present · Alita’s sandals
+Hari 2 - Sidang · 2 · The Meraktis Clinic|Present · #4 → Wocky’s Chart~Perceive · #4~Perceive · kedua tangan → “go to the clinic”~Present · Wocky’s Health Check-Up Report~Present · #5 → bullet
+Hari 2 - Sidang · 3 · The Meraktis Clinic 2|Press · #5~Point · bagian dalam gerobak~Present · slippers~Present · bowl
+Hari 2 - Sidang · 4 · Tiala’s Explanation|Perceive · #5~Perceive · tangan di leher → “All I did was talk to him”~Present · lamp~Present · noodle stand~Point · sungai~Present · Trucy’s Panties
+Hari 2 - Sidang · 5 · Post Trial Wrap-Up|Present · Wocky’s Chart
+#Apollo Justice · 3 · Turnabout Serenade
+Hari 1 - Investigasi · 1 · Gavinner’s Dressing Room|Talk · Gavin~Move · Backstage Hallway|110 109
+Hari 1 - Investigasi · 2 · Backstage Hallway|Examine · pintu~Move · Lamiroir’s Dressing Room|109 111
+Hari 1 - Investigasi · 3 · Lamiroir’s Dressing Room|Talk · Ema~Examine · bros~Examine · pistol~Present · gun → Ema~Move · Backstage Hallway → the Stage|111 109 113
+Hari 1 - Investigasi · 4 · Stage|Talk · Gavin~Present · Key-Ring → Gavin~Talk · Gavin one more time~Move · Backstage Hallway → Gavinners' Dressing Room|113 109 110
+Hari 1 - Investigasi · 5 · Gavinners Dressing Room|Talk · Lamiroir~Examine · postcards on the table behind her~Present · brooch → Lamiroir~Move · Backstage Hallway|110 109
+Hari 1 - Investigasi · 6 · Lamiroir’s Dressing Room|Move · Backstage Hallway → the Stage|111 109 113
+Hari 1 - Investigasi · 7 · Stage|Examine · tower|113
+Hari 1 - Sidang · 1 · Murderous Circumstances|Present · Lamiroir
+Hari 1 - Sidang · 2 · What I Saw|Present · #3 → brooch~Perceive · #4~Perceive · tenggorokan → “the late Mr. Letouse’s body”~Present · Investigation Request~Present · #4 → Diagram
+Hari 1 - Sidang · 3 · What I Saw 2|Press · #5
+Hari 1 - Sidang · 4 · The Missing Body|Press · #4~Present · #5 → Crime Photo~Point · darah di lantai~Present · evidence: present the Postcard
+Hari 1 - Sidang · 5 · Lamiroir’s Eyes|Press · #5
+Hari 2 - Investigasi · 1 · Wright Anything Agency|Talk · Trucy~Present · Video Tape → Valant~Move · Detention Center|98 97
+Hari 2 - Investigasi · 2 · Detention Center|Move · Wright Anything Agency → Sunshine Coliseum → Backstage Hallway|97 98 108 109
+Hari 2 - Investigasi · 3 · Backstage Hallway|Talk · Lamiroir~Present · Video Tape~Present · Headset~Move · Stage|109 113
+Hari 2 - Investigasi · 4 · Stage|Talk · Valant~Examine · piano~Move · Backstage Hallway → Lamiroir’s Dressing Room|113 109 111
+Hari 2 - Investigasi · 5 · Lamiroir’s Dressing Room|Talk · Ema~Present · switch → Ema~Move · Backstage Hallway → Sunshine Coliseum|111 109 108
+Hari 2 - Investigasi · 6 · Sunshine Coliseum|Talk · Daryan~Move · Gavin’s Office|108
+Hari 2 - Investigasi · 7 · Gavin’s Office|Talk · Gavin~Examine · charred slightly browned guitar and the replica~Present · igniter
+Hari 2 - Investigasi · 8 · Stage|Examine · large instrument case|113
+Hari 2 - Investigasi · 9 · Hickfield Clinic|Talk · Lamiroir~Present · replica|99
+Hari 2 - Investigasi · 10 · Detention Center|Present · replica~Talk · Machi|97
+Hari 2 - Sidang · 1 · Proof of Innocence|Perceive · #4~Perceive · mata → “are in English”~Present · Borginian Newspaper~Perceive · #5~Perceive · tenggorokan Lamiroir → “It was I who explained”~Present · Machi
+Hari 2 - Sidang · 2 · What I Heard|Press · #2~Present · #3 → Remote Trigger~Present · Headset~Present · Igniter~Point · translation error/air vent
+Hari 2 - Sidang · 3 · Above the Ceiling|Present · #4 → Video Tape
+Hari 2 - Sidang · 4 · The Big Illusion|Press · #4~Present · brooch~Press · #5
+Hari 2 - Sidang · 5 · Daryan’s Rebuttal|Present · #4 → Burnt Fragments~Present · #4 → Mixing Board~Pilih · track one, at the beginning of segment 2
+Hari 2 - Sidang · 6 · Proof of Innocence|Present · #5 → Replica
+Hari 2 - Sidang · 7 · Cocoon Smuggling|Present · #4 → Newspaper article~Present · #3 → Prosecutor Gavin’s Guitar~Present · Machi~Present · Mixing Board~Present · Machi
+#Apollo Justice · 4 · Turnabout Succession
+Hari 1 - Investigasi · 1 · Wright Anything Agency|Talk · Wright~Move · Detention Center|98 97
+Hari 1 - Investigasi · 2 · Detention Center|Talk · ???~Move · Drew Studio|97 116
+Hari 1 - Investigasi · 3 · Drew Studio|Talk · Ema~Examine · coffee cup and the painting behind the dresser~Talk · Ema~Examine · blue stain on the coffee cup~Present · coffee cup → Ema~Present · Red Envelope~Move · Sunshine Coliseum|116 108
+Hari 1 - Investigasi · 4 · Sunshine Coliseum|Talk · Valant~Present · Brushel’s Card~Present · Gramarye Envelope~Move · Wright Anything Agency → Detention Center|108 98 97
+Hari 1 - Investigasi · 5 · Detention Center|Talk · Brushel~Move · Drew Studio|97 116
+Hari 1 - Investigasi · 6 · Drew Studio|Present · Hidden Painting~Present · any of the three paintings off the easels|116
+Hari 1 - Sidang · 1 · The Journalist’s Story|Press · #4~Present · #4 → Coffee Cup
+Hari 1 - Sidang · 2 · What Brushel Noticed|Press · #2~Add to testimony · tambahkan ke kesaksian~Present · #3 → Red Envelope
+Hari 1 - Sidang · 3 · The Scent of a Story|Perceive · #5~Perceive · ketiak kanan di kiri layar → “but Drew’s talent”~Present · Hidden Painting
+Hari 1 - Sidang · 4 · The Interview: A Recap|Press · #4~Present · Letter Box~Press · #3~Present · Tiny Frame~Present · Red Envelope~Present · Vera Misham
+Hari 1 - Sidang · 5 · The Red Envelope|Present · #6 → Magic Show Ticket
+7 tahun lalu - Sidang · 1 · The Circumstances|Press · #3~Point · clown with a hole in its head~Press · #4 → #5~Present · #6 → Stage Pistol
+7 tahun lalu - Sidang · 2 · The Night of the Crime|Press · #4~Present · #4 → Stage Pistol
+7 tahun lalu - Sidang · 3 · Who Shot What|Press · #4~Press · #5~Present · Crime Scene Photo~Point · IV Bag
+A Mystery Across Time · 1|Move · Wright & Co Law Offices|7
+A Mystery Across Time · 2 · Wright & Co Law Offices (Past)|Talk · Trucy~Present · me~Move · Defendant Lobby #2
+A Mystery Across Time · 3 · Defendant Lobby #2 (Past)|Talk · Meekins~Present · Magatama
+A Mystery Across Time · 4 · Meekin's Psyche-Lock|Present · Trucy~Present · Amazing Mr Hat~Talk · Meekins~Move · Borscht Bowl Club|121
+A Mystery Across Time · 5 · Borscht Bowl Club (Present)|Talk · Zak~Present · Trucy’s Locket~Move · Solitary Cell 13|122
+A Mystery Across Time · 6 · Solitary Cell 13 (Present)|Talk · Kristoph~Examine · Nail Polish Bottle~Move · Drew Studio|116
+A Mystery Across Time · 7 · Drew Studio (Past)|Talk · Misham~Present · Notebook Page~Present · Magatama
+A Mystery Across Time · 8 · Misham’s Psyche-Lock|Present · Vera~Talk · Misham~Pilih · talk to Vera~Present · Commemorative Stamp → Vera~Talk · Vera~Present · Magatama
+A Mystery Across Time · 9 · Vera’s Psyche-Lock|Present · nail polish~Present · Kristoph Gavin~Talk · Vera~Move · Detention Center|97
+A Mystery Across Time · 10 · Detention Center (Past)|Talk · Valant~Present · Magatama
+A Mystery Across Time · 11 · Valant's Psyche-Lock|Present · Stage Pistol~Present · Trucy’s Locket~Present · Commemorative Stamp~Present · Thalassa Gramarye~Talk · Valant~Move · Drew Studio|116
+A Mystery Across Time · 12 · Drew Studio (Present)|Talk · Brushel~Present · Trucy’s Locket~Move · Borscht Bowl Club|121
+A Mystery Across Time · 13 · Borscht Bowl Club (Present)|Present · Magatama
+A Mystery Across Time · 14 · Zak's Psyche-Lock|Present · Stage Pistol~Present · Apollo~Talk · Zak~Move · Sunshine Coliseum|108
+A Mystery Across Time · 15 · Sunshine Coliseum (Present)|Talk · Valant~Present · Magatama
+A Mystery Across Time · 16 · Valant's Second Psyche-Lock|Present · Transferral of Rights~Present · Zak’s Confession~Talk · Valant~Move · Solitary Cell 13|122
+A Mystery Across Time · 17 · Solitary Cell 13 (Present)|Examine · amplop kuning
+Hari 2 - Sidang · 1|Present · Nail Polish
+Hari 2 - Sidang · 2 · Poisoning Vera|Perceive · #5~Perceive · tangan → “her father, too”~Present · Commemorative Stamp~Present · Notebook Page~Present · Letter From Misham~Pilih · Not Guilty
+#Dual Destinies · 1 · Turnabout Countdown
+Hari 1 - Sidang · 1 · When the Bomb Went Off|Present · #4 → HH 3000 Bomb|123
+Hari 1 - Sidang · 2 · Juniper’s Mood Matrix|Point · Happy~Point · #5 → her Sadness~Present · #1 → Phony Phanty Tail~Point · rhino’s tail on the lower right of the poster
+Hari 2 - Sidang · 1 · Alone with Apollo|Press · #2~Present · #3 → Courtroom No~Point · tulisan di tanah~Point · bekas roda di perban Apollo~Present · Bomb Transport Case
+Hari 2 - Sidang · 2 · After the Explosion|Present · #4 → Arme’s Autopsy Report
+Hari 2 - Sidang · 3 · The Truth|Present · #2 → Apollo’s Assault Photo~Point · broken floor to the right of the 5~Present · Courtroom Bombing Photo~Present · Bomb Transport Case~Point · layar timer yang retak
+Hari 2 - Sidang · 4 · Post Trial Wrap-Up|Present · Missing Remote Switch
+#Dual Destinies · 2 · The Monstrous Turnabout
+Hari 1 - Investigasi · 1 · Yokai Lane|Move · Kyubi Manor Garden|124
+Hari 1 - Investigasi · 2 · Kyubi Manor Garden|Talk · Jinxie~Present · Attorney’s Badge → Jinxie~Move · Detention Center|124 149
+Hari 1 - Investigasi · 3 · Detention Center|Talk · Tenma~Move · Yokai Lane|149
+Hari 1 - Investigasi · 4 · Yokai Lane|Talk · Athena~Move · Kyubi Manor Foyer|154
+Hari 1 - Investigasi · 5 · Fox Chamber|Talk · Fulbright
+Hari 1 - Investigasi · 6 · Angle 1|Examine · body outline on the table, the overturned chair
+Hari 1 - Investigasi · 7 · Angle 2|Examine · glittering Fox and Demon Statue and the window~Talk · Fulbright
+Hari 1 - Investigasi · 8 · Kyubi Manor Foyer|Talk · Filch~Move · Yokai Lane|154
+Hari 1 - Investigasi · 9 · Yokai Lane|Talk · Jinxie
+Hari 1 - Investigasi · 10 · Kyubi Manor Foyer|Talk · L’Belle|154
+Hari 1 - Investigasi · 11 · Detention Center|Talk · Tenma~Perceive · mata kanan di kiri layar → “in terms of tourism”~Present · Amazing Nine Tails Glossy~Talk · Tenma~Present · Amazing Nine Tails Mask|149
+Hari 1 - Sidang · 1 · About the Murder|Present · #5 → Fox~Pilih · there are no fingerprints
+Hari 1 - Sidang · 2 · Feathers and Tracks|Press · #4~Present · #5 → Crime Photo~Point · bloody tengu tracks
+Hari 1 - Sidang · 3 · Guarding the Foyer|Present · #3 → TV Listings~Present · Foyer Diagram
+Hari 1 - Sidang · 4 · Ears Working Overtime|Press · #3~Pilih · Very important~Present · #4 → Yokai Legend Scroll
+Hari 1 - Sidang · 5 · Jinxie’s Mood Matrix|Point · chandelier~Point · #3 → Fright~Present · Nine-Tails Flower~Point · hallway door~Point · saluran udara~Present · Special Edition Paper
+Hari 2 - Investigasi · 1 · Fox Chamber|Talk · Fulbright~Move · Wright Anything Agency|148
+Hari 2 - Investigasi · 2 · Wright Anything Agency|Talk · Wright|148
+Hari 2 - Investigasi · 3 · Detention Center|Talk · His Malevolence, Lord Tenma~Present · Fox~Present · Blackmail Letter~Move · Yokai Lane|149
+Hari 2 - Investigasi · 4 · Yokai Lane|Talk · Jinxie~Present · Fox
+Hari 2 - Investigasi · 5 · Kyubi Manor Garden|Talk · L’Belle~Present · Blackmail Letter~Move · Fox Chamber|124
+Hari 2 - Investigasi · 6 · Angle 1|Examine · pintu
+Hari 2 - Investigasi · 7 · Angle 3|Examine · sekat lipat~Move · Kyubi Manor Foyer|154
+Hari 2 - Investigasi · 8 · Kyubi Manor Foyer|Talk · Filch~Present · Village Superstitions~Move · Detention Center|154 149
+Hari 2 - Investigasi · 9 · Detention Center|Talk · Tenma|149
+Hari 2 - Investigasi · 10 · Kyubi Manor Foyer|Talk · L’Belle|154
+Hari 2 - Investigasi · 11 · Yokai Lane|Talk · Jinxie~Perceive · jimat di tangan → “that’s all he said”
+Hari 2 - Sidang · 1 · The Yokai is Jinxie|Present · #4 → Forbidden Chamber Key~Present · Hand Cream~Point · jendela~Present · Special Edition Paper~Present · Florent L’Belle
+Hari 2 - Sidang · 2 · What L’Belle Saw|Present · #5 → Jinxie’s Statement
+Hari 2 - Sidang · 3 · In the Fox Chamber|Press · #4~Pilih · murder weapon~Present · #5 → Fox
+Hari 2 - Sidang · 4 · Tenma’s Mood Matrix|Point · #4 → his Happiness~Point · Forbidden Chamber~Point · #4 → his Sadness~Present · #4 → Amazing Nine-Tails Glossy~Present · Crime Photo~Pilih · Yes I can~Present · Amazing Nine-Tails Mask
+Hari 2 - Sidang · 5 · The Amazing Nine-Tails True Identiy|Press · #5~Pilih · Forbidden Chamber treasure~Present · #6 → Azuki Kozo Figure
+Hari 2 - Sidang · 6 · Revisualization|Revisualization · Q1 Amazing Nine-Tails Mask~Revisualization · Q2 White Hair~Revisualization · Q3 Florent L’Belle~Present · Couleur Me L’Belle hair dye
+Hari 2 - Sidang · 7 · Post Trial Wrap-Up|Present · Amazing Nine-Tails Mask
+#Dual Destinies · 3 · Turnabout Academy
+Hari 1 - Investigasi · 1 · Lecture Hall|Talk · Means|126
+Hari 1 - Investigasi · 2 · Lecture Hall|Talk · Juniper~Talk · Gavin~Move · Hallway|126
+Hari 1 - Investigasi · 3 · Hallway|Talk · Wright~Move · Outdoor Stage|127
+Hari 1 - Investigasi · 4 · Outdoor Stage|Talk · Myriam~Perceive · kepalan tangan → “for Juniper’s sake”~Present · Themis Herald~Talk · Myriam~Move · Maintenance Area|127
+Hari 1 - Investigasi · 5 · Maintenance Area|Talk · Newman~Move · Lecture Hall|126
+Hari 1 - Investigasi · 6 · Lecture Hall|Talk · O’Conner~Move · Detention Center|126 149
+Hari 1 - Investigasi · 7 · Detention Center|Talk · Juniper|149
+Hari 1 - Sidang · 1 · The Similarity of the Case and the Script|Press · #1 → #4
+Hari 1 - Sidang · 2 · What Scuttlebutt Saw|Present · #5 → Stage Costume~Present · Themis Herald Extra
+Hari 1 - Sidang · 3 · Newman’s Mood Matrix|Point · #3 → Happy~Present · Glowing Costume Photo~Point · #2 → Sad~Present · Tape Recorder~Present · Mock Trial Script
+Hari 1 - Sidang · 4 · Around the Time of the Murder|Press · #4~Present · #4 → Courte’s Planner
+Hari 2 - Investigasi · 1 · Detention Center|Talk · Juniper~Move · Outdoor Stage|149 127
+Hari 2 - Investigasi · 2 · Outdoor Stage|Talk · Gavin|127
+Hari 2 - Investigasi · 3 · Angle 3|Examine · white statue, then the lowered banner, twice
+Hari 2 - Investigasi · 4 · Maintenance Area|Talk · Myriam~Move · Hallway
+Hari 2 - Investigasi · 5 · Hallway|Talk · O’Conner
+Hari 2 - Investigasi · 6 · Art Room|Talk · Fulbright~Examine · jam dinding~Point · Backdrop suspended from the crane~Present · Stage Set-Up Photos~Move · Lecture Hall|153 126
+Hari 2 - Investigasi · 7 · Lecture Hall|Talk · Newman~Present · School Camera Photo~Present · Tape Recorder|126
+Hari 2 - Investigasi · 8 · Detention Center|Talk · Juniper~Perceive · syal → “never causes trouble”~Present · Courte’s Planner~Present · Hugh Scrap|149
+Hari 2 - Sidang · 1 · What O’Conner Saw|Present · #3 → Stage Set Up Photos~Present · School Banner
+Hari 2 - Sidang · 2 · O’Conner’s Mood Matrix|Point · #3 → his lack of Happiness~Present · #3 → Lecture Hall Diagram~Point · #4 → his Sadness~Present · Juniper Woods~Pilih · where they’re easy to touch~Present · Aristotle Means~Point · definitely-not-white statue
+Hari 2 - Sidang · 3 · O’Conner’s Mood Matrix|Present · Voiceprint Analysis
+Hari 2 - Sidang · 4 · Prof Means’ Testimony|Present · #5 → Tape Recorder
+Hari 2 - Sidang · 5 · Prof Means’ Work of Art|Press · #4~Pilih · Yes I accept it~Point · stage~Present · School Banner~Point · Gavinners’ Banner on the ground~Present · Burnt Fragments~Present · Lady Justice
+Hari 2 - Sidang · 6 · Revisualization|Revisualization · Q1 During the mock trial~Revisualization · Q2 During the speech~Revisualization · Q3 The white statue~Revisualization · Q4 The Wright statue
+Hari 2 - Sidang · 7 · A Reasonable Likeness|Present · arrow~Point · Means’ staff
+#Dual Destinies · 4 · The Cosmic Turnabout
+Hari 1 - Sidang · 1 · Details of the Case|Press · #1 → #2 → #3 → #5
+Hari 1 - Sidang · 2 · I Didn’t Kill Him|Present · #2 → Bombing Report
+Hari 1 - Sidang · 3 · My Escape Route|Present · #3 → Space Center Diagram~Point · tangga~Point · 50~Present · Security Camera Video
+Hari 1 - Investigasi · 1 · Detention Center|Talk · Starbuck~Move · Entrance|149 128
+Hari 1 - Investigasi · 2 · Entrance|Talk · Cosmos~Move · Boarding Lounge and then Launch Pad 1 Corridor|128 156
+Hari 1 - Investigasi · 3 · Launch Pad 1 Corridor|Talk · Fulbright
+Hari 1 - Investigasi · 4 · Angle 1|Examine · Control Room door and the body outline
+Hari 1 - Investigasi · 5 · Angle 2|Examine · remote in the table cubby~Examine · revolving training device
+Hari 1 - Investigasi · 6 · Space Museum|Talk · Ponco~Present · Terran’s Autopsy Report~Move · Launch Pad 1 Corridor|151
+Hari 1 - Investigasi · 7 · Launch Pad 1 Corridor|Talk · Fulbright~Present · Security Camera Video~Present · magatama
+Hari 1 - Investigasi · 8 · Fulbright’s Psyche-Lock|Present · Evacuation Report~Pilih · Justice~Present · Candice Arme~Talk · Fulbright
+Hari 1 - Investigasi · 9 · Entrance|Talk · Aura~Move · Detention Center|128 149
+Hari 1 - Investigasi · 10 · Detention Center|Talk · Starbuck|149
+Hari 1 - Investigasi · 11 · Wright Anything Agency|Talk · Apollo|148
+Hari 2 - Sidang · 1 · What I Saw at the Scene|Press · #4~Present · #5 → Bullet Hole~Present · tiny Bullet~Pilih · No it doesn’t
+Hari 2 - Sidang · 2 · What I Really Saw at the Scene|Present · #3 → tiny Bullet~Present · Yuri Cosmos~Present · Bullet From Arme’s Gun
+Hari 2 - Sidang · 3 · Cosmos’ Mood Matrix|Point · #4 → his complete lack of Surprise~Point · #6 → Sadness~Point · Launchpad 1 door~Present · Solomon Starbuck~Point · #4 → his Surprise~Pilih · More surprised when Arme came~Point · now-horizontal knob on the wall
+Hari 2 - Sidang · 4 · Cosmos’ Mood Matrix|Point · #1 → Happy~Point · Space Museum~Point · 2 on the floor behind the astronauts
+#Dual Destinies · 5 · Turnabout for Tomorrow
+Hari 1 - Investigasi · 1 · Wright Anything Agency|Move · Entrance and then the Boarding Lounge|148 156
+Hari 1 - Investigasi · 2 · Boarding Lounge|Talk · Starbuck~Examine · touchpad lock and the leaves~Move · Entrance|156 128
+Hari 1 - Investigasi · 3 · Entrance|Talk · Cosmos~Present · magatama|128
+Hari 1 - Investigasi · 4 · Cosmos’ Psyche-Lock|Present · Clay Terran~Pilih · to save the astronauts~Pilih · HAT-1 Miracle~Present · Simon Blackquill~Talk · Cosmos~Move · Space Museum|151
+Hari 1 - Investigasi · 5 · Space Museum|Talk · Juniper~Present · HAT-1 Exhibit|151
+Hari 1 - Investigasi · 6 · Detention Center|Move · Robotics Lab|149 129
+Hari 1 - Investigasi · 7 · Robotics Lab|Talk · Aura|129
+Hari 1 - Investigasi · 8 · Entrance|Move · Wright Anything Agency|128 148
+Hari 1 - Investigasi · 9 · Wright Anything Agency|Talk · Pearl~Move · Detention Center|148 149
+Hari 1 - Investigasi · 10 · Detention Center|Talk · Blackquill~Talk · Fulbright|149
+Hari 1 - Investigasi · 11 · Robotics Lab|Talk · Edgeworth~Examine · workbench and the Judgetron robot~Talk · Edgeworth|129
+Hari 1 - Investigasi · 12 · Detention Center|Talk · Athena~Present · Robots with a Heart → Athena|149
+Hari 1 - Sidang · 1 · Aura Blackquill’s Theory|Press · #5~Pilih · Bluff~Point · bandaged robot arm~Present · HAT-1 Exhibit
+Hari 1 - Sidang · 2 · What I Saw|Press · #3~Present · #4 → 7 Year Old Photos
+Hari 1 - Sidang · 3 · Blackquill’s Mood Matrix|Point · #2 → his Happiness~Point · #4 → his Sadness~Point · #2 → Surprise~Present · #2 → Photo of the Crime~Present · Katana~Present · Utility Knife~Present · Robots With a Heart
+Hari 1 - Sidang · 4 · Revisualization|Revisualization · Q1 Someone else~Revisualization · Q2 Their own face~Revisualization · Q3 Metis Cykes~Revisualization · Q4 Her jacket~Revisualization · Q5 The real culprit~Present · Seven-Year-Old-Video
+Hari 1 - Sidang · 5 · Apollo Justice’s Accusation|Point · Space Museum Corridor~Point · where it says To launch site~Present · Emergency Ladder~Present · Phantom’s Psych Profile~Present · Bobby Fulbright
+Hari 1 - Sidang · 6 · The Embodiment of Justice|Press · #2~Present · #5 → Aura’s Statement~Perceive · tangan kiri di kanan layar → “the Earth emblem”
+Hari 1 - Sidang · 7 · Fulbright’s Mood Matrix|Point · #3 → his Fear
+Hari 1 - Sidang · 8 · My Fear of the Moon Rock|Present · #3 → Utility Knife~Present · Hope Capsule~Present · Phony Phanty Bomb~Point · black and gold rock labelled 7-k~Present · Moon Rock Earring
+#Dual Destinies · 6 · Turnabout Reclaimed · DLC
+Hari 1 - Investigasi · 1 · Wright Anything Agency|Talk · Sasha~Move · Shipshape Aquarium|148 130
+Hari 1 - Investigasi · 2 · Orca Pool|Talk · Sasha some more|131
+Hari 1 - Investigasi · 3 · Angle 1|Examine · Orla and the alarmingly large octopus
+Hari 1 - Investigasi · 4 · Angle 3|Move · Aqua Tunnel
+Hari 1 - Investigasi · 5 · Aqua Tunnel|Talk · Fulbright~Move · Pub O’ Danger|157
+Hari 1 - Investigasi · 6 · Pub O’ Danger|Talk · DePlume~Move · Aqua Tunnel|157
+Hari 1 - Investigasi · 7 · Aqua Tunnel|Talk · Rimes
+Hari 1 - Investigasi · 8 · Orca Pool|Talk · Pearl~Present · Fish~Talk · Sasha|131
+Hari 1 - Investigasi · 9 · Aqua Tunnel|Talk · Pearl~Present · magatama
+Hari 1 - Investigasi · 10 · Pearl’s Psyche-Lock|Point · staff corridor~Present · Rifle~Talk · Pearl~Move · Pub O’ Danger|157
+Hari 1 - Investigasi · 11 · Pub O’ Danger|Present · magatama|157
+Hari 1 - Investigasi · 12 · DePlume’s Psyche-Lock|Present · Security Footage~Pilih · witness to the murder~Talk · DePlume
+Hari 1 - Investigasi · 13 · Pub O’ Danger|Present · Bloodstained Coin|157
+Hari 1 - Sidang · 1 · The Moment of the Murder|Present · #3 → Shipley’s Autopsy Report
+Hari 1 - Sidang · 2 · DePlume’s Mood Matrix|Point · #4 → her Fear~Point · #5 → her Fear~Present · Ora Shipley~Present · Security Footage~Present · Photo of the Body~Pilih · nothing important~Present · Bloodstained Coin
+Hari 1 - Sidang · 3 · DePlume’s Mood Matrix|Present · Whistle
+Hari 1 - Sidang · 4 · The Man-Manipulating Orca|Present · #1 → Calendar
+Hari 1 - Sidang · 5 · Hearing the Noise|Press · #4~Pilih · things scattered around~Press · #4~Pilih · Yes there is~Point · scarf~Pilih · falling
+Hari 2 - Investigasi · 1 · Orca Pool|Talk · Fulbright~Move · Pub O’ Danger|131 157
+Hari 2 - Investigasi · 2 · Pub O’ Danger|Talk · Crab|157
+Hari 2 - Investigasi · 3 · Aqua Tunnel|Talk · DePlume~Present · Swashbuckler Video~Talk · DePlume~Move · Wright Anything Agency|148
+Hari 2 - Investigasi · 4 · Wright Anything Agency|Talk · Apollo|148
+Hari 2 - Investigasi · 5 · Orca Pool|Examine · Orla and the treasure~Move · Show Stage~Present · Stage|131
+Hari 2 - Investigasi · 6 · Show Stage|Talk · Rimes~Examine · Swashbuckler Spectacular sign and the water~Talk · Rimes~Talk · Pearl
+Hari 2 - Investigasi · 7 · Wright Anything Agency|Present · Mysterious Capsule → Apollo|148
+Hari 2 - Investigasi · 8 · Detention Center|Talk · Sasha~Present · Calendar~Talk · Sasha~Present · Photo of the Body|149
+Hari 2 - Investigasi · 9 · Pub O’ Danger|Talk · Crab~Present · magatama|157
+Hari 2 - Investigasi · 10 · Crab’s Psyche-Lock|Present · Security Footage~Present · Security Card~Talk · Crab~Present · Calendar~Talk · Crab yet
+Hari 2 - Sidang · 1 · Cleaning the Orca Pool Room|Press · #5~Present · #6 → Pool Bottom Photo~Present · evidence: the Pool Bottom Photo~Present · 3Zs Sleeping Pill~Present · TORPEDO System~Present · Marlon Rimes
+Hari 2 - Sidang · 2 · The Truth|Present · #4 → Shipley’s Data~Point · show pool~Present · pool~Point · crane~Present · Skull Rock
+Hari 2 - Sidang · 3 · Rimes’ Mood Matrix|Present · Killer Killer Whale~Present · Charm~Point · #5 → him absolutely not Freaking Out~Present · Ora Shipley~Point · water~Present · Handmade Sign~Pilih · Rifle
+Hari 2 - Sidang · 4 · Rimes’ Mood Matrix|Point · pink penguin tracks in the upper left~Point · inside the pool~Present · Ora Shipley
+Hari 2 - Sidang · 5 · How Orla was Manipulated|Present · TV Phone~Present · Whistle~Pilih · She couldn’t have~Present · Swashbuckler Video~Pilih · song~Point · speaker on the top left of the tank~Present · Walkie Talkie
+Hari 2 - Sidang · 6 · The Dissin’ of Phoenix Wright|Press · #3~Press · #1~Present · #1 → Shipley’s Data
+Hari 2 - Sidang · 7 · Revisualization|Revisualization · Q1 The orca’s tooth marks~Revisualization · Q2 The tooth marks are different~Revisualization · Q3 The show song~Revisualization · Q4 It was a different orca~Present · Swashbuckler Video~Present · Ladder Prints
+Hari 2 - Sidang · 8 · Post Trial Wrap-Up|Present · Fish
+#Spirit of Justice · 1 · The Foreign Turnabout
+Sidang · 1 · The Accused’s Account|Present · #3 → Treasure Box|132
+Sidang · 2 · Divination Seance|Séance · #3 ↔ 3 → sound of the Song of Ceremony~Séance · #2 ↔ 5 → sight of darkness before the pain appears~Séance · #2 ↔ 5 → sound of the Song of Ceremony after everything goes dark~Point · sarung pistol korban~Point · tepat di belakang korban
+Sidang · 3 · What I Saw, Baby|Press · #4~Add to testimony · tambahkan ke kesaksian~Present · #4 → Notice~Point · ujung lorong dekat pemutus listrik
+Sidang · 4 · Soul Screaming Truth|Point · breaker~Present · Treasure Box~Pilih · I can~Present · Treasure Box~Point · his bloody right hand~Present · Crime Photo~Point · Andistan’dhin’s instrument
+Sidang · 5 · Soul Screaming Truth|Present · Dance of Devotion Photo
+Sidang · 6 · Lying Lawyer|Press · #3~Pilih · Maybe there’s a different way to open it~Press · #2~Pilih · key~Present · #5 → Magatama Key~Present · Song of Ceremony~Pilih · flip it vertically
+Sidang · 7 · Lying Lawyer|Point · butterfly panel
+#Spirit of Justice · 2 · The Magical Turnabout
+Investigasi · 1 · Dressing Room|Talk · Trucy~Move · Stage
+Investigasi · 2 · Penrose Theater|Move · Wright Anything Agency|133 148
+Investigasi · 3 · Wright Anything Agency|Move · Detention Center|148 149
+Investigasi · 4 · Detention Center|Talk · Trucy~Perceive · mata → “I’m fine”~Present · Attorney’s Badge~Talk · Trucy~Move · Penrose Theater|149 133
+Investigasi · 5 · Penrose Theater|Talk · Ema~Move · Stage|133
+Investigasi · 6 · Stage|Examine · dragon set piece, the curtain, and the video camera~Examine · sword
+Investigasi · 7 · Fingerprinting|Examine · bucket, either winch, and the understage area~Examine · ladder for an existential argument~Talk · Retinz~Move · Dressing Room
+Investigasi · 8 · Dressing Room|Examine · Troupe Gramarye poster and the magic show script on the table~Present · script~Talk · Bonny~Perceive · topi kecil → “perform it perfectly”~Talk · Bonny~Move · Detention Center|149
+Investigasi · 9 · Detention Center|Talk · Trucy~Present · Trucy’s Notebook~Talk · Trucy~Move · Stage|149
+Investigasi · 10 · Stage|Move · Take-2 TV Studio
+Investigasi · 11 · Take-2 TV Studio|Examine · staffer by the roulette wheel and the work station on the right~Move · Dressing Room
+Investigasi · 12 · Dressing Room|Examine · clipboard~Move · Wright Anything Agency|148
+Investigasi · 13 · Wright Anything Agency|Talk · Retinz|148
+Sidang · 1 · The Defendant’s Motive|Press · #5~Present · #6 → Fingerprinting Results
+Sidang · 2 · The Understage Passage|Press · #4 → #5
+Sidang · 3 · Bonny’s Mood Matrix|Point · #6 → her Happiness~Present · #5 → Trucy’s Statement~Present · Fingerprinting Results
+Sidang · 4 · What Happened Understage|Present · #3 → Fire Bucket~Present · wouldn’t go on~Present · Sword Stand
+Sidang · 5 · The Stupendous Sword Switch|Present · #5 → Show Footage~Point · flying playing card
+Sidang · 6 · It Wasn’t Deliberate, I Tell You|Press · #4~Present · #4 → Clipboard~Present · #5 → Trucy’s Note~Present · Thirteen Year Old Poster~Present · Roger Retinz~Point · scar on Mr Reus’ arm
+Sidang · 7 · My Perfect Alibi|Press · #1 → #3 → #4~Point · shadow of Mr Hat on the backdrop after the puff of smoke~Present · Crime Photo
+Sidang · 8 · Revisualizaton|Revisualization · Q1 Bonny’s mistake~Revisualization · Q3 Blood in the coffin hole~Revisualization · Q4 Swapped the coffin sides~Present · Fingerprinting Results
+Sidang · 9 · Post Trial Wrap-Up|Present · Gramarye Notebook
+#Spirit of Justice · 3 · The Rite of Turnabout
+Hari 1 - Investigasi · 1 · Tehm’pul Temple|Move · Plaza of Devotion|132
+Hari 1 - Investigasi · 2 · Plaza of Devotion|Talk · Maya~Talk · Ema~Move · Inner Sanctum|134
+Hari 1 - Investigasi · 3 · Inner Sanctum|Examine · Rayfa then talk|134
+Hari 1 - Investigasi · 4 · Angle 1|Examine · wall painting of Lady Kee’ra, the stone inscription
+Hari 1 - Investigasi · 5 · Angle 2|Examine · ritual curtain and the prayer flags draped across it
+Hari 1 - Investigasi · 6 · Angle 3|Examine · boulder~Talk · Rayfa~Move · Plaza of Devotion
+Hari 1 - Investigasi · 7 · Plaza of Devotion|Talk · sketchy guy~Move · Detention Center|150
+Hari 1 - Investigasi · 8 · Detention Center|Talk · Usual Suspect Maya~Move · Bazaar|150
+Hari 1 - Investigasi · 9 · Bazaar|Talk · Ahlbi~Move · High Priest’s House
+Hari 1 - Investigasi · 10 · High Priest’s House|Examine · priest’s wife~Talk · Beh’leeb~Present · magatama
+Hari 1 - Investigasi · 11 · Beh’leeb’s Psyche-Lock|Present · Lady Kee’ra’s Warning~Pilih · Lady Kee’ra~Point · holes in the paper then present the Warbaa’d Arrow~Present · Warbaa’d Arrow~Talk · Beh’leeb
+Hari 1 - Investigasi · 12 · Audience Chamber|Talk · Inga
+Hari 1 - Investigasi · 13 · Detention Center|Talk · Maya~Move · Tehm’pul Temple|150 132
+Hari 1 - Sidang · 1 · Divination Séance|Séance · #3 ↔ 5 → sound of footsteps~Séance · #3 ↔ 5 → sound of water~Point · spring~Séance · #3 ↔ 4 → sight of the lantern flame flickering in the wind~Point · #3 → sight of the broken lantern when he turns to the right~Point · path behind Abbot Inmee~Present · Lady Kee’ra’s Warning
+Hari 1 - Sidang · 2 · The Night of the Murder|Present · #4 → Ritual Curtain
+Hari 1 - Sidang · 3 · The Night of the Murder (Amended)|Present · #2 → Rites Guide~Pilih · Inner Sanctum
+Hari 1 - Sidang · 4 · I Wasn’t At the Inner Sanctum|Press · #3~Pilih · he fell from the sky~Present · #4 → Sanctum Prayer Flags
+Hari 1 - Sidang · 5 · Why I Was At the Inner Sanctum|Press · #3~Present · #3 → May 9th Newspaper~Point · prison on top of the mountain~Present · Wanted Poster~Present · Bloodstained Letter~Pilih · third party
+Hari 2 - Investigasi · 1 · Tehm’pul Temple|Move · Plaza of Devotion|132
+Hari 2 - Investigasi · 2 · Plaza of Devotion|Talk · Ema~Examine · flowers, the rug, and the pink prayer flag on screen right~Move · High Priest’s House
+Hari 2 - Investigasi · 3 · High Priest’s House|Examine · family photo by the TV~Talk · Beh’leeb~Present · Family Photo~Talk · Beh’leeb~Move · Detention Center|150
+Hari 2 - Investigasi · 4 · Detention Center|Talk · Maya~Move · High Priest’s House|150
+Hari 2 - Investigasi · 5 · High Priest’s House|Examine · Maya’s bag~Talk · Rayfa’s pocket internet
+Hari 2 - Investigasi · 6 · Bazaar|Examine · manhole~Present · Brand New Flag
+Hari 2 - Investigasi · 7 · Underground|Talk · Datz~Present · magatama
+Hari 2 - Investigasi · 8 · Datz’s Psyche-Lock|Present · Nahmanda Flower~Present · Brand New Flag~Present · Dhurke’s Law Book~Present · Attorney’s Badge~Talk · Datz yet
+Hari 2 - Investigasi · 9 · Bazaar|Move · Inner Sanctum|134
+Hari 2 - Investigasi · 10 · Inner Sanctum|Present · golden orb → Angle~Move · Rebel Hideout|134 155
+Hari 2 - Investigasi · 11 · Rebel Hideout|Examine · blood spatter on the ground~Move · Tehm’pul Temple|155 132
+Hari 2 - Sidang · 1 · Overview of the Second Murder|Press · #3~Add to testimony · tambahkan ke kesaksian~Pilih · Puhray Zeh’lot is a fake name~Point · #3 → tattoo on his neck~Present · #3 → Crime Photo
+Hari 2 - Sidang · 2 · Divination Séance|Séance · #2 ↔ 2 → smell of gingihl~Present · Beh’leeb’s Statement~Séance · #2 ↔ 2 → sight of the ground~Present · May 9th Newspaper~Point · stone slab with the handprints~Present · Rebel Hideout Photo~Present · Inner Sanctum Photo
+Hari 2 - Sidang · 3 · Divination Séance|Point · alarm clock~Pilih · Plumed Punisher theme~Séance · #1 ↔ 3 → heavy touch~Pilih · falling stone slab~Point · extremely pointy bird statue~Present · Inner Sanctum Photo~Pilih · to make it look like a serial murder
+Hari 2 - Sidang · 4 · Divination Séance|Present · Tahrust Inmee
+Hari 2 - Sidang · 5 · I Have an Alibi|Pilih · He knew the time of the crime
+Hari 2 - Sidang · 6 · I Heard Everything|Present · #6 → Rebel Hideout Photo~Present · Beh’leeb Inmee
+Hari 2 - Sidang · 7 · Maya Fey is Lady Kee’ra|Present · #2 → Tome of Secrets~Point · mask~Present · Puhray Zeh’lot~Present · Lady Kee’ra’s Warning~Present · Plumed Punisher Strap~Point · Steel Samurai watch~Present · Family Photo
+Hari 2 - Sidang · 8 · Revisualization|Revisualization · Q1 Maya’s testimony~Revisualization · Q2 Zeh’lot’s blood~Revisualization · Q3 To keep the hideout hidden~Revisualization · Q4 Set up the scene during it~Revisualization · Q5 He used his own blood~Revisualization · Q6 Tahrust himself~Present · Warbaa’d Statue
+#Spirit of Justice · 4 · Turnabout Storyteller
+Sidang · 1 · Before the Murder Was Discovered|Press · #4~Point · #4 → door between the hall and the yard~Present · #4 → Backstage Diagram
+Sidang · 2 · Shisho’s Dying Message|Present · #5 → Taifu’s Autopsy Report~Pilih · after his murder
+Sidang · 3 · Uendo’s Mood Matrix|Point · #4 → his lack of Surprise~Pilih · he knew about his master’s death~Point · #5 → his Anger~Point · TV~Point · #7 → his increased Surprise~Present · Karuta Cards
+Sidang · 4 · Uendo’s Alibi|Press · #3~Add to testimony · tambahkan ke kesaksian~Present · #5 → Invitation~Point · TV
+Sidang · 5 · About Owen|Press · #3~Point · sake bottle~Present · #5 → Taifu’s Note~Point · sake bottle
+Sidang · 6 · Owen’s Mood Matrix|Point · #2 → noodles~Present · #2 → Crime Scene Report~Point · #6 → his Happiness~Present · Geiru Toneido
+Sidang · 7 · What I Did Before the Murder|Press · #3~Present · #5 → Karuta Cards
+Sidang · 8 · Geiru’s Buckwheat Allergy|Present · Taifu’s Note
+Sidang · 9 · Revisualization|Revisualization · Q1 Udon~Revisualization · Q2 Soba~Revisualization · Q3 The master’s soba stock~Revisualization · Q4 To hide the udon dough~Revisualization · Q5 Killed him with the udon dough~Present · Simon’s Statement~Present · Whet Soba Deed
+#Spirit of Justice · 5 · Turnabout Revolution
+Hari 1 - Investigasi · 1 · Wright Anything Agency|Talk · Dhurke~Pilih · nope~Move · Kurain Village|148 135
+Hari 1 - Investigasi · 2 · Kurain Village|Move · Doctor’s Study|135
+Hari 1 - Investigasi · 3 · Doctor’s Study|Talk · Ema~Examine · body outline and the shelves~Examine · staircase, the urn, the notebook on the floor, and the suitcase~Move · Kurain Village|135
+Hari 1 - Investigasi · 4 · Kurain Village|Talk · Atishon~Present · Datz Are’bal~Move · Detention Center|135 149
+Hari 1 - Investigasi · 5 · Detention Center|Talk · Datz~Move · Doctor’s Study|149
+Hari 1 - Investigasi · 6 · Doctor’s Study|Examine · helicopter drone on the floor~Talk · Sarge~Present · Photo of My Father~Talk · Sarge~Examine · shoe cubby~Examine · raincoat, the PC, and the reading glasses~Move · Kurain Village|135
+Hari 1 - Investigasi · 7 · Kurain Village|Examine · easel behind the house on the right~Present · Glowing Moss~Talk · Pearl~Perceive · tangan kiri → “Mt. Mitama”~Point · green and yellow… thing then present the Raincoat~Present · Raincoat~Talk · Pearl|135
+Hari 1 - Investigasi · 8 · Mt. Mitama Cave|Examine · footprints, the water, the cave walls, and the box on the altar
+Hari 1 - Investigasi · 9 · The Puzzle Box|Examine · lid and the sides~Present · Research Notes~Talk · Dhurke
+Hari 1 - Investigasi · 10 · Kurain Village|Present · Orb Transfer Agreement~Talk · Wright|135
+Hari 1 - Sidang · 1 · The Doctor’s Dark Secret|Press · #5~Present · #5 → E-Mail~Pilih · me this: What is your birthday?
+Hari 1 - Sidang · 2 · The Illustrious History of the Atishon Clan|Present · #4 → Research Notes~Point · motifs beneath the crystal
+Hari 1 - Sidang · 3 · The Rebel’s Crime|Press · #2~Press · #4~Add to testimony · tambahkan ke kesaksian~Present · #5 → Study Photo
+Hari 1 - Sidang · 4 · What Happened That Evening|Present · #2 → Sarge’s Drone
+Hari 1 - Sidang · 5 · Sarge’s Mood Matrix|Point · #4 → reduced Surprise~Present · #6 → Founder’s Orb~Point · third verse~Present · Research Notes
+Hari 1 - Sidang · 6 · Datz’s Crime|Press · #3~Pilih · doctor was reading a book~Present · #4 → Doctor’s Reading Glasses~Present · Study Diagram~Point · loft to the left of the coffee bar~Point · loft again~Point · stained book
+Hari 1 - Sidang · 7 · Revisualization|Revisualization · Q1 No, not yet~Revisualization · Q2 Channeling~Revisualization · Q3 A spirit medium~Present · Armie’s Statement~Present · Armie Buff
+Hari 2 - Investigasi (Apollo) · 1 · Tehm’pul Temple|Move · Royal Residence|132 136
+Hari 2 - Investigasi (Apollo) · 2 · Royal Residence|Talk · Rayfa|136
+Hari 2 - Investigasi (Apollo) · 3 · Tehm’pul Temple|Move · Detention Center|132 149
+Hari 2 - Investigasi (Apollo) · 4 · Detention Center|Talk · Dhurke~Present · Founder’s Orb~Move · Amara’s Tomb|149
+Hari 2 - Investigasi (Apollo) · 5 · Amara’s Tomb|Talk · Ema
+Hari 2 - Investigasi (Apollo) · 6 · Angle 1|Examine · painting of the Holy Mother
+Hari 2 - Investigasi (Apollo) · 7 · Angle 2|Examine · pintu
+Hari 2 - Investigasi (Apollo) · 8 · Angle 3|Examine · sarcophagus curtain - both the bloody side and the clean side~Move · Royal Residence|136
+Hari 2 - Investigasi (Apollo) · 9 · Royal Residence|Talk · Nahyuta|136
+Hari 2 - Investigasi (Wright) · 1 · Tehm’pul Temple|Move · Audience Chamber|132
+Hari 2 - Investigasi (Wright) · 2 · Audience Chamber|Talk · Ga’ran~Move · Bazaar
+Hari 2 - Investigasi (Wright) · 3 · Bazaar|Move · Royal Residence|136
+Hari 2 - Investigasi (Wright) · 4 · Royal Residence|Examine · residence on the right~Move · Inga’s Private Quarters|136
+Hari 2 - Investigasi (Wright) · 5 · Inga’s Private Quarters|Talk · Rayfa~Examine · documents in the safe~Move · Royal Residence|136
+Hari 2 - Investigasi (Wright) · 6 · Royal Residence|Talk · Ahlbi~Examine · urn|136
+Hari 2 - Investigasi (Apollo) · 1 · Bazaar|Examine · manhole
+Hari 2 - Investigasi (Apollo) · 2 · Former Sahdmadhi Office|Examine · file on the table, Dhurke’s law book, and the photos on the wall~Present · Amara’s Assassination File → Datz~Present · Photo of My Father → Datz~Talk · Datz~Move · Detention Center|149
+Hari 2 - Investigasi (Apollo) · 3 · Detention Center|Talk · Dhurke~Present · Pink Butterfly Pendant → Dhurke~Perceive · lengan baju di kanan layar → “but she’s gone now”~Present · Woman’s Photo~Point · Dhurke’s law book on the shelf~Talk · Dhurke~Present · Woman’s Photo → Dhurke|149
+Hari 2 - Investigasi (Apollo) · 4 · Detention Center|Move · Tehm’pul Temple|149 132
+Hari 2 - Investigasi (Apollo) · 5 · Tehm’pul Temple|Talk · Nahyuta~Move · Audience Chamber|132
+Hari 2 - Investigasi (Apollo) · 6 · Audience Chamber|Talk · Ga’ran~Present · Woman’s Photo~Talk · Ga’ran~Move · Former Sahdmadhi Office
+Hari 2 - Investigasi (Apollo) · 7 · Former Sahdmadhi Office|Talk · Wright
+Hari 2 - Sidang · 1 · Dhurke Explains Himself|Press · #2~Present · #3 → Mysterious Bloodstain~Point · sarcophagus
+Hari 2 - Sidang · 2 · What Rayfa Witnessed|Press · #2~Press · #3~Present · #4 → Ahlbi’s Statement~Present · Painkiller Shots~Present · Rayfa
+Hari 2 - Sidang · 3 · Divination Séance|Séance · #3 ↔ 3 → sound of a man’s voice~Point · cell phone~Present · Tomb Crime Photo~Séance · #3 ↔ 3 → sound of the lion’s roar~Present · Ahlbi’s Statement~Séance · #1 ↔ 5 → sound of the explosion~Present · Ahlbi’s Statement
+Hari 2 - Sidang · 4 · Divination Séance|Present · Inga’s Notepad
+Hari 2 - Sidang · 5 · Channeling the Minister|Press · #2 → #3 → #5~Present · Gemstone~Present · Nayna
+Hari 2 - Sidang · 6 · I’m No Spirit Medium, Sonny|Present · #4 → Woman’s Photo~Present · Nayna
+Hari 2 - Sidang · 7 · The Lawyer’s Theory is Absurd|Press · #2 → #3 → #4~Pilih · she channeled someone~Present · #4 → Mysterious Bloodstain~Present · Dhurke Sahdmadhi~Point · sarcophagus~Present · Amara
+Hari 2 - Sidang · 8 · You Have No Proof|Press · #2~Pilih · prove she was in the tomb~Present · #3 → Pink Butterfly Pendant~Point · blue butterfly~Present · Dhurke’s Corpse Photo~Pilih · motive~Perceive · jari yang bergerak → “At 2PM during the Rite of Channeling”
+Hari 2 - Sidang · 9 · You Have No Proof|Present · Amara~Present · Queen Ga’ran
+Hari 2 - Sidang · 10 · Nahyuta’s Confession|Press · #5~Present · #6 → Woman’s Photo~Point · baby~Present · Rayfa~Present · Amara’s Assassination File~Present · Dhurke’s Badge~Present · Photo of My Father
+Hari 2 - Sidang · 11 · Divination Seance|Séance · #3 ↔ 4 → sight of the hand in the mirror~Séance · #4 ↔ 4 → sight of the culprit’s cuffs~Present · Tomb Crime Photo~Point · tomb and then the sarcophagus~Point · bloodstains on his sleeve~Present · Inga
+Hari 2 - Sidang · 12 · Revisualization|Revisualization · Q1 The Founder’s Orb~Revisualization · Q2 He didn’t know the founder’s name~Revisualization · Q3 She can’t channel spirits~Revisualization · Q4 She’d have no claim to the throne~Present · Founder’s Orb~Present · Dhurke’s Badge
+#Spirit of Justice · 6 · Turnabout Time Traveler · DLC
+Hari 1 - Investigasi · 1 · Wright Anything Agency|Talk · Larry~Move · Detention Center|148 149
+Hari 1 - Investigasi · 2 · Detention Center|Talk · Ellen~Move · Mooring Dock|149 137
+Hari 1 - Investigasi · 3 · Mooring Dock|Examine · airship and the damaged sign~Talk · Edgeworth~Move · Reception Hall|137
+Hari 1 - Investigasi · 4 · Reception Hall|Talk · Ema~Examine · upright lantern on the far side of the room
+Hari 1 - Investigasi · 5 · Angle 2|Examine · wallet on the table~Examine · fog machine in the far corner~Move · Mooring Dock|137
+Hari 1 - Investigasi · 6 · Mooring Dock|Present · Ellen’s Pendant~Talk · Sorin~Move · Foyer|137 138
+Hari 1 - Investigasi · 7 · Foyer|Talk · Pierce~Present · Selena Sprocket Photo → Pierce~Move · Mooring Dock|138 137
+Hari 1 - Investigasi · 8 · Mooring Dock|Talk · Larry~Present · magatama|137
+Hari 1 - Investigasi · 9 · Larry’s Psyche-Lock|Present · Ellen Wyatt~Present · Business Card Wallet~Move · Detention Center|149
+Hari 1 - Investigasi · 10 · Detention Center|Talk · Ellen|149
+Hari 1 - Sidang · 1 · Rundown of the Case|Present · #2 → Photo of Victim~Point · broken lantern bits on top of the body~Point · flower petals~Present · Photo of Victim~Present · Photo of Hold
+Hari 1 - Sidang · 2 · The Prosecution’s Rebuttal|Present · #3 → Fog Machine~Present · Larry Butz
+Hari 1 - Sidang · 3 · Nick Is a Jerk Face!|Present · #4 → Flying Chapel Pamphlet
+Hari 1 - Sidang · 4 · Moving the Lantern|Press · #4~Press · #5~Present · #5 → Broken Lantern~Point · red bouquet~Pilih · everyone at the reception
+Hari 2 - Investigasi · 1 · Wright Anything Agency|Talk · Larry~Move · Detention Center|148 149
+Hari 2 - Investigasi · 2 · Detention Center|Talk · Ellen~Move · Mooring Dock and then the Hold|149 137
+Hari 2 - Investigasi · 3 · Hold|Examine · candelabra by the wedding cake, the Pegamoo lanterns, and the lever~Present · Lift Bloodstain → Ema~Talk · Ema~Pilih · same source~Move · Foyer|138
+Hari 2 - Investigasi · 4 · Foyer|Talk · Sorin~Present · Candelabra~Move · Mooring Dock|138 137
+Hari 2 - Investigasi · 5 · Mooring Dock|Talk · Pierce~Present · Candelabra~Present · magatama~Present · Sorin Sprocket~Present · Newspaper Article~Present · Lift Bloodstain~Pilih · Sorin was there during the crime|137
+Hari 2 - Investigasi · 6 · Mooring Dock|Talk · Pierce~Move · Reception Hall|137
+Hari 2 - Investigasi · 7 · Reception Hall|Examine · patched up Pegamoo~Examine · pintu~Pilih · color of the wheel handle~Move · Wright Anything Agency|148
+Hari 2 - Investigasi · 8 · Wright Anything Agency|Move · Detention Center|148 149
+Hari 2 - Sidang · 1 · What Sorin Remembers|Press · #4~Present · #4 → Hold Entry Record~Point · emergency escape hatch~Present · Larry’s Surprisingly Decent Drawing~Point · patched up sign and groan
+Hari 2 - Sidang · 2 · The Truth|Press · #3~Add to testimony · tambahkan ke kesaksian~Present · #4 → Candelabra~Pilih · he has no memory of it~Present · Newspaper Article~Present · Pierce Nichody
+Hari 2 - Sidang · 3 · Why I Tore Out the Page|Press · #4~Add to testimony · tambahkan ke kesaksian~Pilih · hiding the body~Point · #5 → bloody handle~Present · #5 → Broken Lantern~Present · Gloomsbury’s Note~Present · Candelabra
+Hari 2 - Sidang · 4 · Why I Tore Out the Page|Pilih · Selena’s fiancé~Present · Selena Sprocket Photo
+Hari 2 - Sidang · 5 · Right to Remain Silent|Press · bebas~Add to testimony · tambahkan ke kesaksian~Pilih · actions on the day of the crime~Present · #3 → Photo of Reception~Point · fog
+Hari 2 - Sidang · 6 · Revisualization|Revisualization · Q1 The murder weapon~Revisualization · Q2 The Time Keeper~Revisualization · Q3 The First Start-Up of Love~Present · Ellen’s Pendant~Examine · grey knob on the airship gondola~Point · giant crack on top~Present · Selena Sprocket Photo

@@ -174,7 +174,10 @@ test("Tidak ada overflow horizontal atau gambar gagal pada empat banner", async 
     for (let i = 0; i < 4; i++) {
       await page.getByLabel("Panduan berikutnya").click()
       const result = await page.evaluate(async () => {
-        await Promise.all([...document.images].map((el) => el.decode()))
+        await Promise.all([...document.images].map((el) => {
+          el.loading = "eager"
+          return el.decode()
+        }))
         const inside = (selector: string) =>
           document.querySelector(selector)!.getBoundingClientRect()
         return [

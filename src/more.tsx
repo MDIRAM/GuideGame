@@ -1,9 +1,10 @@
-import { useEffect, useState } from "react"
+import { useState } from "react"
 import { useGuide, metadata } from "./catalog"
 import { fresh, useStore, useMarks, type Run } from "./guest"
 import { shelf, entriesFor } from "./library"
 import covers from "./picks.json"
-import { Note } from "./tools"
+import { Journey, resume } from "./journey"
+
 const picture = (key: string, en: boolean) =>
   metadata(key, en).cover || covers[key as keyof typeof covers]
 const slots = ["Playthrough 1", "Playthrough 2", "New Game+"]
@@ -47,7 +48,7 @@ export function GuestPanel() {
     ...extras.map((e) => ({
       id: e.key,
       title: metadata(e.key, en).title || e.title,
-      href: "#/extra/" + e.key,
+      href: resume(e, m),
       count: e.steps.filter((_, i) => m[e.key + ":" + i]).length,
       size: e.steps.length,
       started: !!m[e.key + ":seen"],
@@ -203,18 +204,18 @@ export function More({
   if (!books.length) return null
   return (
     <section className="kit newer">
-      <h2>{en ? "Starter guides" : "Panduan ringkas"}</h2>
+      <h2>{en ? "More walkthroughs" : "Walkthrough lainnya"}</h2>
       <p>
         {en
-          ? "Recently added · Full walkthroughs coming later"
-          : "Baru ditambah · Walkthrough lengkap menyusul"}
+          ? "Jump to a date, case or puzzle"
+          : "Langsung ke tanggal, kasus, atau puzzle yang lagi kamu mainkan"}
       </p>
       <div className="moregrid">
         {books.map((b) => {
           const fav = data.saved.includes(b.key as any)
           return (
             <article key={b.key}>
-              <a href={"#/extra/" + b.key}>
+              <a href={resume(b, data.marks)}>
                 <img loading="lazy" alt="" src={picture(b.key, en)} />
                 <b>{metadata(b.key, en).title || b.title}</b>
               </a>
@@ -244,65 +245,10 @@ export function More({
   )
 }
 export function Extra({ id }: { id: string }) {
-  const { en, extras } = useGuide(),
-    { m, mark } = useMarks(),
-    b = extras.find((b) => b.key === id)
-  const { data } = useStore()
-  useEffect(() => {
-    if (b) mark(id + ":seen", "1")
-  }, [id])
+  const { en, extras } = useGuide()
+  const b = extras.find((v) => v.key === id)
   if (!b) return <a href="#/">Home</a>
-  const meta = metadata(id, en)
-  return (
-    <main className="kit wrap starter">
-      <a href="#/panduan">← {en ? "All guides" : "Semua panduan"}</a>
-      <img className="banner" src={picture(id, en)} alt="" />
-      <h1>{meta.title || b.title}</h1>
-      <p>
-        {b.genre} · PC · ~{b.hours} {en ? "hours" : "jam"} ·{" "}
-        {meta.version || "v1 · 2026-12-22"}
-      </p>
-      <p>
-        {meta.summary ||
-          (en
-            ? "Starter guide · Open a step when you need it."
-            : "Panduan ringkas · Buka langkah saat dibutuhkan.")}
-      </p>
-      <progress
-        value={b.steps.filter((_, i) => m[id + ":" + i]).length}
-        max={b.steps.length}
-      />
-      {b.steps.map(([title, body], i) => {
-        const k = id + ":" + i
-        return (
-          <section className="tray" id={"step-" + i} key={k}>
-            <details
-              open={
-                !data.protect || location.hash.endsWith("/" + i) || undefined
-              }
-            >
-              <summary>
-                {i + 1}. {title}
-              </summary>
-              <p>{body}</p>
-            </details>
-            <label>
-              <input
-                type="checkbox"
-                checked={!!m[k]}
-                onChange={(e) => mark(k, e.target.checked ? "1" : "")}
-              />{" "}
-              {en ? "Done" : "Selesai"}
-            </label>
-            <Note id={k} />
-          </section>
-        )
-      })}
-      <a href={b.url} rel="noreferrer" target="_blank">
-        {en ? "Further reading" : "Bacaan lanjutan"} ↗
-      </a>
-    </main>
-  )
+  return <Journey key={id + location.hash} b={b} cover={picture(id, en)} />
 }
 export function Feedback() {
   const { en } = useGuide()

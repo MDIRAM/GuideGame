@@ -1,0 +1,78 @@
+#999 · Rute ending
+Safe · 5 → 8 → 6|Periksa brankas di First Class Cabin. Ambil pintu 8 lalu 6 dan selesaikan jalur ini dulu.~Kembali lewat FLOW, jangan hapus save.
+True · 4 → 7 → 1|Di pintu 4 terima pembatas buku Santa dan dengarkan penjelasan Ice-9 di dapur.~Di pintu 7 bahas Ice-9 dengan Seven dan berikan pembatas buku ke Clover.~Ambil pintu 1. Kalau mentok di Coffin, cek Safe dan penanda cerita pada FLOW.
+Axe · cabang opsional|5 → 7 → 1
+Knife · cabang opsional|4 → 8 → 6
+Submarine · cabang opsional|4 → 3 → 2
+Coffin · cabang opsional|4 → 7 → 1 · sebelum Safe dengan syarat True lain terpenuhi
+#VLR · Urutan FLOW
+1 · Clover|FLOW → Yellow → Betray → Ally~Hasil → Lock 1
+2 · Laboratory|FLOW → Yellow → Ally → Red~Hasil → Lock 2 + 4
+3 · Dio|FLOW → Magenta → Betray → Betray~Hasil → B0
+4 · Tenmyouji|Selesaikan dulu → Laboratory~FLOW → Yellow → Ally → Blue → Ally → Ally~Hasil → B1
+5 · Alice|Selesaikan dulu → Dio + Laboratory~FLOW → Cyan → Ally → Betray~Hasil → B3
+6 · Sigma|Selesaikan dulu → Tenmyouji + Alice + Laboratory~FLOW → Cyan → Betray → No (Green) → Ally~Hasil → B2 · Lion Key 1
+7 · Quark|Selesaikan dulu → Sigma~FLOW → Yellow → Ally → Red → Ally~Hasil → ID Card
+8 · K|Selesaikan dulu → Clover~FLOW → Magenta → Ally → Blue → Betray~Hasil → Lion Key 2
+9 · Luna|Selesaikan dulu → Sigma + K~FLOW → Magenta → Ally → Green → Ally → Ally~Hasil → Lock 10
+10 · Phi I|FLOW → Cyan → Betray → Yes (Red) → Betray~Hasil → Lock 8
+11 · Phi II|Selesaikan dulu → Quark + Luna + Phi I~FLOW → Cyan → Betray → Yes (Red) → Ally~Hasil → Lanjut ke akhir cerita
+Another Time · opsional|Selesaikan Phi II dan semua ruang pada Hard. Cek kembali safe di ruangan yang pernah diselesaikan di Easy.
+#Zero Time Dilemma · Decisions
+Coincide → Execution|Mainkan lempar koin dua kali lewat FLOW agar dua hasil tercatat. Pilih fragmen Execution tiap tim dan tanyakan tiga hal.~Suara terakhir tersimpan. Ulangi suara tiga tim kalau ragu.
+Execution · 4 hasil|Semua selamat → C → Q, Q → D, D → C~C × → Q + D pilih C~Q × → C + D pilih Q~D × → C + Q pilih D
+C · Rec Room / Anthropic Principle|Ulangi keputusan dadu dari FLOW untuk kedua hasil. Tonton adegan lanjutan tiap kali hasil berubah.
+Q · Study / Triangle|Uji target satu per satu di FLOW. Untuk pilihan tanpa tembakan ketik → NO ONE~Saat Eric menanyakan pembunuh Mira, biarkan waktu habis.
+D · Transporter → Door of Truth|Mainkan cabang pakai dan jangan pakai transporter. Ikuti cabang Twins sebelum memakai tanggal lahir.~Door of Truth → 11162029
+Q · Kode akhir|Quantum Computer → 38080832~Helmet → 61404091~Nama Zero → DELTA
+Force Quit → Keputusan akhir|C → VIVEHODIE~D → BROOCH → BLUE BIRD~Q → gunakan kode helm setelah identitas terungkap~Isi cabang yang masih terkunci lewat Fragment Select. Selesaikan keputusan akhir dan periksa Files untuk epilog.
+#999 · Escape Rooms
+Third Class Cabin|Koper biru → 0263~Koper merah → 7485~Gabungkan kartu agar digital root menjadi 5.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/third-class-cabin
+First Class Cabin|Cek brankas untuk jalur Safe. Telusuri kedua kamar sebelum kembali ke pintu.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/first-class-cabin
+Casino|Periksa meja kartu dan bar. Gunakan koin pada mesin slot. → 777 → Baccarat||https://www.thonky.com/nine-hours-nine-persons-nine-doors/casino
+Second Class Cabin|Periksa kamar yang saling terhubung dan terima pembatas buku dari Santa.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/second-class-cabin
+Kitchen|Ambil pisau berkarat di gudang dan gabungkan dengan batu asah. Jangan lewatkan dialog Ice-9.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/kitchen
+Shower Room|Periksa pancuran, saluran air dan kode angka. Cocokkan petunjuk sebelum membuka pintu.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/shower-room
+Confinement Area|Periksa tiga pintu di kiri, lalu cocokkan hasilnya dengan ruang di seberang.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/confinement-room
+Torture Room|Ambil kunci inggris dari meja sudut. Gunakan untuk mendapatkan Sun Key.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/torture-room
+Operating Room|Ambil torso dekat lemari obat dan forceps dekat Lucy. Cocokkan organ dan bobot model.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/operating-room
+Laboratory|Ambil kabel daya di dekat komputer utama. Cari sambungan listrik sebelum mencoba terminal.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/laboratory
+Chart Room|Cari jam saku di laci. Periksa telegraf mesin di ruang kemudi.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/chart-room
+Captain's Quarters|Cari kertas angka dan huruf di laci bawah monitor lalu gunakan keyboard.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/captain-quarters
+Steam Engine Room|Dari tangga dekat sakelar geser, masuk pintu A lalu B. Catat posisi sakelar.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/steam-engine-room
+Cargo Room/Storage Room|Periksa kotak dekat karung pasir dan peti bernomor. Kumpulkan kartu gambar sebelum menggeser peti.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/cargo-room
+Library|Buka gembok dengan angka dari buku. → 632415||https://www.thonky.com/nine-hours-nine-persons-nine-doors/library
+Study|Cari Helm Emblem dan lembar Morse di lemari. Buka kompartemen kanan sebelum memasang lambang.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/study
+#VLR · Escape Rooms
+Archives|Keluarkan empat buku lalu susun kembali berdasarkan petunjuk rak.||https://www.thonky.com/virtues-last-reward/archives
+B. Garden|Gunakan panah di layar untuk berpindah sisi taman. Gabungkan barang sebelum mengulang pencarian.||https://www.thonky.com/virtues-last-reward/b-garden
+Control Room|Cabut pemindai USB dari laptop. Cocokkan warna jam dengan panel.||https://www.thonky.com/virtues-last-reward/control-room
+Crew Quarters|Gabungkan bagian kunci dari kamar 2 dan 4, lalu gunakan telepon dan pita.||https://www.thonky.com/virtues-last-reward/crew-quarters
+Director's Office|Periksa meja dan tempat kartu nama. Simpan hasil kedua kombinasi.||https://www.thonky.com/virtues-last-reward/directors-office
+Elevator|Ambil alat pemadam dan periksa bagian yang dapat dilepas sebelum memecahkan panel.||https://www.thonky.com/virtues-last-reward/elevator
+GAULEM Bay|Ambil radio di dekat robot dan periksa frekuensinya.||https://www.thonky.com/virtues-last-reward/gaulem-bay
+Infirmary|Kumpulkan bagian logam dan gabungkan sebelum mencoba lemari.||https://www.thonky.com/virtues-last-reward/infirmary
+Laboratory|Masukkan biji ke wadah dan kumpulkan kapsul lain.||https://www.thonky.com/virtues-last-reward/laboratory
+Lounge|Ambil dua jarum dari gelas martini. Ikuti resep minuman di bar.||https://www.thonky.com/virtues-last-reward/lounge
+Pantry|Ambil tangki di bawah troli. Atur pH air untuk mendapatkan makanan.||https://www.thonky.com/virtues-last-reward/pantry
+PEC|Naik lift dan ambil binder di dekat brankas. Periksa panel dari kedua sisi.||https://www.thonky.com/virtues-last-reward/PEC
+Q|Buka dinding lalu kerjakan puzzle dadu, dart, dan segi enam.||https://www.thonky.com/virtues-last-reward/q
+Rec Room|Ambil kabel ekstensi dari wahana kelinci sebelum memakai meja biliar.||https://www.thonky.com/virtues-last-reward/rec-room
+Security Room|Mulai di kiri kursi hijau. Bandingkan durasi jam pasir.||https://www.thonky.com/virtues-last-reward/security-room
+Treatment Center|Tekan tombol bawah monitor. Buka ruang pod dan cocokkan waktunya.||https://www.thonky.com/virtues-last-reward/treatment-center
+#ZTD · C Team
+Control|Monitor → 101101 → 011011||https://www.thonky.com/zero-time-dilemma/control
+Infirmary|Kombinasi → 528 → 693 → 413 → 139 → 275||https://www.thonky.com/zero-time-dilemma/infirmary
+Pantry|1234 + 625 → 1859||https://www.thonky.com/zero-time-dilemma/pantry
+Power Room|Putar katup pada kotak kuning paling kiri dan kanan.||https://www.thonky.com/zero-time-dilemma/power-room
+Rec Room|100 − 35 + 570 → 635||https://www.thonky.com/zero-time-dilemma/rec-room
+#ZTD · Q Team
+Biolab|Ambil gelas kimia di lemari asam dan catatan di depannya.||https://www.thonky.com/zero-time-dilemma/biolab
+Pod Room|STRIKE → periksa dinding seberang dan pintu kaca||https://www.thonky.com/zero-time-dilemma/pod-room
+Study|Cari kunci Human di laci meja lalu cocokkan simbol.||https://www.thonky.com/zero-time-dilemma/study
+#ZTD · D Team
+Healing Room|Ambil semua tuts putih dan periksa meja di sampingnya.||https://www.thonky.com/zero-time-dilemma/healing-room
+Locker Room|541 → 297 → 638||https://www.thonky.com/zero-time-dilemma/locker-room
+Manufacturing|Ambil obeng di titik berkilau pada mesin bubut.||https://www.thonky.com/zero-time-dilemma/manufacturing
+Transporter Room|11 × 11 × 11 × 7 × 3 → 27951||https://www.thonky.com/zero-time-dilemma/transporter-room
+Trash Disposal Room|Timbang obeng dan benda lain. → 155||https://www.thonky.com/zero-time-dilemma/trash-disposal-room

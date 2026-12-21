@@ -5,7 +5,7 @@ Panduan game dalam bahasa Indonesia dan Inggris. Halaman pembaca memakai React, 
 ## Buka web di komputer ini
 
 - [Panduan pemain](http://127.0.0.1:5173/) memuat kalender Persona 5 Royal dan 14 kasus Phoenix Wright.
-- [Panel Filament](http://127.0.0.1:8000/admin/guides) menyediakan pencarian, filter, dan form sunting untuk 832 entri per bahasa. Pilih filter Bahasa untuk menyunting ID atau EN. Suntingan pada satu bahasa tidak menimpa versi lainnya. Di komputer yang sudah disiapkan, kredensial awal tersimpan di `.runtime/admin.txt`. Ubah kata sandi lewat menu profil dan simpan kata sandi baru secara pribadi.
+- [Panel Filament](http://127.0.0.1:8000/admin/guides) menyediakan pencarian, filter, dan form sunting untuk panduan dalam dua bahasa. Pilih filter Bahasa untuk menyunting ID atau EN. Suntingan pada satu bahasa tidak menimpa versi lainnya. Di komputer yang sudah disiapkan, kredensial awal tersimpan di `.runtime/admin.txt`. Ubah kata sandi lewat menu profil dan simpan kata sandi baru secara pribadi.
 - Kalau kedua server sudah berhenti, buka terminal VS Code pada folder utama lalu jalankan `npm start`. Hentikan dengan Ctrl+C. Salinan lokal yang telah disiapkan memakai PHP di `.runtime/php`. Di instalasi baru, perintah ini memakai PHP di PATH.
 - Setelah mengedit di Filament, pilih Simpan perubahan lalu muat ulang kalender atau kasus di browser. Teks yang diubah akan menggantikan data bawaan. Kalau backend sedang mati, web pembaca masih bisa membuka konten bawaan.
 
@@ -83,9 +83,16 @@ Versi server lokal di http://127.0.0.1:8000/ menyimpan aset pembaca setelah pema
 Di folder backend jalankan php artisan guides:backup untuk mencadangkan SQLite atau php artisan guides:export untuk JSON panduan. php artisan guides:import dengan argumen lokasi berkas JSON mengimpor panduan. Simpan cadangan di luar folder publik. Sesudah pembaruan konten bawaan jalankan php artisan guides:sync lalu dari root jalankan npm run build dan node scripts/publish-local.mjs.
 
 ## Cakupan dan sumber tambahan
-Tujuh judul tambahan masih berupa panduan awal. Kalkulator belum mencakup pasangan Treasure Demon. Court Record adalah indeks bukti dari panduan, dengan ikon kategori jika diperlukan. Rujukan lanjutan tersedia di masing-masing panduan.
+Tujuh judul tambahan berisi rute utama, checklist tindakan dan tautan bacaan. Kedalaman petunjuk berbeda antarbagian. Beberapa puzzle masih berupa petunjuk awal dengan tautan ke solusi lengkap. Belum ada verifikasi dengan memainkan seluruh game dari awal sampai akhir. Kalkulator belum mencakup pasangan Treasure Demon. Court Record adalah indeks bukti dari panduan, dengan ikon kategori jika diperlukan. Rujukan lanjutan tersedia di masing-masing panduan.
 - [Data fusion Royal](https://github.com/aqiu384/megaten-fusion-tool/tree/master/src/app/p5/data)
 - [Confidant dan gambar karakter](https://www.rpgsite.net/feature/5479-persona-5-royal-confidant-guide-conversation-choices-answers-romance-options-gifts-skill-unlocks)
 - [Ikon bukti Attorney Offline](https://test.attorneyoffline.de/base/evidence/)
 - Gambar sampul tambahan dari Steam. Periksa izin penggunaan aset sebelum publikasi.
+## Navigasi panduan
+- Foto di langkah investigasi bisa dibuka untuk melihat detail. Urutan beberapa gambar mengikuti rute, termasuk penanda kembali. Gambar menunjukkan acuan lokasi dan bisa berbeda dengan versi remaster, sudut kamera atau waktu dalam cerita.
+- Berkas `src/data/{reload,golden,metaphor,apollo,great,dangan,zero}.txt` dan pasangan `src/data/en/` menggunakan header # untuk bulan atau bab. Isi baris berupa judul, tindakan, daftar ID lokasi dan URL rujukan opsional dipisah dengan |. Pemisah ~ membuat langkah dengan centang sendiri. Simbol ☀ dan ☾ menandai slot waktu. Pertahankan urutan yang sama di kedua bahasa. Hindari mengubah urutan baris lama yang menjadi kunci suntingan.
+- Progres di browser menyimpan posisi terakhir dan checklist. Nama menu, cuplikan kesaksian dan bukti memakai label game Inggris. Sinkronkan isi bawaan ke panel dengan `php artisan guides:sync` setelah cadangan.
+- Gambar lokasi mengacu ke [Court Records DS](https://www.court-records.net/places.htm), [Court Records AJ](https://www.court-records.net/places4.htm) dan [Attorney Offline](https://test.attorneyoffline.de/base/background/). Hak atas gambar game tetap pada pemiliknya.
+- Referensi kalender [P3R](https://www.powerpyx.com/persona-3-reload-100-walkthrough/), [P4G](https://steamcommunity.com/sharedfiles/filedetails/?id=2314361996), [Metaphor](https://www.powerpyx.com/metaphor-refantazio-100-walkthrough/). Rujukan sidang, investigasi, dan [Zero Escape](https://www.thonky.com/zero-escape/) juga tercantum di bawah tiap panduan.
+
 

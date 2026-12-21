@@ -1,3 +1,4 @@
+import { Places, routeImages } from "./places"
 import {
   useState,
   useEffect,
@@ -1003,6 +1004,12 @@ function Entry({
           onClick={() => reveal(!open)}
         />
       )}
+      {isCase && (!data.protect || answerOpen) && (
+        <Places
+          ids={routeImages(c, i)}
+          anonymous={c === 8 && (i === 9 || i === 20)}
+        />
+      )}
       {answerOpen && isCase && <Instructions lines={item.parts} />}
       {ch.type === "month" && (
         <>
@@ -1966,7 +1973,7 @@ function App() {
         ) : (
           <Library key={page} page={page} />
         )}
-        <Feedback key={"feedback-"+hash} />
+        <Feedback key={"feedback-" + hash} />
         <footer className="wrap">
           <span>© Guiding</span>
           <span>

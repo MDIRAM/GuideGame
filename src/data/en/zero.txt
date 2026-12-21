@@ -1,0 +1,78 @@
+#999 · Ending routes
+Safe · 5 → 8 → 6|Inspect the First Class Cabin safe. Take doors 8 then 6 and finish this route first.~Jump back via FLOW and keep this save.
+True · 4 → 7 → 1|At door 4 accept Santa’s bookmark and listen to the Ice-9 explanation in the kitchen.~At door 7 talk to Seven about Ice-9 and give Clover the bookmark.~Take door 1. If you stop at Coffin, check the Safe ending and the story keys on FLOW.
+Axe · optional branch|5 → 7 → 1
+Knife · optional branch|4 → 8 → 6
+Submarine · optional branch|4 → 3 → 2
+Coffin · optional branch|4 → 7 → 1 · before Safe with the other True flags met
+#VLR · FLOW order
+1 · Clover|FLOW → Yellow → Betray → Ally~Result → Lock 1
+2 · Laboratory|FLOW → Yellow → Ally → Red~Result → Lock 2 + 4
+3 · Dio|FLOW → Magenta → Betray → Betray~Result → B0
+4 · Tenmyouji|Complete first → Laboratory~FLOW → Yellow → Ally → Blue → Ally → Ally~Result → B1
+5 · Alice|Complete first → Dio + Laboratory~FLOW → Cyan → Ally → Betray~Result → B3
+6 · Sigma|Complete first → Tenmyouji + Alice + Laboratory~FLOW → Cyan → Betray → No (Green) → Ally~Result → B2 · Lion Key 1
+7 · Quark|Complete first → Sigma~FLOW → Yellow → Ally → Red → Ally~Result → ID Card
+8 · K|Complete first → Clover~FLOW → Magenta → Ally → Blue → Betray~Result → Lion Key 2
+9 · Luna|Complete first → Sigma + K~FLOW → Magenta → Ally → Green → Ally → Ally~Result → Lock 10
+10 · Phi I|FLOW → Cyan → Betray → Yes (Red) → Betray~Result → Lock 8
+11 · Phi II|Complete first → Quark + Luna + Phi I~FLOW → Cyan → Betray → Yes (Red) → Ally~Result → Continue to the finale
+Another Time · optional|Finish Phi II and clear every room on Hard. Revisit safes you cleared on Easy.
+#Zero Time Dilemma · Decisions
+Coincide → Execution|Replay the coin toss on FLOW for both outcomes. Open each team’s Execution fragment and ask all three questions.~The latest vote sticks. Replay all three votes if unsure.
+Execution · 4 outcomes|Everyone lives → C → Q, Q → D, D → C~C × → Q + D vote C~Q × → C + D vote Q~D × → C + Q vote D
+C · Rec Room / Anthropic Principle|Repeat the dice decision on FLOW to see both outcomes. Watch each follow-up scene.
+Q · Study / Triangle|Try one target per FLOW branch. To avoid shooting enter → NO ONE~When Eric asks who killed Mira, let the timer run out.
+D · Transporter → Door of Truth|Play both branches of the transporter decision. Follow Twins before using the birth date.~Door of Truth → 11162029
+Q · Late codes|Quantum Computer → 38080832~Helmet → 61404091~Zero’s name → DELTA
+Force Quit → Final decision|C → VIVEHODIE~D → BROOCH → BLUE BIRD~Q → use the helmet code once the identity is revealed~Fill missing branches via Fragment Select. Finish the last decision and open Files for the epilogues.
+#999 · Escape Rooms
+Third Class Cabin|Blue case → 0263~Red case → 7485~Use a set of cards with digital root 5.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/third-class-cabin
+First Class Cabin|Check the safe for the Safe route. Search both rooms before returning to the door.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/first-class-cabin
+Casino|Check the card tables and bar. Use coins at the slot machine. → 777 → Baccarat||https://www.thonky.com/nine-hours-nine-persons-nine-doors/casino
+Second Class Cabin|Explore the connected cabins and accept Santa’s bookmark.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/second-class-cabin
+Kitchen|Get the rusty knife in storage and combine it with the whetstone. Hear the Ice-9 dialogue.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/kitchen
+Shower Room|Inspect the showers, drain and number clues before using the door panel.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/shower-room
+Confinement Area|Check the three doors on the left and compare clues with the opposite room.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/confinement-room
+Torture Room|Grab the wrench on the corner table. Use it to get the Sun Key.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/torture-room
+Operating Room|Take the torso near the medicine cabinet and forceps near Lucy. Match organs and model weights.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/operating-room
+Laboratory|Get the power cable beside the main computer. Connect power before trying the terminal.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/laboratory
+Chart Room|Find the pocket watch in the drawer. Inspect the engine telegraph in the wheelhouse.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/chart-room
+Captain's Quarters|Take the number and letter note under the monitors and use the keyboard.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/captain-quarters
+Steam Engine Room|From the stairs near the sliders, enter door A then B. Record the switch positions.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/steam-engine-room
+Cargo Room/Storage Room|Search the box by the sandbag and numbered crates. Collect picture cards before moving boxes.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/cargo-room
+Library|Use the numbers from the books on the lock. → 632415||https://www.thonky.com/nine-hours-nine-persons-nine-doors/library
+Study|Find the Helm Emblem and Morse sheet in the cabinet. Open the right compartment before placing emblems.||https://www.thonky.com/nine-hours-nine-persons-nine-doors/study
+#VLR · Escape Rooms
+Archives|Pull four books out and rebuild the shelf pattern.||https://www.thonky.com/virtues-last-reward/archives
+B. Garden|Use the arrows to move around the garden. Combine items before searching again.||https://www.thonky.com/virtues-last-reward/b-garden
+Control Room|Unplug the USB scanner from the laptop. Match clock colors to the panel.||https://www.thonky.com/virtues-last-reward/control-room
+Crew Quarters|Combine key pieces from rooms 2 and 4, then use the phone and tape.||https://www.thonky.com/virtues-last-reward/crew-quarters
+Director's Office|Search the desk and card holder. Save the results of both combinations.||https://www.thonky.com/virtues-last-reward/directors-office
+Elevator|Grab the fire extinguisher and inspect detachable parts before solving the panel.||https://www.thonky.com/virtues-last-reward/elevator
+GAULEM Bay|Take the radio beside the robot and check its frequency.||https://www.thonky.com/virtues-last-reward/gaulem-bay
+Infirmary|Collect the metal pieces and combine them before trying the cabinet.||https://www.thonky.com/virtues-last-reward/infirmary
+Laboratory|Place the seeds in the container and collect the other capsules.||https://www.thonky.com/virtues-last-reward/laboratory
+Lounge|Take two needles from the martini glass. Follow the drink recipes at the bar.||https://www.thonky.com/virtues-last-reward/lounge
+Pantry|Grab tanks under the cart. Adjust water pH for rations.||https://www.thonky.com/virtues-last-reward/pantry
+PEC|Take the lift up for the binder by the safe. Check both sides of the panel.||https://www.thonky.com/virtues-last-reward/PEC
+Q|Open the walls and solve the dice, darts and hexagon puzzles.||https://www.thonky.com/virtues-last-reward/q
+Rec Room|Take the extension cord from the rabbit ride before using the pool table.||https://www.thonky.com/virtues-last-reward/rec-room
+Security Room|Start to the left of the green chair. Compare hourglass durations.||https://www.thonky.com/virtues-last-reward/security-room
+Treatment Center|Press the button under the monitor. Unlock the pods and match times.||https://www.thonky.com/virtues-last-reward/treatment-center
+#ZTD · C Team
+Control|Monitor → 101101 → 011011||https://www.thonky.com/zero-time-dilemma/control
+Infirmary|Combinations → 528 → 693 → 413 → 139 → 275||https://www.thonky.com/zero-time-dilemma/infirmary
+Pantry|1234 + 625 → 1859||https://www.thonky.com/zero-time-dilemma/pantry
+Power Room|Turn the valves on the far left and right yellow boxes.||https://www.thonky.com/zero-time-dilemma/power-room
+Rec Room|100 − 35 + 570 → 635||https://www.thonky.com/zero-time-dilemma/rec-room
+#ZTD · Q Team
+Biolab|Take the beakers in the fume hood and the note in front.||https://www.thonky.com/zero-time-dilemma/biolab
+Pod Room|STRIKE → check the far wall and glass door||https://www.thonky.com/zero-time-dilemma/pod-room
+Study|Find the Human key in the desk drawer and match symbols.||https://www.thonky.com/zero-time-dilemma/study
+#ZTD · D Team
+Healing Room|Take all white keys and check the nearby desk.||https://www.thonky.com/zero-time-dilemma/healing-room
+Locker Room|541 → 297 → 638||https://www.thonky.com/zero-time-dilemma/locker-room
+Manufacturing|Get the screwdriver at the sparkle on a lathe.||https://www.thonky.com/zero-time-dilemma/manufacturing
+Transporter Room|11 × 11 × 11 × 7 × 3 → 27951||https://www.thonky.com/zero-time-dilemma/transporter-room
+Trash Disposal Room|Weigh the screwdriver and the other items. → 155||https://www.thonky.com/zero-time-dilemma/trash-disposal-room

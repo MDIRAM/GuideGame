@@ -1,0 +1,162 @@
+#Adventures · 1 · The Great Departure
+Trial, Part 1 · 1|Pick · 'I do'~Present · profile of John H. Wilson~Present · Post-Mortem Report~Pick · interject|145
+Trial, Part 1 · 2 · What the Witnesses Saw|Present · #4 → Photograph of Victim
+Trial, Part 1 · 3 · The True Culprit|Press · #3~Pick · Ask for it to be submitted~Examine · top-left folded corner on the back of the medical report~Examine · writing on the inside of the medical report~Present · #4 → Medical Report Card~Pick · An as-yet-unknown third party~Present · profile of Satoru Hosonaga
+Trial, Part 1 · 4 · The True Culprit|Present · updated Waiter's Business Card
+Trial, Part 2 · 1 · A Frightening and Sorrowful Sight|Press · #2~Pick · It's very meaningful~Present · Crime Scene Photograph~Pick · handbag~Present · Crime Scene Photograph~Pick · Was already deceased
+Trial, Part 2 · 2 · The Victim's 'Death'|Press · #5~Examine · liquid contents inside the bottle~Present · #4 → Carbonated Water Bottle
+Trial, Part 3 · 1|Present · Jezaille's Report~Pick · Contains poison~Present · Jezaille's Report~Pick · Special Characteristics~Present · Medical Report Card~Pick · There's a clue~Point · red bloodstain on the wooden platter
+Trial, Part 3 · 2|Pick · There's another clue~Examine · steak~Examine · Koban, the gold coin under the steak~Present · Koban~Present · profile of Kyurio Korekuta~Present · profile of Lyesa Nosa~Present · Steak Plate
+Trial, Part 3 · 3|Present · profile of Satoru Hosonaga
+#Adventures · 2 · The Unbreakable Speckled Band
+Investigation Part 1 · 1|Talk · Susato~Present · Paper Seal~Examine · sword on the ground~Examine · purple piece of broken glass on the ground~Examine · red plaque on the wall~Examine · wall scroll on the right~Examine · plate on the floor
+Investigation Part 1 · 2|Examine · luggage leaning on the desk~Examine · purple writing on the floor near the body~Examine · book shelf~Examine · desk~Examine · red and gold bell cord~Examine · vent up above the wardrobe~Examine · man on the desk
+Investigation Part 1 · 3|Talk · Herlock Sholmes~Examine · door~Examine · newly appeared crewmate~Talk · Inspector Hosonaga~Examine · door~Talk · Hosonaga~Present · Kazuma's Diary → Hosonaga
+Investigation Part 1 · 4|Move · First-Class Passageway~Examine · large crewmate sitting on the stool~Talk · Strogenov~Examine · door~Examine · bright-blue ship log book~Examine · ship plan on the wall~Examine · left cabin door
+Investigation Part 1 · 5|Examine · right cabin door~Examine · Herlock Sholmes, sitting in the wardrobe~Present · golden locks~Present · Article About Ballerina~Present · tiara~Present · Rules of Passage sign~Talk · Pavlova
+Investigation Part 1 · 6|Present · Kazuma's Diary
+Investigation Part 2 · 1|Move · Kazuma's Cabin~Pick · Examine~Talk · Hosonaga~Move · Miss Pavlova's Cabin~Examine · wardrobe~Examine · door~Examine · book shelf
+Investigation Part 2 · 2|Examine · red plaque on the wall~Examine · bell cord~Examine · ventilator above the wardrobe~Examine · open suitcase
+Investigation Part 3 · 1|Present · scratches~Present · little kitten~Examine · speckled item Pavlova is holding and present the item~Present · item~Present · Post-Morterm Report~Present · Mark on Floor~Present · Pavlova
+Investigation Part 3 · 2|Present · Crime Scene Photograph~Present · Mark on Floor~Present · bookcase~Present · Ship's Log~Present · Crime Scene Photograph~Present · Kazuma's left hand~Present · wardrobe
+#Adventures · 3 · The Runaway Room
+Investigation, Part 1 · 1|Talk · Stronghart~Pick · It's me!~Pick · I'll do it~Move · Old Bailey~Pick · Not at all|144
+Trial, Part 1 · 1 · What the Witnesses Saw|Press · #3~Press · #4~Press · #5~Pick · Assert our right
+Trial, Part 1 · 2 · Summation Examination|Jury · 2 ↔ 5~Jury · 3 ↔ 6~Pick · It's out of the question~Present · Autopsy Report
+Trial, Part 2 · 1 · Various Misgivings|Press · #5~Pursue · Fairplay~Pick · No chance!~Present · #6 → Defendant's Leather Gloves~Pick · I have evidence~Examine · golden clasp on the Debtor's Ledger~Examine · writing on the inside
+Trial, Part 2 · 2 · Various Misgivings|Present · now updated Debtor's Ledger
+Trial, Part 2 · 3 · Various Misgivings|Press · #5~Pick · They might not have been able to~Point · bottom right seats~Pick · I have an inkling~Present · Magnus McGilded~Pick · Demand his testimony
+Trial, Part 3 · 1 · The Young Girl|Press · all statements~Pick · if the compartment was empty, select any option
+Trial, Part 3 · 2 · What the Girl Saw|Press · all statements~Press · #3~Pursue · McGilded~Pick · It's profoundly important~Press · #4~Pick · It's profoundly important~Pick · It doesn't add up
+Trial, Part 3 · 3 · What the Girl Saw|Present · person~Pick · Show a person~Present · 'Thrice-Fired' Mason~Pick · There's another entrance
+Trial, Part 3 · 4 · Refuting the Accusation|Press · #4~Pursue · Gina Lestrade~Present · #5 → updated Omnibus~Pick · It could have been possible~Pick · I have a inkling~Pick · either option
+#Adventures · 4 · The Clouded Kokoro
+Investigation, Part 1 · 1|Talk · Lord Stronghart~Examine · detective on the right by the suit of armour~Talk · Tobias Gregson~Move · Prison~Talk · Soseki Natsume~Move · Briar Road~Talk · Tobias Gregson|139
+Investigation, Part 1 · 2|Move · Sholmes's Suite~Talk · Iris|139
+Investigation, Part 2 · 1|Present · Iris's Postcard → Tobias~Move · Mr Natsume's Lodgings~Examine · old man in front of the fireplace~Talk · John Garrideb~Move · Mr Natsume's Room~Examine · cat in front of the desk~Examine · desk
+Investigation, Part 2 · 2|Talk · Herlock Sholmes~Move · Garridebs' Room~Present · newlywed bride~Present · John Garrideb's swollen face~Present · love note~Move · Prison~Talk · Soseki Natsume|140
+Trial, Part 1 · 1 · Mr Natsume's Arrest|Press · #5~Pick · bookshop's name~Present · #5 → Secondhand Book Receipt~Pick · first option
+Trial, Part 1 · 2 · Summation Examination|Jury · 3 ↔ 5~Jury · 2 ↔ 6
+Trial, Part 1 · 3 · What the Witnesses Saw|Present · #6 → Crime Scene Photograph~Present · Secondhand Book Receipt~Pick · Raise a objection~Present · Fourth Book~Present · large scorch mark~Pick · Its owner~Present · profile of John Garrideb
+Trial, Part 2 · 1 · Summation Examination|Jury · 3 ↔ 6~Jury · 2 ↔ 5~Present · Jackknife
+Trial, Part 2 · 2 · Constable Beate's Report|Press · #2~Press · #1~Press · all statements~Press · #5~Present · #6 → Anniversary Bouquet~Present · profile of Roly Beate~Pick · where the victim fell
+Trial, Part 2 · 3 · Constable Beate's Report|Present · Anniversary Bouquet~Present · Warrant Card~Present · profile of Joan Garrideb
+Trial, Part 3 · 1 · The Battle of Garrideb|Press · #3~Pick · It is important~Present · #5 → Fragment of Metal~Present · Jackknife~Present · Fourth Book OR Picture of the Crime Scene 2|140
+#Adventures · 5 · The Unspeakable Story
+Investigation, Part 1 · 1|Move · Sholme's Suite~Talk · Herlock Sholmes~Examine · Iris Wilson~Talk · Iris Wilson~Examine · Iris Wilson~Talk · Iris Wilson~Move · Windibank's Pawnbrokery|139 142
+Investigation, Part 1 · 2|Talk · Pop Windibank~Examine · desk below Pop Windibank on the left~Examine · curtain behind the desk on the left~Examine · music box~Examine · shelf~Examine · calendar by the door~Examine · machine at the bottom of the screen, near the front door
+Investigation, Part 1 · 3|Talk · Gina Lestrade~Examine · Pop Windibank~Talk · Pop Windibank~Examine · white-coated stranger~Talk · Eggert Benedict~Talk · Gina Lestrade~Pick · Listen to the deduction
+Investigation, Part 1 · 4|Present · scribbled message~Present · initials~Present · split seam~Present · notelet~Examine · Music Box Disk when prompted and examine the back of it~Present · newly updated Music Box Disk~Pick · any option
+Investigation, Part 2 · 1|Move · Sholme's Suite~Talk · Iris Wilson~Talk · Herlock Sholmes~Talk · Iris Wilson~Examine · Gina Lestrade~Talk · Gina Lestrade|139
+Investigation, Part 3 · 1|Talk · Iris Wilson~Move · Windibank's Pawnbrokery~Talk · Tobias Gregson~Move · Lord Stronghart's Office~Talk · Susato~Move · Prison~Talk · Gina Lestrade|142
+Investigation, Part 3 · 2|Examine · back of the White Cat Photograph in the Court Record~Talk · Gina Lestrade
+Investigation, Part 4 · 1|Talk · Iris Wilson~Present · Pawnbroker's Ticket~Pick · I think I do!~Present · profile of 'Thrice-Fired' Mason~Move · Windibank's Storeroom~Examine · shelf on the left~Talk · Tobias Gregson
+Investigation, Part 4 · 2|Present · Pawnbroker's Ticket~Talk · Tobias Gregson~Move · Prison~Talk · Gina Lestrade~Present · Iris's Story Manuscript → Gina~Talk · Gina Lestrade~Present · Blood Samples Portfolio → Gina
+Investigation, Part 4 · 3|Talk · Mikotoba Susato~Pick · I trust her~Talk · Mikotoba Susato
+Trial, Part 1 · 1 · "Trespassing on the Night of the Case"|Press · #5~Present · Blood Samples Portfolio~Pick · 1st Blood Sample
+Trial, Part 1 · 2 · Summation Examination|Jury · 2 ↔ 6~Pick · Absolutely!~Present · Photograph of Gina~Present · Post-Shooting Photograph~Pick · any option~Present · profiles of Ringo Skulkin or Nash Skulkin
+Trial, Part 2 · 1 · The Whole Truth"|Press · #2~Present · #3 → Crime Scene Photograph~Present · Autospy Report
+Trial, Part 2 · 2 · "Encounter with the Victim"|Press · #5~Pick · There could have been!~Present · profile of Gina Lestrade
+Trial, Part 2 · 3 · Summation Examination|Jury · 4 ↔ 6~Pick · I can prove it!~Present · Third Bullet~Pick · They had a secret accomplice~Present · answers~Pick · Ready to present answers~Present · Blood Samples Portfolio
+Trial, Part 2 · 4 · Summation Examination|Pick · Sample 1~Present · profile of Eggert Benedict~Present · Music Box Disc
+Trial, Part 3 · 1 · "The Accusation"|Press · #4~Press · #5~Present · #5 → Music Box Disk
+Trial, Part 3 · 2 · "The Disk"|Press · #4~Present · #5 → Pawnbroker's Ticket~Pick · Use a piece of evidence~Present · Stereoscope~Pick · It changes everything!~Pick · Use evidence~Pick · It changes everything
+Trial, Part 3 · 3 · "The Disk"|Pick · Have Gina testify
+Trial, Part 3 · 4 · "The Disk"|Press · all statements
+Trial, Part 4 · 1|Pick · It could be a clue~Pick · Not supposed to be music~Present · updated Today's Newspaper
+Trial, Part 4 · 2 · "Graydon's Counter"|Press · #2~Pick · Give it a try~Present · music box~Press · #4~Pick · Add it to the testimony~Press · #6~Pick · business name
+Trial, Part 4 · 3 · "Graydon's Counter"|Present · #3 → McGuilded Case File
+Trial, Part 4 · 4 · "The Moment of the Shooting"|Press · #6~Press · all statements~Pick · Further cross-examination
+Trial, Part 4 · 5 · "The Moment of the Shooting Again"|Present · #3 → Cat Hole Maker~Present · Photograph of Gina~Pick · peephole~Present · profile of Tobias Gregson~Present · Music Box Disk~Pick · Search someone else!~Present · profile of Nash Skulkin
+Trial, Part 4 · 6 · "The Moment of the Shooting Again"|Pick · Inspector Gregson~Present · Music Box
+#Resolve · 1 · The Blossoming Attorney
+Part 1 · 1 · Part 1-1 - Trial|Pick · Jezaille Brett~Pick · killer~Pick · all three options, one by one|145
+Part 1 · 2 · The Witnessed Scene|Present · I saw blood… → Autopsy Report~Pick · Save her life
+Part 1 · 3 · Forensic Medicine Primer|Present · In other words… → Poison Article~Pick · 'Deadly in tiny quantities!'~Present · Post-Mortem Report~Pick · I have the answer~Present · Soseki Natsume Article~Pick · camera defect
+Part 1 · 4 · The Camera Never Lies|Press · Menimemo Seconds later, the…~Present · I never once… → Fountain Pen
+Part 1 · 5 · The Witnesses' Secrets|Press · That's when this…~Press · Soseki She just lifted…~Pick · I know how!~Point · area outside the hut to the left, behind the stool and present~Present · Crime Scene Photograph~Point · slit in the beach hut wall just above the stool and present
+Part 1 · 6 · Complete Innocence|Press · Menimemo When I heard…~Press · Membami It was nothing…~Present · Because why would… → Poison Article~Present · Fountain Pen~Present · Chemical Reagent
+#Resolve · 2 · The Memoirs of the Clouded Kokoro
+Part 1 · 1 · Part 1 - Investigation|Talk · Sholmes
+Part 1 · 2 · Miss Green's Hospital Bed|Examine · green photo frame near the center of the screen~Examine · young woman sitting on the bed~Talk · Olive
+Part 1 · 3 · Mr Shamspeare's Room|Examine · Soseki~Examine · Inspector Gregson~Point · teacup and present~Present · pile of familiar books~Examine · teacup on the table~Examine · window sealed with bricks twice~Examine · red box on the wall
+Part 1 · 4 · Mr Shamspeare's Room|Move · Garridebs' Room|140
+Part 1 · 5 · The Garridebs' Room|Talk · Mr Garrideb~Move · Prison~Talk · Soseki|140
+Part 2 · 1 · The Catastrophic Night|Press · Gregson Strychnine takes some…~Present · We had a… → Victim's Medical Report
+Part 2 · 2 · The Wintry Night of My Discontent|Press · all statements
+Part 2 · 3 · Summation Examination|Press · Juror 1 The victim may not be…~Press · Juror 4 There's no evidence to suggest…~Jury · 1 ↔ 4
+Part 2 · 4 · The Altamont Gas Company's Investigation|Press · Altamont And yet, the…~Present · meter doesn't… → Gas Meter~Pick · How it differentiates coins~Present · meter is… → Bar of Soap~Present · Crime Scene Photograph~Pick · Raise an objection~Pick · Was the poison in the tea?
+Part 2 · 5 · The Altamont Gas Company's Investigation|Present · Bar of Soap
+Part 3 · 1 · Naruhodo's Legal Consultancy|Talk · Susato~Move · Sholmes's Suite|139
+Part 3 · 2 · Sholmes's Suite|Talk · Sholmes~Move · Mr Shamspeare's Room|139
+Part 3 · 3 · Mr Shamspeare's Room|Examine · Sholmes on the right side of the screen~Examine · Gregson and converse with him about all available topics~Move · Prison~Talk · Soseki~Present · Capital Offender Article~Talk · Soseki~Move · Garridebs' Room|140
+Part 3 · 4 · The Garridebs' Room|Talk · Garrideb~Present · Hidden Photograph~Talk · Garrideb~Move · Miss Green's Hospital Bed|140
+Part 3 · 5 · Miss Green's Hospital Bed|Present · Hidden Photograph~Talk · Olive~Examine · bright pink medicine spill~Examine · card and envelope on the table that the medicine fell from~Talk · Olive
+Part 4 · 1 · The Tea Inconsistency|Present · Whilst feigning distraction… → Pair of Teacups~Press · Juror 4 Gas doesn't come for free!…~Pursue · Juror 3~Jury · 3 ↔ 6~Present · Handprints~Press · Juror 1 I'm a man of logic…~Pick · I have supporting testimony
+Part 4 · 2 · The Tea Inconsistency|Present · Soseki Natsume's profile~Present · Olive Green's profile
+Part 4 · 3 · Part 4-2 - Trial|Press · Olive It was the…~Pursue · Shamspeare~Press · Shamspeare I was at…~Pick · Present evidence~Present · either Miss Green's Card or Torn-Off End of Envelope
+Part 4 · 4 · The Anomaly of the Note|Present · I don't know… → Bottle of Poison~Present · Duncan Ross's profile~Present · Capital Offender's File~Present · Handprints~Present · person~Pick · Present a person~Present · Olive Green's profile
+#Resolve · 3 · The Return of the Great Departed Soul
+Part 1 · 1 · Sholmes's Suite|Talk · Sholmes~Move · Lord Chief Justice's Office|139
+Part 1 · 2 · Lord Chief Justice's Office|Talk · Stronghart~Present · Great Exhibition Newspaper~Talk · Stronghart~Move · Prosecutor's Office
+Part 1 · 3 · Prosecutor's Office|Present · Great Exhibition Newspaper~Talk · van Zieks~Move · Prison~Talk · Harebrayne~Move · Experimentation Stage
+Part 1 · 4 · Experimentation Stage|Talk · Gina~Examine · green piece of cloth near the bottom of the screen~Examine · stairs on the left side of the screen~Examine · machine in the middle of the screen~Talk · Gregson~Move · Madame Tusspells
+Part 1 · 5 · Madame Tusspells|Examine · Sholmes and converse about all available topics~Talk · Tusspells~Present · ransom note~Present · waxwork hand~Present · shoulder stub~Present · twitch~Talk · Tusspells
+Part 2 · 1 · A Front for Murder|Press · Gregson There was a…~Press · Gregson So the victim…~Pursue · Harebrayne~Present · weapon the… → Screwdriver
+Part 2 · 2 · The Inconsistency Explained|Present · My hypothesis states… → Photograph of the Victim~Pick · Raise an objection
+Part 2 · 3 · The View From Sixty Feet Up|Press · Gina There's this huge…~Pursue · Gotts~Present · It was an… → Piece of Green Cloth
+Part 2 · 4 · Mr Lune's Balloons|Press · Lune This stupido ragazzo…~Pursue · Gotts~Present · All three of… → Photograph of the Balloon~Pick · There's more!~Pick · cause of the explosion~Point · white line heading towards the empty balloon and present~Present · Crossbow
+Part 3 · 1 · Naruhodo's Legal Consultancy|Talk · Susato~Move · Prison~Talk · Harebrayne~Move · Lord Chief Justice's Office
+Part 3 · 2 · Lord Chief Justice's Office|Talk · Stronghart~Move · Forensic Laboratory|143
+Part 3 · 3 · Forensic Laboratory|Examine · open book on the desk~Talk · Dr Sithe~Move · Experimentation Stage|143
+Part 3 · 4 · Experimentation Stage|Talk · Gina~Present · Drebber's Card~Examine · stairs~Examine · birdcage that the victim was strapped~Examine · machine in the center of the screen~Examine · van Zieks~Move · Madame Tusspells
+Part 3 · 5 · Madame Tusspells|Examine · Sholmes~Present · Photograph of Drebber~Examine · curtains
+Part 3 · 6 · Special Exhibit|Examine · man with the lantern~Examine · camera hanging from the man's neck~Examine · wax figure's face~Examine · Professor figure~Examine · figure's neck~Talk · Sholmes
+Part 3 · 7 · Enoch Drebber's Workshop|Examine · machine in the center of the room~Examine · trophy on the left side of the screen~Examine · light blue door at the back-right of the room~Examine · red quiver of arrows near the bottom right of the screen~Examine · bright red time bomb in the center of the room~Present · upright vase~Present · safe combination
+Part 3 · 8 · Enoch Drebber's Workshop|Present · shoe~Present · Crossbow~Present · large safe~Talk · Drebber
+Part 4 · 1 · The Kinesis Machine|Present · All the spectators… → Wooden 'Birdcage'~Present · kinesis clearly… → Experiment Sketch~Point · inside of the dome area on the experimentation stage and present~Pick · Name the accomplice~Present · Courtney Sithe's profile~Pick · Present evidence~Present · Waxwork Head
+Part 4 · 2 · Summation Examination|Press · Juror 3 I have had my own…~Pursue · Juror 6~Jury · 2 ↔ 6~Present · Killer's Autopsy Report~Press · Juror 4 I've seen no rigorous proof…~Pick · I have evidence~Present · Piece of Broken Glass
+Part 4 · 3 · Summation Examination|Jury · 4 ↔ 5
+Part 4 · 4 · The Professor Waxwork|Press · Tusspells I hid myself…~Pick · It's significant~Present · It took me… → Killer's Autopsy Report~Present · Ten-Year-Old Article~Present · Enoch Drebber's profile
+Part 4 · 5 · In The Cemetery Ten Years Earlier|Present · But thinking back… → Ten-Year-Old Article~Press · Drebber What I in…~Pursue · Tusspells~Press · Drebber Soon afterwards, I…~Examine · bloodstain on the Camera~Present · There was no… → Camera~Present · Courtney Sithe's profile
+Part 4 · 6 · In The Cemetery Ten Years Earlier|Present · both Ten-Year-Old Article~Present · Science Trophy~Pick · Further testimony
+Part 4 · 7 · The Waxwork Plot|Press · Sithe The body had…~Pick · What she did to the victim~Present · I stood over… → Photograph of the Victim~Point · stab wound and present~Pick · stabbing of the victim~Pick · Scalpels
+#Resolve · 4 · His Last Bow
+Part 1 · 1 · Great Waterloo Hotel|Talk · Mikotoba~Move · Lord Chief Justice's Office
+Part 1 · 2 · Lord Chief Justice's Office|Talk · Stronghart~Move · Sholmes's Suite|139
+Part 1 · 3 · Sholmes's Suite|Examine · newspaper on the couch~Present · Red-Headed League Article~Talk · Evie~Move · Prison Governor's House|139
+Part 1 · 4 · Prison Governor's House|Move · Great Waterloo Hotel
+Part 1 · 5 · Great Waterloo Hotel|Examine · Mikotoba and converse with him~Move · Prison Governor's House
+Part 1 · 6 · Prison Governor's House|Present · Letter of Introduction → Caidin~Talk · Caidin~Move · Sholmes's Suite|139
+Part 1 · 7 · Sholmes's Suite|Talk · Gina~Move · Prison~Talk · Barok~Move · Fresno Street Room|139
+Part 1 · 8 · Fresno Street Room|Examine · red wig beside the outline~Examine · gun on the floor~Examine · toy policeman near the gun~Examine · candelabrum~Examine · green picture frame~Talk · Gina~Move · Lord Chief Justice's Office
+Part 1 · 9 · Lord Chief Justice's Office|Talk · Stronghart~Examine · Kazuma~Move · Prison~Present · Gregson's Photograph → Barok~Talk · Barok
+Part 2 · 1 · The Facts of the Incident|Press · all statements
+Part 2 · 2 · The Witnesses' Account|Press · Gossip We saw the…~Press · Gossip I ran into…~Pursue · Sandwich~Present · I slipped over… → Noticeboard~Pick · board moving~Point · area directly to the right of the doorway and present
+Part 2 · 3 · The Mystery of the Moving Board|Press · Venus Well don't look…~Pursue · Sandwich~Press · Venus Maybe I did…~Present · I c-can't see… → Gregson's Pocket Watch~Present · Venus Firecracker~Present · Candelabrum~Present · either Red-Headed League Article or Red Hairpiece
+Part 2 · 4 · The Man in the Photograph|Press · De Rousseau Non, I don't…~Pick · His profession~Pursue · De Rossi~Present · Non, I don't… → Inspector's Identification
+Part 2 · 5 · The Detective and The Identification|Press · De Rousseau Zere might 'ave…~Pursue · De Rossi~Pick · It's important~Present · He tried to… → Photograph of the Victim~Pick · An imposter~Present · Gossip's profile~Press · Gossip I never leave…
+Part 2 · 6 · The Detective and The Identification|Pursue · De Rousseau~Present · I'm all alone… → Framed Photograph~Present · Daley Vigil's profile~Pick · Do it~Present · Dismissal Notice
+Part 3 · 1 · Sholmes's Suite|Talk · Iris~Move · Lord Chief Justice's Office|139
+Part 3 · 2 · Lord Chief Justice's Office|Talk · Stronghart~Move · Prison~Talk · Barok~Move · Great Waterloo Hotel
+Part 3 · 3 · Great Waterloo Hotel|Talk · Mikotoba~Move · Mr Vigil's Hospital Bed
+Part 3 · 4 · Mr Vigil's Hospital Bed|Talk · Daley Vigil~Move · Prison Governor's Office
+Part 3 · 5 · Prison Governor's Office|Talk · Caidin~Move · Prosecutor's Office
+Part 3 · 6 · Prosecutor's Office|Talk · Kazuma~Present · Autopsy Report~Move · Forensics Laboratory|143
+Part 3 · 7 · Forensics Laboratory|Present · Autopsy Report → Maria~Move · Fresno Street Room|143
+Part 3 · 8 · Fresno Street Room|Examine · trunk on the floor~Talk · Gina~Move · Sholmes's Suite|139
+Part 3 · 9 · Sholmes's Suite|Present · Kazuma Asogi's profile~Point · metal chest and present it~Talk · Iris~Talk · Sholmes|139
+#Resolve · 5 · The Resolve of Ryunosuke Naruhodo
+Part 1 · 1 · The Victim's Movements|Press · Gina Accordin' to that…~Pick · Insist~Present · Apparently the smuggled… → Letter of Introduction~Present · Passport|144
+Part 1 · 2 · The Reaper's Notebook|Press · Gina Come on, 'Oddo!…~Present · Kazuma Asogi's profile~Present · Gregson's Trunk~Pick · Pull!
+Part 1 · 3 · Part 1-2 - Investigation|Examine · bell on the wall~Pick · Set it off~Examine · glass of ice on the desk~Examine · wastepaper basket directly under the desk~Examine · trunk
+Part 1 · 4 · The Final Dance|Point · glass of ice and present~Point · Rules of Passage on the left side of the sailor and present~Point · large trunk and present
+Part 1 · 5 · Sholmes's Suite|Examine · Sholmes~Present · Telegram from Japan|139
+Part 2 · 1 · Part 2-1 - Trial|Present · Telegram from Japan
+Part 2 · 2 · The Assassin Exchange|Present · On the evening… → Evacuation Drill Itinerary~Present · Small Component
+Part 2 · 3 · The Events in the Cabin|Press · Jigoku The inspector was…~Present · There's no possible… → Commemorative Photograph~Present · Photograph of Victim~Present · Evacuation Drill Itinerary
+Part 2 · 4 · The Reaper and the Assassin Exchange|Present · point is… → Klint's Autopsy Report~Present · Mael Stronghart's profile~Pick · There is someone~Present · Yujin Mikotoba's profile
+Part 2 · 5 · The Autopsy of Klint van Zieks|Press · Gorey It was just…~Present · There were no… → Mr Asogi's Ring~Present · Dismissal Notice
+Part 2 · 6 · The Jailbreak Plot|Press · Caidin All I did…~Pursue · Vigil~Present · It seems to… → Asogi Papers
+Part 2 · 7 · The Asogi Papers|Press · Caidin The document was…~Pursue · Vigil~Present · As I remember… → Klint's Autopsy Report~Pick · confession~Pick · Lord Stronghart~Present · Asogi Papers~Examine · The Great Sword Karuma → hilt
+Part 2 · 8 · The Asogi Papers|Present · Klint van Zieks' Will~Pick · Use evidence~Present · Iris's Lucky Charm

@@ -508,7 +508,21 @@ function buildCatalog(en: boolean) {
       genre,
       hours,
       url,
-      steps: lines.map((l) => l.split("|")),
+      tips: lines.length,
+      steps: [
+        ...lines.map((l) => [
+          ...l.split("|"),
+          "",
+          en ? "Quick tips" : "Tips singkat",
+          "",
+        ]),
+        ...chapters(read(key)).flatMap(([group, ...rows]) =>
+          rows.map((row) => {
+            const [title, body, imgs = "", source = ""] = row.split("|")
+            return [title, body, imgs, group, source]
+          }),
+        ),
+      ],
     }
   })
   return {
