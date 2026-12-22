@@ -14,7 +14,7 @@ export type Data = Run & {
   protect: boolean
   theme: "dark" | "light"
   lang: Language
-  saved: ShelfID[]
+  saved: string[]
   list: boolean
   hints: boolean
 }

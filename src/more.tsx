@@ -253,7 +253,7 @@ export function Extra({ id }: { id: string }) {
 export function Feedback() {
   const { en } = useGuide()
   const [type, pick] = useState(
-      location.hash.match(/royal|wright|extra/) ? "report" : "request",
+      location.hash.match(/royal|wright|extra|gacha/) ? "report" : "request",
     ),
     [msg, write] = useState(""),
     [status, show] = useState("")

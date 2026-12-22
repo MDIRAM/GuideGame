@@ -1,3 +1,10 @@
+import { Sparkles } from "lucide-react"
+import { Silver, SilverCard } from "./SilverGuide"
+import {
+  all as palaceCast,
+  base as palaceURL,
+  chars as palaceChars,
+} from "./silver"
 import { Places, routeImages } from "./places"
 import {
   useState,
@@ -182,6 +189,7 @@ function Header({ page, search }: { page: string; search: () => void }) {
             [
               ["", en ? "Home" : "Beranda", House],
               ["panduan", en ? "Guides" : "Panduan", BookOpen],
+              ["gacha", "Gacha", Sparkles],
               ["tersimpan", en ? "Saved" : "Tersimpan", Bookmark],
             ] as const
           ).map(([id, text, Icon]) => (
@@ -411,12 +419,20 @@ function Library({ page }: { page: string }) {
   const subset = shelf.filter(
     (entry) => !saved || data.saved.includes(entry.key),
   )
-  const hasExtra = catalogs[data.lang].extras.some(
-    (x) =>
-      (!saved || data.saved.some((k) => k === x.key)) &&
-      (!filter || x.genre === filter) &&
-      norm(metadata(x.key, en).title || x.title).includes(norm(q)),
-  )
+  const silver =
+    (!saved || data.saved.includes("silver-palace")) &&
+    (!filter || filter === "Gacha") &&
+    norm(
+      "Silver Palace Gacha " + palaceCast.map((x) => x.name).join(" "),
+    ).includes(norm(q))
+  const hasExtra =
+    silver ||
+    catalogs[data.lang].extras.some(
+      (x) =>
+        (!saved || data.saved.some((k) => k === x.key)) &&
+        (!filter || x.genre === filter) &&
+        norm(metadata(x.key, en).title || x.title).includes(norm(q)),
+    )
   const shown = subset.filter(
     (entry) => (!filter || entry.g.genre === filter) && matchesGame(entry, q),
   )
@@ -449,6 +465,7 @@ function Library({ page }: { page: string }) {
                 onChange={(e) => genre(e.target.value)}
               >
                 <option value="">{en ? "All genres" : "Semua Genre"}</option>
+                <option>Gacha</option>
                 {games.map((g) => (
                   <option key={g.id}>{g.genre}</option>
                 ))}
@@ -476,7 +493,7 @@ function Library({ page }: { page: string }) {
             </div>
           </div>
         </div>
-        {!home && subset.length > 0 && (
+        {!home && (!saved || data.saved.length > 0) && (
           <label className="quick">
             <Search />
             <input
@@ -536,6 +553,7 @@ function Library({ page }: { page: string }) {
           </div>
         )}
       </section>
+      {silver && <SilverCard />}
       <More q={q} saved={saved} genre={filter} />
     </main>
   )
@@ -557,6 +575,32 @@ function findResults(q: string, lang: Language) {
   const en = lang === "en"
   const { games, social, searchDay } = catalogs[lang]
   const term = norm(q)
+  if (term) {
+    if (norm("Silver Palace Gacha").includes(term))
+      output.push({
+        g: games[0],
+        title: "Silver Palace",
+        url: palaceURL,
+        sub: "Gacha · 1.0",
+        priority: 0,
+      })
+    for (const ch of palaceCast) {
+      if (
+        norm(
+          [ch.name, ch.role, ch.element, ...ch.motives.map((v) => v[0])].join(
+            " ",
+          ),
+        ).includes(term)
+      )
+        output.push({
+          g: games[0],
+          title: ch.name,
+          sub: "Silver Palace · " + ch.role,
+          url: palaceURL + "/" + ch.id,
+          priority: 1,
+        })
+    }
+  }
   for (const e of shelf) {
     if (matchesGame(e, q) || norm(e.title) === term)
       output.push({
@@ -779,9 +823,12 @@ function Finder({ close }: { close: () => void }) {
             <img
               alt=""
               src={
-                url.startsWith("#/extra/")
-                  ? covers[url.split("/")[2] as keyof typeof covers]
-                  : editionAt(g, Number(url.split("/")[2]) || 0).cover
+                url.startsWith(palaceURL)
+                  ? palaceChars[url.split("/")[3]]?.pic ||
+                    palaceChars.cinderella.art
+                  : url.startsWith("#/extra/")
+                    ? covers[url.split("/")[2] as keyof typeof covers]
+                    : editionAt(g, Number(url.split("/")[2]) || 0).cover
               }
             />
             <span>
@@ -1836,7 +1883,14 @@ function App() {
   const [_, id = "", index, step] = hash.split("/")
   const catalog = catalogs[data.lang]
   const g = catalog.games.find((g) => g.id === id)
-  const page = g ? "panduan" : ["tersimpan", "panduan"].includes(id) ? id : ""
+  const page =
+    id === "gacha"
+      ? "gacha"
+      : g
+        ? "panduan"
+        : ["tersimpan", "panduan"].includes(id)
+          ? id
+          : ""
   const legacy = g?.id === "royal" && ["12", "13", "14"].includes(index)
   const mapped =
     index === "13"
@@ -1916,21 +1970,25 @@ function App() {
   const en = data.lang === "en"
   useLayoutEffect(() => {
     document.title =
-      (id === "extra"
-        ? catalog.extras.find((b) => b.key === index)?.title || "Guiding"
-        : g
-          ? editionAt(g, c).title + " · " + g.chapters[c].name
-          : page === "tersimpan"
-            ? en
-              ? "Saved"
-              : "Tersimpan"
-            : page
+      (id === "gacha"
+        ? [palaceCast.find((c) => c.id === step)?.name, "Silver Palace"]
+            .filter(Boolean)
+            .join(" · ")
+        : id === "extra"
+          ? catalog.extras.find((b) => b.key === index)?.title || "Guiding"
+          : g
+            ? editionAt(g, c).title + " · " + g.chapters[c].name
+            : page === "tersimpan"
               ? en
-                ? "All guides"
-                : "Semua Panduan"
-              : en
-                ? "Game guides"
-                : "Panduan Game") + " — Guiding"
+                ? "Saved"
+                : "Tersimpan"
+              : page
+                ? en
+                  ? "All guides"
+                  : "Semua Panduan"
+                : en
+                  ? "Game guides"
+                  : "Panduan Game") + " — Guiding"
   }, [hash, en])
   useLayoutEffect(() => {
     const el = document.getElementById(
@@ -1966,7 +2024,9 @@ function App() {
             ↶ {en ? "Quick back" : "Kembali cepat"}
           </a>
         )}
-        {id === "extra" ? (
+        {id === "gacha" ? (
+          <Silver view={step || ""} tab={hash.split("/")[4] || "build"} />
+        ) : id === "extra" ? (
           <Extra id={index} />
         ) : g ? (
           <Reader key={g.id + c} g={g} c={c} target={target} />
