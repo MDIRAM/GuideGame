@@ -37,7 +37,7 @@ const css = page.match(/<link rel="stylesheet"[^>]+href="([^"]+\.css)"[^>]*>/)
 if (!js || !css)
   throw Error("Pastikan format hasil Vite sesuai sebelum membuat file offline.")
 const script = read(js[1])
-  .replaceAll(/\.\/art\/[\w-]+\.(?:jpg|webp|png)/g, asURL)
+  .replaceAll(/\.\/art\/(?:[\w-]+\/)*[\w-]+\.(?:jpg|webp|png)/g, asURL)
   .replaceAll(/<\/script/gi, "<\\/script")
 const styles = read(css[1]).replaceAll(
   /url\(["']?([^)"']+\.woff2)["']?\)/g,

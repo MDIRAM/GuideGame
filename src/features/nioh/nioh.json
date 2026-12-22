@@ -1,0 +1,3514 @@
+[
+  {
+    "title": "The Man with the Guardian Spirit",
+    "boss": "Derrick the Executioner",
+    "tip": [
+      "Hindari terjangan kapak ke samping. Pukul dua kali dari belakang. Setelah berubah, ulangi sampai muncul perintah Living Weapon. Tekan dua tombol yang ditampilkan bersamaan.",
+      "Sidestep the axe charge and hit twice from behind. Repeat after the transformation until the Living Weapon prompt appears. Press both buttons together."
+    ],
+    "steps": [
+      [
+        [
+          "Sel London",
+          "London cell"
+        ],
+        [
+          "Pukul dinding retak di samping sel. Ambil pedang dari peti, kalahkan sipir dan ambil kunci penjara.",
+          "Break the cracked cell wall. Loot the chest for a sword, kill the guard and take the dungeon key."
+        ]
+      ],
+      [
+        [
+          "Tangga batu",
+          "Stone stairs"
+        ],
+        [
+          "Buka pintu terkunci dan ikuti lorong kiri. Di tangga kedua, belok ke lorong samping buat berdoa di shrine.",
+          "Unlock the door and go left. Take the side passage halfway up the second stairs to pray."
+        ]
+      ],
+      [
+        [
+          "Halaman",
+          "Courtyard"
+        ],
+        [
+          "Lewati ruangan tempat orang mengobrol. Turun sampai keluar menara. Tarik penjaga satu per satu, hindari duel dua ksatria sekaligus.",
+          "Pass the room with voices. Descend to the courtyard. Pull one guard at a time and avoid fighting both knights."
+        ]
+      ],
+      [
+        [
+          "Atap menara",
+          "Tower roof"
+        ],
+        [
+          "Cari pintu menara seberang dan shrine. Naik tangga spiral sampai atap. Pakai armor yang tadi lu ambil dari peti.",
+          "Find the opposite tower entrance and shrine. Equip looted armor and climb the spiral stairs to the roof."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-londontou/",
+    "video": "8hvpjc-PohA",
+    "pic": "./art/nioh/nioh-0.webp",
+    "maps": [
+      "./art/nioh/nioh-m0-0.webp",
+      "./art/nioh/nioh-m0-1.webp",
+      "./art/nioh/nioh-m0-2.webp"
+    ],
+    "walk": "TZGYm3Lpgus",
+    "cover": "./art/nioh/nioh-v0.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4321433.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Sel terkunci? Hadap ke sisi yang ditandai roh penjaga. Serang tembok dengan tangan kosong dulu. Buka menu Equipment untuk memasang pedang dari peti.",
+          "Locked in? Face the wall by the guardian spirit and punch it. Equip the sword from the chest in Equipment."
+        ],
+        "pics": [
+          "./art/nioh/route-0-2.jpg",
+          "./art/nioh/route-0-4.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Shrine mengisi ulang nyawa tapi penjaga biasa muncul lagi. Di London lu belum bisa bikin build. Simpan obat untuk sesudah tembus halaman.",
+          "Praying restores HP but brings normal guards back. Builds come later. Save medicine for the courtyard."
+        ],
+        "pics": [
+          "./art/nioh/route-0-7.jpg",
+          "./art/nioh/route-0-11.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau ketemu dua ksatria berzirah di luar, cari jalan memutari mereka. Tujuan lu menara, bukan membersihkan semua musuh. Di foto percabangan, ambil panah kanan yang lurus ke depan. Jalur kiri mengarah ke dua ksatria.",
+          "If two armored knights block the yard, skirt around them. You just need to reach the tower. In the fork screenshot, follow the right arrow straight ahead. The left path leads to the two knights."
+        ],
+        "pics": [
+          "./art/nioh/route-0-18.jpg",
+          "./art/nioh/route-0-23.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Sebelum pintu atap, cek armor dari peti. Kalau mati di atap, mulai dari shrine menara lalu langsung naik. Tidak perlu kembali ke sel.",
+          "Check your armor before stepping onto the roof. On a retry, climb straight up from the tower shrine. Skip the cells."
+        ],
+        "pics": [
+          "./art/nioh/route-0-28.jpg"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/route-0-32.jpg"
+    ],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Isle of Demons",
+    "boss": "Onryoki",
+    "tip": [
+      "Rantai masih utuh? Tunggu bola menghantam lantai, tusuk sekali lalu mundur sebelum putaran. Rantai putus? Jaga jarak sedang, dodge menyamping saat bola lepas dari tangan. Serang setelah bantingan dua tangan, jangan terjebak di dinding kapal.",
+      "With chains intact, wait for a slam, poke once and back out before the spin. Once they break, stay midrange and dodge sideways as a ball leaves his hand. Punish the double slam away from the walls."
+    ],
+    "steps": [
+      [
+        [
+          "Pantai",
+          "Beach"
+        ],
+        [
+          "Ambil senjata dari jasad dekat air. Berdoa di shrine. Menghadap daratan, susuri sisi kanan pantai sampai jalur menanjak. Jangan berenang ke kapal.",
+          "Loot the body by the water and pray. Face inland and follow the right edge of the beach to a hill. Don’t swim to the ship."
+        ]
+      ],
+      [
+        [
+          "Gubuk",
+          "Huts"
+        ],
+        [
+          "Lewati rumah nelayan, naik lewat kebun ke tangga dekat gubuk. Pancing satu bandit pakai batu. Ambil busur dan tembak pemanah dulu.",
+          "Pass the huts and climb through the fields to the steps by a shack. Pull one bandit with a stone. Pick up a bow and shoot archers first."
+        ]
+      ],
+      [
+        [
+          "Percabangan bukit",
+          "Hill fork"
+        ],
+        [
+          "Ambil kiri di atas lereng. Lewati kuburan merah dan pemanah, turunkan tangga pintas ke pantai. Naik lagi dan cari shrine di sisi kiri bukit.",
+          "Go left uphill past the red grave and archer. Kick down the ladder back to the beach. Climb back up and look left for a shrine."
+        ]
+      ],
+      [
+        [
+          "Rumah kepala desa",
+          "Manor"
+        ],
+        [
+          "Kembali ke cabang dan naik kanan melewati dua kuburan merah. Habisi penjaga halaman satu-satu sebelum masuk rumah besar berkabut.",
+          "Return to the fork and climb right past two red graves. Clear the courtyard one guard at a time before entering the misty mansion."
+        ]
+      ],
+      [
+        [
+          "Kunci gerbang",
+          "Gate key"
+        ],
+        [
+          "Pancing Yoki keluar. Tebas tanduknya dengan high stance saat dia selesai mengayun, lalu mundur. Periksa jasad di rumah untuk Residence Key.",
+          "Lure the Yoki outside. Use a high slash on its horn after a swing and back away. Search the body inside for the Residence Key."
+        ]
+      ],
+      [
+        [
+          "Desa terbakar",
+          "Burning village"
+        ],
+        [
+          "Pakai kunci di gerbang kompleks. Berdoa di shrine sebelum turun. Jatuh ke atap dari tebing dekat shrine lalu ikuti sisi kiri. Pakai atap untuk melewati jalan yang terbakar.",
+          "Unlock the compound gate. Pray before descending. Drop to the rooftops by the shrine and keep left. Use roofs to bypass burning streets."
+        ]
+      ],
+      [
+        [
+          "Pelabuhan",
+          "Harbor"
+        ],
+        [
+          "Turun di sisi laut dekat kapal besar. Sebelum naik kapal, ikuti jalan menanjak dari pantai dan buka palang gerbang ke shrine. Isi Elixir lalu kembali ke kapal.",
+          "Drop near the big ship. Before boarding, take the uphill path from the shore and unbar the gate back to the shrine. Restock and return to the ship."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-onigasima/",
+    "video": "7zqoEk9i244",
+    "pic": "./art/nioh/nioh-1.webp",
+    "maps": [
+      "./art/nioh/nioh-m1-1.webp",
+      "./art/nioh/nioh-m1-2.webp"
+    ],
+    "walk": "8sexiPoIEOw",
+    "cover": "./art/nioh/nioh-v1.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/09/054255",
+      "https://pgr.hatenablog.com/entry/2017/02/09/045538",
+      "https://www.18183.com/gonglue/202212/4323681.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Cari api di sebelah gubuk sebagai patokan naik ke desa. Abaikan kuburan merah kalau masih belajar, karena memanggil revenant berarti duel tambahan.",
+          "Use the flame beside the shack as your landmark uphill. Skip red graves for now. Summoning a revenant starts another fight."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a1-0.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau bandit mengejar berdua, mundur sampai lewat tikungan. Tunggu yang terdepan melewati pintu sempit baru serang. Jangan mengejar ke arah pemanah. Di gambar dengan tiga panah, ambil kiri untuk lanjut ke bukit. Jalan di kanan mengitari rumah berisi peti.",
+          "If two bandits follow, retreat around a corner and hit the first as he crosses the narrow doorway. Don’t chase into archer fire. In the picture with three arrows, head left for the hill. The right paths go around the house with the chest."
+        ],
+        "pics": [
+          "./art/nioh/route-1-6.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Tangga kayu di tepi tebing ini harus diturunkan dari atas. Kalau lu kembali melihat pantai awal, pintasan berhasil dibuka. Naik lagi, jangan ulangi jalur desa.",
+          "Kick this cliff ladder down from above. Seeing the starting beach means the shortcut is open. Climb back up instead of repeating the village."
+        ],
+        "pics": [
+          "./art/nioh/route-1-10.jpg",
+          "./art/nioh/route-1-11.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Dua pedang merah di tanah menandai jalur yang benar. Jangan sentuh pedangnya. Bidik penjaga dari luar pagar lalu mundur ke lereng sebelum yang lain ikut.",
+          "Two red swords in the ground mark the route. Leave them alone. Shoot one guard from outside the fence and back down the slope."
+        ],
+        "pics": [
+          "./art/nioh/route-1-12.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kabut di tengah rumah memunculkan Yoki. Saat Ki ungunya habis, tekan dengan hit pendek. Kalau gerbang tetap terkunci, masuk lagi dan cek benda bercahaya di lantai, bukan halaman.",
+          "The mist inside spawns a Yoki. Pressure him with short attacks once his purple Ki runs out. If the gate stays locked, check the glowing loot on the floor inside."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a1-1.webp",
+          "./art/nioh/nioh-a1-2.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau sudah telanjur turun ke gang, cari tangga yang bersandar di gubuk. Di atap, seberangi papan dan tendang tong air di atas tangga pendek supaya api padam. Jalur ini jadi pintasan.",
+          "Already at street level? Find a ladder against a hut. Cross the planks on the roof and kick the water barrel off the short ladder platform to put out the flames and open a shortcut."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a1-3.webp",
+          "./art/nioh/nioh-a1-4.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Saat keluar gerbang desa menghadap laut, kiri menuju loot dan kanan menuju pintasan. Setelah membuka gerbang, isi ulang di shrine. Dari pantai pakai titian kayu menuju kapal, jangan turun ke air.",
+          "Exit the village facing the sea. Left leads to loot, right to the shortcut. Rest after opening the gate, then take the gangplank to the ship. Stay out of the water."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a1-5.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a1-6.webp",
+      "./art/nioh/nioh-a1-7.webp",
+      "./art/nioh/nioh-a1-8.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Belakang gerobak yang bisa dihancurkan di gubuk dekat pantai",
+          "Behind the breakable cart in the first beach hut"
+        ],
+        "pic": "./art/nioh/nioh-b1-0.webp"
+      },
+      {
+        "label": [
+          "Rumput di kuburan, kiri di percabangan pertama",
+          "Graveyard grass left of the first fork"
+        ],
+        "pic": "./art/nioh/nioh-b1-1.webp"
+      },
+      {
+        "label": [
+          "Ujung kiri area kuburan, cek bibir tebing",
+          "Far left end of the graves by the cliff"
+        ],
+        "pic": "./art/nioh/nioh-b1-2.webp"
+      },
+      {
+        "label": [
+          "Celah pagar kanan rumah kepala desa",
+          "Right fence gap beside the manor"
+        ],
+        "pic": "./art/nioh/nioh-b1-3.webp"
+      },
+      {
+        "label": [
+          "Pijakan bawah tebing setelah gerbang berkunci",
+          "Lower ledge past the locked manor gate"
+        ],
+        "pic": "./art/nioh/nioh-b1-4.webp"
+      },
+      {
+        "label": [
+          "Bawah papan atap pertama saat memasuki desa",
+          "Under planks on the first village roof"
+        ],
+        "pic": "./art/nioh/nioh-b1-5.webp"
+      },
+      {
+        "label": [
+          "Balik pintu pintas dari pantai menuju shrine",
+          "Behind the beach shortcut door to the shrine"
+        ],
+        "pic": "./art/nioh/nioh-b1-6.webp"
+      },
+      {
+        "label": [
+          "Ujung kiri pantai tempat kapal bersandar",
+          "Far left end of the beach by the ship"
+        ],
+        "pic": "./art/nioh/nioh-b1-7.webp"
+      },
+      {
+        "label": [
+          "Atap dekat tangga pintas sebelum keluar ke pantai",
+          "Roof beside the shortcut ladder before the shore"
+        ],
+        "pic": "./art/nioh/nioh-b1-8.webp"
+      }
+    ],
+    "times": [
+      5,
+      31,
+      62,
+      83,
+      119,
+      163,
+      198,
+      263,
+      280
+    ]
+  },
+  {
+    "title": "Deep in the Shadows",
+    "boss": "Hino-enma",
+    "tip": [
+      "Saat dia teriak, dodge gelombang ungu ke samping. Pakai jarum kalau lumpuh. Tunggu tendangan atau payung berhenti, balas dua hit. Saat dia jatuh, jangan berdiri lama di depannya karena ada grab.",
+      "Dodge sideways on her shriek. Use a needle if paralyzed. Wait out the kicks or umbrella before two hits. Back off when she gets up to avoid the grab."
+    ],
+    "steps": [
+      [
+        [
+          "Gua bandit",
+          "Bandit cave"
+        ],
+        [
+          "Dari shrine, masuk aula dengan kuburan merah. Lewat bawah pijakan pemanah. Kamar pemimpin berisi loot, jalur utama lanjut ke tebing luar.",
+          "Enter the chamber with a red grave. Pass beneath the archer’s platform. The chief’s room is optional. Head for the outer ledge."
+        ]
+      ],
+      [
+        [
+          "Tebing",
+          "Ledge"
+        ],
+        [
+          "Tempel dinding saat kelelawar keluar. Ikuti tebing sampai ujung, masuk gua lagi dan aktifkan shrine.",
+          "Hug the wall as bats fly out. Follow the ledge to its end and reenter the cave for a shrine."
+        ]
+      ],
+      [
+        [
+          "Gua bawah",
+          "Lower cave"
+        ],
+        [
+          "Di aula yang dijaga Yoki ambil kiri menurun. Cek cabang kiri lereng untuk shrine sebelum turun tangga kayu.",
+          "Turn left downhill in the Yoki chamber. Check the left side path for a shrine before taking the ladders down."
+        ]
+      ],
+      [
+        [
+          "Dasar gua",
+          "Cave floor"
+        ],
+        [
+          "Turun sampai lantai paling bawah, berbalik dari tangga lalu lewati iblis bertanduk menuju ruang luas. Pasang Antiparalytic Needle di shortcut.",
+          "At the bottom head away from the ladder, past the horned demon into a cavern. Put Antiparalytic Needles on your shortcuts."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-yaminooku/",
+    "video": "s3yfKpvs3yE",
+    "pic": "./art/nioh/nioh-2.webp",
+    "maps": [],
+    "walk": "hSMB1R-ppgE",
+    "cover": "./art/nioh/nioh-v2.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/09/085449",
+      "https://pgr.hatenablog.com/entry/2017/02/09/085234"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Di percabangan dalam gua, samurai kanan membawa kunci kamar. Rute turun membawa lu ke bawah jalan tadi. Aktifkan mekanisme di sana untuk membuka pintasan pertama.",
+          "The samurai on the right at the cave fork carries the room key. Descend below the path you just crossed and activate the first shortcut mechanism."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a2-0.webp",
+          "./art/nioh/nioh-a2-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Cari pemandian di kiri buat regenerasi HP sementara. Mendekati mulut gua, berhenti dulu sebelum kelelawar keluar. Jangan dodge ke sisi jurang.",
+          "Look left for a hot spring that grants temporary healing. Pause short of the cave mouth to let the bats out. Avoid dodging toward the drop."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a2-2.webp",
+          "./art/nioh/nioh-a2-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Dinding bermata di rute samping adalah Nurikabe. Coba gesture, perhatikan warna gesture gagal di kuburan sekitar dan pilih warna lain. Kalau HP tipis, lewati jalur opsional ini.",
+          "The wall with eyes is a Nurikabe. Check nearby graves for a failed gesture color and try a different color. Skip this optional wall if low on health."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a2-4.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Turun bertahap di sepanjang tangga. Tembak musuh kecil di bawah sebelum turun ke aula berisi beberapa Yoki. Ruang kosong lebar setelah lorong terakhir adalah arena.",
+          "Descend one ladder at a time. Shoot small enemies below before entering the Yoki hall. The open space beyond the final tunnel is the arena."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a2-5.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a2-6.webp",
+      "./art/nioh/nioh-a2-7.webp",
+      "./art/nioh/nioh-a2-8.webp",
+      "./art/nioh/nioh-a2-9.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Kamar kecil di ujung kanan gua pertama",
+          "Back right room in the first cave"
+        ],
+        "pic": "./art/nioh/nioh-b2-0.webp"
+      },
+      {
+        "label": [
+          "Naik tangga di gua kelelawar dan pakai kunci kamar pemimpin",
+          "Upstairs past the bats behind the chief’s locked door"
+        ],
+        "pic": "./art/nioh/nioh-b2-1.webp"
+      },
+      {
+        "label": [
+          "Gua setelah pemandian air panas",
+          "Cave beyond the hot spring"
+        ],
+        "pic": "./art/nioh/nioh-b2-2.webp"
+      },
+      {
+        "label": [
+          "Turun di kiri setelah shrine kedua",
+          "Drop left after the second shrine"
+        ],
+        "pic": "./art/nioh/nioh-b2-3.webp"
+      },
+      {
+        "label": [
+          "Dekat jamur bercahaya di jalur kelelawar",
+          "By the glowing mushrooms near the bats"
+        ],
+        "pic": "./art/nioh/nioh-b2-4.webp"
+      },
+      {
+        "label": [
+          "Turun tangga kayu di percabangan dan periksa ujungnya",
+          "Descend at the ladder fork and check the far end"
+        ],
+        "pic": "./art/nioh/nioh-b2-5.webp"
+      },
+      {
+        "label": [
+          "Sisi peti di lorong kanan aula Yoki bawah",
+          "Beside the chest right of the lower Yoki hall"
+        ],
+        "pic": "./art/nioh/nioh-b2-6.webp"
+      },
+      {
+        "label": [
+          "Di antara kristal biru di aula bawah yang sama",
+          "Among the blue crystals in that lower hall"
+        ],
+        "pic": "./art/nioh/nioh-b2-7.webp"
+      }
+    ],
+    "times": [
+      306,
+      333,
+      391,
+      417,
+      439,
+      456,
+      481,
+      507
+    ]
+  },
+  {
+    "title": "The Spirit Stone Slumbers",
+    "boss": "Nue · Tachibana Muneshige",
+    "tip": [
+      "Muneshige menyarungkan pedang? Menjauh dari garis tebasannya. Pancing kombo, paksa dia kehabisan Ki dengan tendangan, lalu grapple saat indikator merah.",
+      "When Muneshige sheathes his blade, move off his attack line. Bait a combo, kick to empty his Ki and grapple on the red prompt."
+    ],
+    "steps": [
+      [
+        [
+          "Kuil hujan",
+          "Rainy temple"
+        ],
+        [
+          "Ikuti kolam menuju torii. Susuri pagar luar dan buka pintu pintas. Cari East Gate Key di area bangunan lalu buka gerbang menuju shrine sebelum halaman.",
+          "Follow the pond to the torii. Circle the perimeter and unbar the shortcut. Find the East Gate Key by the buildings and unlock the way to the courtyard shrine."
+        ]
+      ],
+      [
+        [
+          "Nue",
+          "Nue"
+        ],
+        [
+          "Berlari menyamping saat petir menyambar beruntun. Saat Nue menyemburkan listrik, serang perut yang menyala dari samping. Buka gerbang belakang dan bicara dengan Fuku.",
+          "Run sideways through repeated lightning strikes. Hit Nue’s glowing belly from the flank during its beam. Go through the back gate to Fuku."
+        ]
+      ],
+      [
+        [
+          "Lift",
+          "Lift"
+        ],
+        [
+          "Turun lift dan simpan di samping pintu besar. Naik tangga samping. Di aula turun tangga ke shrine kedua. Susuri kiri aula ke tangga seberang.",
+          "Ride down and pray by the big door. Take the side stairs, descend in the hall to another shrine, then circle left to the opposite staircase."
+        ]
+      ],
+      [
+        [
+          "Segel",
+          "Seals"
+        ],
+        [
+          "Sentuh mekanisme di ujung atas. Balik ke pintu besar dekat lift. Lewati aula, temui Ginchiyo dan aktifkan dua pintu bersegel bersamanya.",
+          "Touch the device upstairs. Return to the big door by the lift. Cross the hall to Ginchiyo and activate both sealed doors with her."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-reiseki/",
+    "video": "fpeODuIhaXI",
+    "pic": "./art/nioh/nioh-3.webp",
+    "maps": [],
+    "walk": "f_AExnIw9mU",
+    "cover": "./art/nioh/nioh-v3.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/09/133056",
+      "https://pgr.hatenablog.com/entry/2017/02/09/125649"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Di kolam, ambil tepi kanan. Lewati area Yoki dan buka pintasan di pagar luar. Dari pintasan terus lurus ke jasad yang membawa kunci, lalu kembali ke halaman Yoki.",
+          "Follow the right bank of the pond. Pass the Yoki and unbar the perimeter shortcut. Go straight from there for the key on a body, then return to the Yoki courtyard."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a3-0.webp",
+          "./art/nioh/nioh-a3-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Dari gerbang timur buka pintu besar di kanan. Kalau Nue mengangkat kepala dan langit menyala, tetap bergerak sampai empat sambaran selesai. Jangan berhenti untuk pakai Elixir di tengah serangan.",
+          "Open the large doors right of the east gate. When Nue raises its head and the sky flashes, keep moving through four bolts. Don’t stop to heal mid-barrage."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a3-2.webp",
+          "./art/nioh/nioh-a3-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Jika tersesat di bawah tanah, jadikan lift patokan. Pintu besar di sisi shrine baru bisa dibuka setelah menyentuh mekanisme. Waspadai ubin pemicu panah api di lorong lurus.",
+          "Use the lift as your underground landmark. The big door by the shrine needs the mechanism first. Watch for floor plates that trigger fire arrows."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a3-4.webp",
+          "./art/nioh/nioh-a3-5.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Cari panel bercahaya dengan simbol di dinding. Setelah aktif, lewati pintu besar dekat lift. Kalau pintu berikutnya diam, bicara dengan Ginchiyo dan tunggu dia berdiri di sisi lain.",
+          "Look for the glowing wall panel. Once active, return through the big door by the lift. At the next seal, talk to Ginchiyo and wait for her to stand opposite you."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a3-6.webp",
+          "./art/nioh/nioh-a3-7.webp",
+          "./art/nioh/nioh-a3-8.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a3-9.webp",
+      "./art/nioh/nioh-a3-10.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Di pohon setelah jembatan kedua",
+          "On the tree past bridge two"
+        ],
+        "pic": "./art/nioh/nioh-b3-0.webp"
+      },
+      {
+        "label": [
+          "Bawah pohon di kanan belakang area jembatan",
+          "Under a tree at the far right by the bridges"
+        ],
+        "pic": "./art/nioh/nioh-b3-1.webp"
+      },
+      {
+        "label": [
+          "Di balik peti dekat bangunan kanan area Yoki",
+          "Behind crates by the right building near the Yoki"
+        ],
+        "pic": "./art/nioh/nioh-b3-2.webp"
+      },
+      {
+        "label": [
+          "Belakang altar kiri area Yoki",
+          "Behind the little altar left of the Yoki"
+        ],
+        "pic": "./art/nioh/nioh-b3-3.webp"
+      },
+      {
+        "label": [
+          "Dekat lift setelah Nue",
+          "Next to the lift after Nue"
+        ],
+        "pic": "./art/nioh/nioh-b3-4.webp"
+      },
+      {
+        "label": [
+          "Kiri dari jebakan panah bawah tanah, dekat guci",
+          "Left of the underground arrow trap by the pots"
+        ],
+        "pic": "./art/nioh/nioh-b3-5.webp"
+      },
+      {
+        "label": [
+          "Sisi kanan shrine keempat",
+          "Right beside shrine four"
+        ],
+        "pic": "./art/nioh/nioh-b3-6.webp"
+      },
+      {
+        "label": [
+          "Dari aula patung, ambil kanan dua kali ke jalan buntu dekat segel",
+          "Turn right twice from the statue hall toward the seal"
+        ],
+        "pic": "./art/nioh/nioh-b3-7.webp"
+      }
+    ],
+    "times": [
+      528,
+      550,
+      569,
+      586,
+      610,
+      687,
+      740,
+      772
+    ]
+  },
+  {
+    "title": "The Silver Mine Writhes",
+    "boss": "Great Centipede",
+    "tip": [
+      "Tahan guard ketika kepala menerjang. Saat kepalanya terangkat, pukul lalu pindah ke samping. Kalau racun menumpuk, naik ke mesin kipas dan bersihkan udara.",
+      "Block the charging head. Strike as it rears, then move aside. Climb to the fan if poison starts building up."
+    ],
+    "steps": [
+      [
+        [
+          "Ventilasi",
+          "Fans"
+        ],
+        [
+          "Aktifkan mesin kipas sebelum turun ke kabut kuning. Cari batu beracun dan hancurkan sebelum kabut kembali. Bawa Antidote.",
+          "Start the fan before descending into yellow fog. Break the poison rock before the air fills again. Carry Antidotes."
+        ]
+      ],
+      [
+        [
+          "Kunci tambang",
+          "Mine key"
+        ],
+        [
+          "Saat ketemu pintu terkunci, belakangi pintu lalu cari lorong sempit di kiri. Naik tangga dan ambil Central Mine Key dari jasad.",
+          "Face away from the locked door. Find the narrow left passage, climb the ladder and loot the Central Mine Key."
+        ]
+      ],
+      [
+        [
+          "Lubang tambang",
+          "Pit"
+        ],
+        [
+          "Buka pintu, berdoa lalu turunkan tangga pintas. Dari shrine turun tangga kanan dan lurus membelakangi tangga. Lewati roda api ke dasar tambang.",
+          "Unlock the door, pray and lower the shortcut ladder. Descend on the right of the shrine, walk away from the ladder and pass the flaming wheel into the pit."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-ginkou/",
+    "video": "aNmNaWhfEOQ",
+    "pic": "./art/nioh/nioh-4.webp",
+    "maps": [],
+    "walk": "ZY0Mz3r5ROg",
+    "cover": "./art/nioh/nioh-v4.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/10/060920",
+      "https://pgr.hatenablog.com/entry/2017/02/10/052248"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Mesin cuma meniup kabut sementara. Pecahkan batu sumbernya sebelum ambil loot. Di kipas kedua, jalur kanan untuk lanjut, tangga kiri untuk jimat tahan racun.",
+          "Fans only clear the air briefly. Break the source before looting. At fan two, go right to progress or climb left for poison resistance."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a4-0.webp",
+          "./art/nioh/nioh-a4-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Naik ke pintu pintas dulu. Turun dari undakan berikutnya, bunuh penjaga dan putar kipas ketiga. Panjat tangga belakang kipas dan periksa jasad di atas untuk kunci.",
+          "Climb to the shortcut door first. Drop from the next ledge, kill the guard and run fan three. Take the rear ladder and search the body above for the key."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a4-2.webp",
+          "./art/nioh/nioh-a4-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Jangan lompat lurus dari atas tambang. Turun lewat pijakan dan tangga. Setelah roda api, kenali cekungan lebar dengan alat ventilasi sebagai arena.",
+          "Don’t jump straight into the shaft. Use platforms and ladders. Beyond the fire wheel, look for a wide depression with ventilation equipment."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a4-4.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a4-5.webp",
+      "./art/nioh/nioh-a4-6.webp",
+      "./art/nioh/nioh-a4-7.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Area racun pertama, dekat puing",
+          "Rubble in the first poison pit"
+        ],
+        "pic": "./art/nioh/nioh-b4-0.webp"
+      },
+      {
+        "label": [
+          "Naik tangga di belakang kipas kedua",
+          "Up the ladder behind fan two"
+        ],
+        "pic": "./art/nioh/nioh-b4-1.webp"
+      },
+      {
+        "label": [
+          "Turun dari posisi kedua ke jalur tersembunyi",
+          "Drop from the second spot onto the hidden passage"
+        ],
+        "pic": "./art/nioh/nioh-b4-2.webp"
+      },
+      {
+        "label": [
+          "Tepian di bawah pintu pintasan pertama",
+          "Ledge beneath the first shortcut door"
+        ],
+        "pic": "./art/nioh/nioh-b4-3.webp"
+      },
+      {
+        "label": [
+          "Lanjut dari pintu pintasan pertama menuju tambang",
+          "Mine passage past shortcut one"
+        ],
+        "pic": "./art/nioh/nioh-b4-4.webp"
+      },
+      {
+        "label": [
+          "Samping pintu terkunci di area kabut",
+          "Next to the locked gate in the fog"
+        ],
+        "pic": "./art/nioh/nioh-b4-5.webp"
+      },
+      {
+        "label": [
+          "Turun dari jalur kanan shrine kedua",
+          "Drop off the path right of shrine two"
+        ],
+        "pic": "./art/nioh/nioh-b4-6.webp"
+      },
+      {
+        "label": [
+          "Lorong kanan area racun setelah shrine kedua",
+          "Right passage in the poison pit after shrine two"
+        ],
+        "pic": "./art/nioh/nioh-b4-7.webp"
+      },
+      {
+        "label": [
+          "Panjat tangga dekat lokasi tadi ke area roda api",
+          "Up the nearby ladder where the fire wheel appears"
+        ],
+        "pic": "./art/nioh/nioh-b4-8.webp"
+      }
+    ],
+    "times": [
+      5,
+      24,
+      63,
+      83,
+      109,
+      126,
+      140,
+      189,
+      202
+    ]
+  },
+  {
+    "title": "The Ocean Roars Again",
+    "boss": "Umi-bozu",
+    "tip": [
+      "Tetap dekat tengah. Mulut menyala kuning berarti laser, segera lari ke samping. Pukul lengan setelah jatuh. Saat badannya naik ke panggung, hindari lompatan lalu balas dengan api.",
+      "Stay near center. A yellow mouth means a beam. Sprint sideways. Hit an arm after it lands. When the body comes ashore, dodge the jump and punish with fire."
+    ],
+    "steps": [
+      [
+        [
+          "Dermaga",
+          "Docks"
+        ],
+        [
+          "Bicara dengan Fuku di sebelah shrine untuk Flint. Cari dan nyalakan tiga api penjaga di area ini agar slime tidak ikut mengeroyok saat bos.",
+          "Get Flint from Fuku by the shrine. Light all three warding bonfires to keep extra slimes out of the boss fight."
+        ]
+      ],
+      [
+        [
+          "Kuil kayu",
+          "Wooden shrine"
+        ],
+        [
+          "Periksa jalur samping di dermaga awal untuk api pertama. Lanjut lurus di persimpangan, belok kanan di ujung dan buka gerbang ke shrine dalam.",
+          "Check the side path off the starting docks for the first fire. Go straight at the junction and right at the end to open the inner shrine gate."
+        ]
+      ],
+      [
+        [
+          "Atap",
+          "Roofs"
+        ],
+        [
+          "Dari ruang shrine, cek jalur ke luar menuju atap. Lihat patokan di bawah sebelum turun agar tidak melewatkan api terakhir.",
+          "Locate the roof exit by the shrine. Check the landmarks below before descending so you don’t miss the last fire."
+        ]
+      ],
+      [
+        [
+          "Pintu arena",
+          "Arena doors"
+        ],
+        [
+          "Gunakan kapal rusak dan atap sebagai patokan untuk kembali ke pintu besar di tengah. Berjalan pelan di papan sempit supaya tidak terjatuh.",
+          "Use the wreck and roofs as landmarks back to the large central doors. Walk across narrow planks to avoid slipping off."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-uminari/",
+    "video": "Ie4tMwaq6sw",
+    "pic": "./art/nioh/nioh-5.webp",
+    "maps": [],
+    "walk": "cBqYYqalGlc",
+    "cover": "./art/nioh/nioh-v5.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/10/122511",
+      "https://pgr.hatenablog.com/entry/2017/02/10/115120",
+      "https://browsegames.net/niou/%E4%BB%81%E7%8E%8B-%E6%9C%A8%E9%9C%8A%E3%81%AE%E5%A0%B4%E6%89%80.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Api 1. Ambil Flint sebelum meninggalkan dermaga. Periksa jalur kiri dekat bangunan awal, nyalakan tungku lalu balik ke jalur kanan. Tepi tanpa pagar bisa bikin lu langsung tenggelam.",
+          "Fire 1. Take the Flint before leaving the dock. Check the left path by the starting building, light the brazier and go back right. Unrailed edges are deadly."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a5-0.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Api 2. Dari sisi kanan dermaga, naik ke atap lalu ambil kiri. Di bagian atap cekung belok kanan menuju shrine kedua. Buka pintu dan cek dinding bermata di kiri. Tungku ada di baliknya.",
+          "Fire 2. Climb from the right docks and head left on the roof. Turn right at the dip to reach shrine two. Open the door and check the wall with eyes on the left. A brazier is behind it."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a5-1.webp",
+          "./art/nioh/nioh-a5-2.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Api 3. Buka pintu samping Nurikabe dan ikuti jalan ke shrine ketiga. Naik tangga di belakang shrine, jalan di atas atap, lalu turun melalui tangga berikutnya ke tungku.",
+          "Fire 3. Open the door beside the Nurikabe and head to shrine three. Climb behind it, cross the roof and take the next ladder down to the brazier."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a5-3.webp",
+          "./art/nioh/nioh-a5-4.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Kembali ke tengah kompleks. Dari sini pintu besar mengarah ke arena. Kalau ketiga api sudah aktif, biarkan tetap menyala. Pakai Fire Talisman sendiri agar tidak menghabiskan api pelindung.",
+          "Return to the center. The large doors lead to the arena. Leave all three fires burning and use your own Fire Talisman so the braziers keep protecting you."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a5-5.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a5-6.webp",
+      "./art/nioh/nioh-a5-7.webp",
+      "./art/nioh/nioh-a5-8.webp",
+      "./art/nioh/nioh-a5-9.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Sudut bangunan kiri shrine, di balik peti",
+          "Behind crates inside the building left of the shrine"
+        ],
+        "pic": "./art/nioh/nioh-b5-0.webp"
+      },
+      {
+        "label": [
+          "Pecahkan tumpukan peti di jalur menuju kapal",
+          "Smash the next stack of crates toward the boat"
+        ],
+        "pic": "./art/nioh/nioh-b5-1.webp"
+      },
+      {
+        "label": [
+          "Samping kapal yang menabrak panggung",
+          "Beside the ship lodged in the platform"
+        ],
+        "pic": "./art/nioh/nioh-b5-2.webp"
+      },
+      {
+        "label": [
+          "Dekat mekanisme di balik Nurikabe",
+          "By the mechanism beyond the Nurikabe"
+        ],
+        "pic": "./art/nioh/nioh-b5-3.webp"
+      },
+      {
+        "label": [
+          "Di belakang peti setelah pintu dekat Nurikabe",
+          "Behind crates past the door near the Nurikabe"
+        ],
+        "pic": "./art/nioh/nioh-b5-4.webp"
+      },
+      {
+        "label": [
+          "Di atas kapal, lewat balok kayu atau atap shrine ketiga",
+          "On the boat via the log or the third shrine roof"
+        ],
+        "pic": "./art/nioh/nioh-b5-5.webp"
+      },
+      {
+        "label": [
+          "Belok kiri di atap cekung menjelang bos",
+          "Left at the roof dip near the boss"
+        ],
+        "pic": "./art/nioh/nioh-b5-6.webp"
+      },
+      {
+        "label": [
+          "Dari atap kapal, turun di ujung kiri dan cek celah di bawah papan miring.",
+          "Drop off the far left end of the ship roof and check the gap by the ramp."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Ikuti pijakan sempit di kiri pemandian air panas sampai ujung.",
+          "Walk to the end of the narrow ledge left of the hot spring."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      224,
+      247,
+      271,
+      290,
+      311,
+      345,
+      363,
+      380,
+      403
+    ]
+  },
+  {
+    "title": "Spider Nest Castle",
+    "boss": "Joro-Gumo",
+    "tip": [
+      "Putari kaki depan untuk menyerang perut bercahaya. Saat kaki melindungi perut, mundur dari putaran lalu serang setelah berhenti. Hindari jaring di lantai.",
+      "Circle the front legs to hit the glowing abdomen. When the legs shield it, retreat from the spin and punish the recovery. Avoid webs."
+    ],
+    "steps": [
+      [
+        [
+          "Jaring",
+          "Webs"
+        ],
+        [
+          "Seberangi jaring besar. Turun ke gerbang kanan, kalahkan laba-laba yang muncul lalu buka gerbang ke shrine.",
+          "Cross the web and drop to the right gate. Kill the spider and open the gate to the shrine."
+        ]
+      ],
+      [
+        [
+          "Kunci kastel",
+          "Castle key"
+        ],
+        [
+          "Abaikan pintu terkunci, naik lereng lalu belok kanan ke jaring. Lewati laba-laba di depan gerbang. Cari Castle Gate Key di pojok kanan belakang taman rumah besar.",
+          "Ignore the locked door, climb the slope and take the right web. Pass the gate spider. Find the Castle Gate Key in the far right corner of the mansion garden."
+        ]
+      ],
+      [
+        [
+          "Menara",
+          "Keep"
+        ],
+        [
+          "Buka jalan pintas kembali ke shrine kedua. Lewati jebakan batu, pakai kunci di atas lereng kanan. Dari shrine baru naik kiri ke menara. Turun ke jaring untuk shrine terakhir lalu naik ke lantai teratas.",
+          "Open the shortcut to shrine two. Pass the boulder trap and unlock the gate up the right slope. Go uphill left to the keep. Drop onto the web for the last shrine then climb to the top."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-shigisan/",
+    "video": "WPuylSxEOHo",
+    "pic": "./art/nioh/nioh-6.webp",
+    "maps": [],
+    "walk": "QTb9NeMxAao",
+    "cover": "./art/nioh/nioh-v6.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/11/154110",
+      "https://pgr.hatenablog.com/entry/2017/02/11/153238"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Lihat ke atas sebelum masuk gerbang. Tembak laba-laba yang menempel di dinding agar tidak jatuh menimpa lu. Pecahkan telur yang menutup jalan.",
+          "Look above the gate and shoot spiders on the walls before they drop on you. Break egg sacs that block the way."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a6-0.webp",
+          "./art/nioh/nioh-a6-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Setelah pintu laba-laba kedua, cek jasad dekat Yoki dua pedang. Kalau jatuh ke gua laba-laba, ikuti terowongan utama lalu panjat tangga, naik jaring ke atap dan turunkan tangga pintas.",
+          "Past the second spider door, check the body by the dual-sword Yoki. If you fall into the spider cave, follow the tunnel, climb the ladder and take the web to the rooftop shortcut."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a6-2.webp",
+          "./art/nioh/nioh-a6-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Di lereng batu, berlindung di sisi jalur sampai batu lewat. Dari shrine dekat kastel, kanan kembali ke pintasan, kiri naik ke menara. Di dalam menara turun ke jaring untuk berdoa dulu.",
+          "At the boulder slope step aside until the rock passes. From the castle shrine, right loops to a shortcut and left climbs to the keep. Drop onto the inner web to pray."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a6-4.webp",
+          "./art/nioh/nioh-a6-5.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a6-6.webp",
+      "./art/nioh/nioh-a6-7.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Di belakang tangga kiri setelah lereng jaring",
+          "Behind the left ladder above the web ramp"
+        ],
+        "pic": "./art/nioh/nioh-b6-0.webp"
+      },
+      {
+        "label": [
+          "Di balik peti dekat rumah Yoki setelah shrine dua",
+          "Behind crates beside the Yoki house after shrine two"
+        ],
+        "pic": "./art/nioh/nioh-b6-1.webp"
+      },
+      {
+        "label": [
+          "Atap rumah di bawah tebing berselaput",
+          "House roof below the webbed cliff"
+        ],
+        "pic": "./art/nioh/nioh-b6-2.webp"
+      },
+      {
+        "label": [
+          "Samping rumah kiri laba-laba besar kedua",
+          "Beside the house left of the second giant spider"
+        ],
+        "pic": "./art/nioh/nioh-b6-3.webp"
+      },
+      {
+        "label": [
+          "Pojok kiri belakang rumah setelah gerbang laba-laba kedua",
+          "Far left of the manor behind spider gate two"
+        ],
+        "pic": "./art/nioh/nioh-b6-4.webp"
+      },
+      {
+        "label": [
+          "Ceruk kanan di gua laba-laba",
+          "Right recess in the spider cave"
+        ],
+        "pic": "./art/nioh/nioh-b6-5.webp"
+      },
+      {
+        "label": [
+          "Belok kiri setelah keluar gua",
+          "Left outside the cave"
+        ],
+        "pic": "./art/nioh/nioh-b6-6.webp"
+      },
+      {
+        "label": [
+          "Kiri kastel, dekat laba-laba besar keenam",
+          "Left of the keep by the sixth large spider"
+        ],
+        "pic": "./art/nioh/nioh-b6-7.webp"
+      },
+      {
+        "label": [
+          "Naik tangga di dekat shrine keempat",
+          "Climb the ladder near shrine four"
+        ],
+        "pic": "./art/nioh/nioh-b6-8.webp"
+      }
+    ],
+    "times": [
+      5,
+      31,
+      60,
+      79,
+      99,
+      129,
+      174,
+      205,
+      267
+    ]
+  },
+  {
+    "title": "Falling Snow",
+    "boss": "Yuki-onna",
+    "tip": [
+      "Gunakan api. Lari menyamping dari rentetan es. Setelah tombaknya dilempar, masuk untuk satu atau dua hit. Mundur begitu muncul es di tanah.",
+      "Use fire. Run across the icicles. Close in for a hit or two after her spear throw. Retreat as ice forms on the ground."
+    ],
+    "steps": [
+      [
+        [
+          "Kupu-kupu",
+          "Butterflies"
+        ],
+        [
+          "Ikuti jalan bersalju. Kristal kebal? Cari kawanan kupu-kupu biru di gang sekitar, hancurkan lalu kembali pukul kristal.",
+          "Follow the snow path. If a crystal takes no damage, destroy the nearby blue butterflies, then return to break it."
+        ]
+      ],
+      [
+        [
+          "Kuil",
+          "Temple"
+        ],
+        [
+          "Ambil jalan kanan di samping biksu besar untuk shrine kedua. Masuk lorong kanan kristal berikutnya, bersihkan kupu-kupu, balik dan hancurkan kristal.",
+          "Pass right of the large monk for shrine two. Take the right passage at the next crystal, kill the butterflies and double back to smash it."
+        ]
+      ],
+      [
+        [
+          "Atap",
+          "Roofs"
+        ],
+        [
+          "Buka pintasan di kanan belakang. Ambil kiri dan naik tangga kayu. Ikuti atap ke kawanan berikutnya, turun dan buka jalan yang tadinya tertutup dekat shrine awal.",
+          "Open the far right shortcut. Go left and climb the ladder. Follow the roofs to the next swarm and clear the blocked route near the first shrine."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-koboeotsuyuki/",
+    "video": "Vf5BJlAHkLI",
+    "pic": "./art/nioh/nioh-7.webp",
+    "maps": [],
+    "walk": "R_eaoS9tjmM",
+    "cover": "./art/nioh/nioh-v7.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/11/214616",
+      "https://pgr.hatenablog.com/entry/2017/02/11/214133",
+      "https://browsegames.net/niou/%E4%BB%81%E7%8E%8B-%E6%9C%A8%E9%9C%8A%E3%81%AE%E5%A0%B4%E6%89%80.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Abaikan kristal dekat awal untuk sementara. Ikuti jalan yang masih terbuka sampai shrine berikutnya, lalu cari kupu-kupu dekat kristal kedua.",
+          "Leave the first crystal for later. Follow the open route to the next shrine and find the butterflies near the second crystal."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a7-0.webp",
+          "./art/nioh/nioh-a7-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Setelah pintasan terbuka, lewati yokai perempuan dan naik tangga kiri belakang. Di ujung atap turun dekat kupu-kupu. Lewat gubuk kanan untuk kembali ke kristal pertama.",
+          "After the shortcut, pass the female yokai and climb the far left ladder. Drop at the roof’s end by the butterflies. Cut through the right hut to the first crystal."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a7-2.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Tembus gubuk ke kupu-kupu berikutnya, hancurkan kristal ketiga, lalu masuk gubuk kanan. Naik tangga, turun dari tepian dan cari kawanan terakhir. Hancurkan kristal keempat menuju shrine ketiga.",
+          "Cut through the hut to the next swarm, break crystal three and enter the right hut. Climb, drop from the ledge and find the last swarm. Break crystal four to reach shrine three."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a7-3.webp",
+          "./art/nioh/nioh-a7-4.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a7-5.webp",
+      "./art/nioh/nioh-a7-6.webp",
+      "./art/nioh/nioh-a7-7.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Di rumput dekat awal",
+          "Grass near the start"
+        ],
+        "pic": "./art/nioh/nioh-b7-0.webp"
+      },
+      {
+        "label": [
+          "Kemunculan Yoki pertama di jalan utama",
+          "First Yoki spawn along the main path"
+        ],
+        "pic": "./art/nioh/nioh-b7-1.webp"
+      },
+      {
+        "label": [
+          "Dekat peti dan Yoki di pintu pintas pertama",
+          "Near the chest and Yoki by shortcut one"
+        ],
+        "pic": "./art/nioh/nioh-b7-2.webp"
+      },
+      {
+        "label": [
+          "Kanan area yokai perempuan setelah pintasan",
+          "Grass right of the female yokai after the shortcut"
+        ],
+        "pic": "./art/nioh/nioh-b7-3.webp"
+      },
+      {
+        "label": [
+          "Balik peti setelah kristal ketiga",
+          "Behind boxes after crystal three"
+        ],
+        "pic": "./art/nioh/nioh-b7-4.webp"
+      },
+      {
+        "label": [
+          "Naik tangga kanan setelah kristal ketiga lalu turun dekat kupu-kupu",
+          "Climb right after crystal three and drop by the butterflies"
+        ],
+        "pic": "./art/nioh/nioh-b7-5.webp"
+      },
+      {
+        "label": [
+          "Ikuti timbunan salju ke atap dekat kristal ketiga. Turun tangga dan susuri jalan buntu bersalju.",
+          "Take the snowbank up to the roof by crystal three. Climb down the ladder and follow the snowy dead end."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Lewati Nurikabe di rumah rusak, ambil kanan lalu pecahkan kotak kecil di ujung.",
+          "Pass the living wall inside the ruined house. Turn right and break the box at the dead end."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      306,
+      320,
+      354,
+      381,
+      400,
+      492,
+      516,
+      540
+    ]
+  },
+  {
+    "title": "The Demon of Mount Hiei",
+    "boss": "White Tiger",
+    "tip": [
+      "Hindari sinar dari matanya lalu serang sisi kepala. Jangan diam tepat di belakang karena ekornya bisa menyapu.",
+      "Sidestep the eye beam and hit the side of the head. Avoid lingering behind the sweeping tail."
+    ],
+    "steps": [
+      [
+        [
+          "Kristal",
+          "Crystal"
+        ],
+        [
+          "Hancurkan kristal pertama untuk menyingkirkan penjaga. Di jalan berikutnya cek cabang kanan untuk shrine.",
+          "Destroy the first crystal to remove its guards. Take the right branch for a shrine."
+        ]
+      ],
+      [
+        [
+          "Halaman",
+          "Courtyard"
+        ],
+        [
+          "Lewati tiga pelataran. Lubang di bawah kristal lain mengarah ke loot. Untuk lanjut, lewat belakang Yoki ke bangunan kanan dan aktifkan shrine.",
+          "Cross three clearings. Holes below other crystals lead to loot. Pass behind the Yoki to the right building and pray."
+        ]
+      ],
+      [
+        [
+          "Puncak",
+          "Summit"
+        ],
+        [
+          "Balik ke halaman tadi, lewati kristal dan naik sampai puncak. Cabang kanan di lereng menuju Nue opsional.",
+          "Return to the clearing, pass the crystal and climb to the summit. The right detour leads to optional Nue."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-hieizan/",
+    "video": "m0p8NOvASTA",
+    "pic": "./art/nioh/nioh-8.webp",
+    "maps": [],
+    "walk": "uEGwL2KWJ8E",
+    "cover": "./art/nioh/nioh-v8.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/12/110003",
+      "https://pgr.hatenablog.com/entry/2017/02/12/105240"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Jangan duel lama dengan iblis yang terhubung ke kristal kuning. Pancing menjauh, lari balik dan pecahkan kristalnya. Lubang pertama adalah jalur opsional.",
+          "Avoid dueling demons tied to yellow crystals. Draw them away, run back and smash the crystal. The first hole is optional."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a8-0.webp",
+          "./art/nioh/nioh-a8-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Di kristal kedua ada dua penjaga. Kalau terjatuh ke lubangnya, lanjutkan lewat terowongan sampai keluar di dekat shrine ketiga. Jalur atas dan bawah bertemu lagi.",
+          "Two enemies guard the second crystal. If you fall through, follow the tunnel to shrine three. The upper and lower routes reconnect."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a8-2.webp",
+          "./art/nioh/nioh-a8-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Jangan belok ke arena Nue kalau cuma mau meneruskan cerita. Cari gerbang di jalur lain lalu naik melewati area makam ke puncak.",
+          "Skip Nue’s arena for the story route. Take the other path to the gate and climb past the graves to the summit."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a8-4.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a8-5.webp",
+      "./art/nioh/nioh-a8-6.webp",
+      "./art/nioh/nioh-a8-7.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Belakang pohon di kiri jalan awal",
+          "Behind the tree on the starting left"
+        ],
+        "pic": "./art/nioh/nioh-b8-0.webp"
+      },
+      {
+        "label": [
+          "Sisi kanan setelah kristal kuning pertama",
+          "Right side past the first yellow crystal"
+        ],
+        "pic": "./art/nioh/nioh-b8-1.webp"
+      },
+      {
+        "label": [
+          "Dekat kristal kedua",
+          "By the second crystal"
+        ],
+        "pic": "./art/nioh/nioh-b8-2.webp"
+      },
+      {
+        "label": [
+          "Bawah rak setelah turun ke lubang kedua",
+          "Under shelves down the second hole"
+        ],
+        "pic": "./art/nioh/nioh-b8-3.webp"
+      },
+      {
+        "label": [
+          "Belakang pondok lewat jalur atas dari kristal kedua",
+          "Behind the hut on the surface after crystal two"
+        ],
+        "pic": "./art/nioh/nioh-b8-4.webp"
+      },
+      {
+        "label": [
+          "Dekat shrine ketiga",
+          "Near shrine three"
+        ],
+        "pic": "./art/nioh/nioh-b8-5.webp"
+      },
+      {
+        "label": [
+          "Lanjut sepanjang jalur setelah kristal ketiga",
+          "Along the path after crystal three"
+        ],
+        "pic": "./art/nioh/nioh-b8-6.webp"
+      },
+      {
+        "label": [
+          "Area makam kiri sebelum bos",
+          "Left graveyard before the boss"
+        ],
+        "pic": "./art/nioh/nioh-b8-7.webp"
+      }
+    ],
+    "times": [
+      586,
+      606,
+      632,
+      661,
+      677,
+      707,
+      721,
+      739
+    ]
+  },
+  {
+    "title": "The Iga Escape",
+    "boss": "Giant Toad",
+    "tip": [
+      "Jaga jarak dekat di sisi tubuh agar dia jarang melempar bom. Saat melompat, dodge tepat sebelum mendarat dan serang punggung.",
+      "Stay on his flank to discourage bombs. Dodge just before he lands and attack his back."
+    ],
+    "steps": [
+      [
+        [
+          "Pintu rahasia",
+          "Hidden door"
+        ],
+        [
+          "Masuk rumah lalu ke kanan. Periksa dinding putar dan naik tangga kayu. Turunkan tangga di depan untuk pintasan.",
+          "Go right inside the house. Inspect the rotating wall, climb the ladder and lower the next ladder as a shortcut."
+        ]
+      ],
+      [
+        [
+          "Gulungan",
+          "Scroll"
+        ],
+        [
+          "Lewati musuh berkristal. Periksa balik lukisan gantung di ruang kristal. Keluar ke taman dan buka pintu kiri ke shrine awal.",
+          "Pass the crystal guard. Check behind the hanging scroll in the crystal room. Exit to the garden and open the left shortcut."
+        ]
+      ],
+      [
+        [
+          "Ruang terbalik",
+          "Inverted hall"
+        ],
+        [
+          "Naik tangga samping lewat shrine kedua. Hancurkan sekat di ruang belakang. Di aula terbalik buka palang pintasan, tembus pintu geser dan belok kanan di jebakan panah. Cari patung katak.",
+          "Take the side stairs past shrine two. Smash the rear screen. In the inverted hall unbar the shortcut, pass the sliding doors and turn right at the arrow trap. Find the frog statues."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-igagoe/",
+    "video": "qYYEaKObdzk",
+    "pic": "./art/nioh/nioh-9.webp",
+    "maps": [],
+    "walk": "eeCt4wBxI2w",
+    "cover": "./art/nioh/nioh-v9.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/12/185053",
+      "https://pgr.hatenablog.com/entry/2017/02/12/184010"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Tempelkan badan ke panel dinding di ruangan kanan, lalu interaksi. Setelah naik, jauhi lantai jebakan dan turun lewat tangga ke ruangan dengan pintu tersembunyi berikutnya.",
+          "Stand against the panel in the right room and interact. Upstairs, avoid trap floors and descend to the second hidden door."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a9-0.webp",
+          "./art/nioh/nioh-a9-1.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Pecahkan kristal hijau, tebas gulungan dinding dan keluar ke sumur. Kalau sudah melihat sumur, cek sebelah kiri untuk palang yang membuka jalan ke awal.",
+          "Break the green crystal, slash the wall scroll and step outside to the well. Check left for the bar that opens the way back to the start."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a9-2.webp",
+          "./art/nioh/nioh-a9-3.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Hindari duri saat turun. Di ruangan laba-laba dan ninja, naik tangga menuju pintu belakang. Setelah bangunan bergeser, cari jalan melewati sekat kertas menuju patung katak.",
+          "Avoid the spike floor on the way down. In the spider and ninja room, climb to the back door. After the building shifts, break through paper screens toward the frog statues."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a9-4.webp",
+          "./art/nioh/nioh-a9-5.webp",
+          "./art/nioh/nioh-a9-6.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a9-7.webp",
+      "./art/nioh/nioh-a9-8.webp",
+      "./art/nioh/nioh-a9-9.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Balik guci di pintu rahasia lantai satu",
+          "Behind pots through the ground floor hidden door"
+        ],
+        "pic": "./art/nioh/nioh-b9-0.webp"
+      },
+      {
+        "label": [
+          "Turun lewat lantai jebakan kedua di lantai atas",
+          "Drop through the second upstairs trapdoor"
+        ],
+        "pic": "./art/nioh/nioh-b9-1.webp"
+      },
+      {
+        "label": [
+          "Belakang sumur sesudah menebas gulungan dinding",
+          "Behind the well past the scroll"
+        ],
+        "pic": "./art/nioh/nioh-b9-2.webp"
+      },
+      {
+        "label": [
+          "Bambu di balik torii dekat sumur",
+          "Bamboo behind the torii near the well"
+        ],
+        "pic": "./art/nioh/nioh-b9-3.webp"
+      },
+      {
+        "label": [
+          "Turun dari jalur dekat shrine kedua",
+          "Drop from the path near shrine two"
+        ],
+        "pic": "./art/nioh/nioh-b9-4.webp"
+      },
+      {
+        "label": [
+          "Samping kristal hijau di bawah jalan dekat shrine kedua",
+          "Beside the green crystal below the shrine two path"
+        ],
+        "pic": "./art/nioh/nioh-b9-5.webp"
+      },
+      {
+        "label": [
+          "Balik pintu rahasia setelah sekat kertas dekat bos",
+          "Hidden door beyond the paper screen near the boss"
+        ],
+        "pic": "./art/nioh/nioh-b9-6.webp"
+      },
+      {
+        "label": [
+          "Di tempat yang dijaga Nurikabe dekat pintu tadi",
+          "Beyond the Nurikabe near that door"
+        ],
+        "pic": "./art/nioh/nioh-b9-7.webp"
+      }
+    ],
+    "times": [
+      5,
+      33,
+      62,
+      97,
+      109,
+      130,
+      145,
+      197
+    ]
+  },
+  {
+    "title": "Memories of Death-Lilies",
+    "boss": "Ogress",
+    "tip": [
+      "Merapat ke samping badannya agar sapuan panjang lewat. Saat dia melompat tinggi, keluar dari titik jatuh dan tunggu cakarnya selesai menghantam.",
+      "Hug her side to slip past wide swings. When she leaps, clear the landing spot and wait for the claws to retract."
+    ],
+    "steps": [
+      [
+        [
+          "Air terjun",
+          "Waterfall"
+        ],
+        [
+          "Turun dari shrine dan pilih kanan di percabangan awal. Lewati kolam, hindari batu menggelinding lalu kalahkan penjaga shrine kedua.",
+          "Descend and keep right at early forks. Cross the pool, avoid rolling rocks and kill the guard by shrine two."
+        ]
+      ],
+      [
+        [
+          "Pondok",
+          "Hut"
+        ],
+        [
+          "Dorong batu, susuri kiri kolam ke pondok. Robohkan pohon di lereng seberang untuk pintasan. Turun dari pondok lewat gerbang dan ambil kanan.",
+          "Push the rock and follow the pond left to a hut. Fell the tree opposite for a shortcut. Descend through the gate and turn right."
+        ]
+      ],
+      [
+        [
+          "Kunci kuil",
+          "Temple key"
+        ],
+        [
+          "Cari shrine di tengah kolam. Ikuti jalan di belakangnya sampai dapat kunci kuil. Kembali dan buka gerbang kiri shrine, lalu naik ke kuil.",
+          "Find the shrine in the pond. Follow the path behind it for the temple key. Return to open the left gate and climb to the temple."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-higan/",
+    "video": "1_nkhB0-JcY",
+    "pic": "./art/nioh/nioh-10.webp",
+    "maps": [],
+    "walk": "uqr1xgN2TDY",
+    "cover": "./art/nioh/nioh-v10.webp",
+    "refs": [
+      "https://pgr.hatenablog.com/entry/2017/02/12/235657",
+      "https://pgr.hatenablog.com/entry/2017/02/12/235100"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Dari shrine berikutnya cari jembatan patah. Turun ke sungai dangkal dan seberangi ke sisi lain. Ke arah air terjun untuk loot, ke jalur pondok untuk progres.",
+          "Look for the broken bridge past the shrine. Descend to the shallow stream and cross. Go toward the falls for loot or the hut to continue."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a10-0.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau ketemu Tengu di kuil dekat kolam, jalur di belakangnya menuju peti opsional. Untuk kunci, kembali ke shrine di air dan cari tangga naik.",
+          "If you meet the Tengu by the pond temple, the chests behind it are optional. For the key, return to the shrine in the water and look for stairs."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a10-1.webp",
+          "./art/nioh/nioh-a10-2.webp"
+        ]
+      },
+      {
+        "tip": [
+          "Naik ke menara pengawas dan habisi yokai untuk mengambil kunci. Turun lagi ke gerbang dekat kuil tempat iblis kecil bermata satu berjaga. Naik ke pintu di ujung tangga.",
+          "Climb toward the watchtower and kill the yokai for the key. Return to the gate beside the temple with the small one-eyed demon. Climb to the door at the top."
+        ],
+        "pics": [
+          "./art/nioh/nioh-a10-3.webp"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/nioh-a10-4.webp",
+      "./art/nioh/nioh-a10-5.webp",
+      "./art/nioh/nioh-a10-6.webp"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Tebing di jalur pertama",
+          "Cliff along the opening path"
+        ],
+        "pic": "./art/nioh/nioh-b10-0.webp"
+      },
+      {
+        "label": [
+          "Ikuti sungai ke belakang air terjun",
+          "Follow the river behind the waterfall"
+        ],
+        "pic": "./art/nioh/nioh-b10-1.webp"
+      },
+      {
+        "label": [
+          "Balik peti samping pondok setelah sungai",
+          "Behind crates by the hut across the river"
+        ],
+        "pic": "./art/nioh/nioh-b10-2.webp"
+      },
+      {
+        "label": [
+          "Jalan berliku dekat pondok tadi",
+          "Winding path near the hut"
+        ],
+        "pic": "./art/nioh/nioh-b10-3.webp"
+      },
+      {
+        "label": [
+          "Belakang kuil Tengu",
+          "Behind the Tengu shrine"
+        ],
+        "pic": "./art/nioh/nioh-b10-4.webp"
+      },
+      {
+        "label": [
+          "Turun dari menara pengawas dekat kuil",
+          "Drop from the watchtower near the temple"
+        ],
+        "pic": "./art/nioh/nioh-b10-5.webp"
+      },
+      {
+        "label": [
+          "Balik gerbang setelah pakai kunci kuil",
+          "Behind the gate opened with the temple key"
+        ],
+        "pic": "./art/nioh/nioh-b10-6.webp"
+      }
+    ],
+    "times": [
+      215,
+      252,
+      270,
+      300,
+      312,
+      342,
+      380
+    ]
+  },
+  {
+    "title": "The Defiled Castle",
+    "boss": "Honda Tadakatsu · Okatsu",
+    "tip": [
+      "Blok tendangan pertama Okatsu. Dodge menyamping saat dia menerjang dari dinding. Balas setelah dia mendarat dan pakai grapple kalau Ki kosong.",
+      "Block Okatsu’s first kick. Sidestep her wall dive. Punish the landing and grapple when her Ki runs out."
+    ],
+    "steps": [
+      [
+        [
+          "Selokan",
+          "Sewers"
+        ],
+        [
+          "Naik tangga diagonal dari pintu masuk. Di ujung selokan buka palang ke shrine awal. Lewati ruangan penuh tong dan naik tangga kayu ke shrine kedua.",
+          "Take the stairs diagonally opposite the entrance. Unbar the sewer shortcut. Pass the barrels and climb the ladder to shrine two."
+        ]
+      ],
+      [
+        [
+          "Honda",
+          "Honda"
+        ],
+        [
+          "Keluar lurus, pecahkan kristal di menara pengawas. Di pelataran berikutnya naik tangga kiri. Saat bertemu Honda, kelilingi arena dan hancurkan kristal pengendalinya.",
+          "Go outside and smash the watchtower crystal. Climb left in the next yard. In Honda’s arena circle the edge and destroy his controlling crystals."
+        ]
+      ],
+      [
+        [
+          "Istana",
+          "Palace"
+        ],
+        [
+          "Lewati gerbang belakang Honda, masuk ruang kanan untuk memukul kristal. Naik tangga belakang, cek ruangan kiri untuk kristal lagi. Buka pintasan ke halaman dan terus naik.",
+          "Pass Honda’s rear gate and enter the right room to break a crystal. Climb behind it, check the left room for another, unbar the courtyard shortcut and head upstairs."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-edonosiro/",
+    "video": "PhXE4ZqeSUY",
+    "pic": "./art/nioh/nioh-11.webp",
+    "maps": [],
+    "walk": "mc3lLwTCaiA",
+    "cover": "./art/nioh/nioh-v11.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324482.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Sebelum masuk terowongan, pecahkan kristal di ruangan samurai. Kalau bertemu tiga jalur di ruang tong, pilih kiri untuk meminimalkan pertempuran. Bersihkan efek bau di air bersih sebelum minum obat.",
+          "Smash the crystal in the samurai room before entering the sewer. Pick the left lane in the barrel room to avoid a brawl. Wash off the stink in clean water before healing."
+        ],
+        "pics": [
+          "./art/nioh/route-11-5.jpg",
+          "./art/nioh/route-11-7.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau serangan lu tidak mengurangi HP Honda, lari memutar tepi arena. Hancurkan kristal satu per satu saat Honda baru selesai menusuk. Jangan berhenti untuk kombo panjang.",
+          "If Honda takes no damage, loop around the arena. Break one crystal at a time after his thrusts. Don’t commit to a long combo."
+        ],
+        "pics": [
+          "./art/nioh/route-11-12.jpg",
+          "./art/nioh/route-11-13.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau lorong berakhir di pintu berpalang, itu pintasan. Kembali ke tangga dan naik dua lantai. Di ujung atas turun tangga kayu menuju shrine. Panjat lagi, pintu di samping lorong menuju Okatsu.",
+          "A barred door back to the yard is a shortcut. Return to the stairs and climb two floors. Descend the ladder at the end for a shrine. Climb back up and take the side door to Okatsu."
+        ],
+        "pics": [
+          "./art/nioh/route-11-14.jpg",
+          "./art/nioh/route-11-20.jpg"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/route-11-21.jpg"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Di selokan, susuri lorong sempit sampai obor. Cek sampingnya.",
+          "Follow the narrow sewer passage to a torch. Check beside it."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Masuk ruang penuh tong. Periksa sudut kanan belakang dekat penembak.",
+          "Check the far right corner of the barrel room by the gunner."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Lihat ke bawah dari posisi kristal ungu kedua. Cari pijakan di bawahnya.",
+          "Look down from the second purple crystal for a lower ledge."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Setelah kristal ketiga, masuk gang sempit dan hancurkan tumpukan peti.",
+          "Beyond the third crystal, break the stack of crates in the alley."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di ujung permukiman bawah kastel, naik tangga kayu dan periksa panggung atas.",
+          "Climb the ladder at the back of town and check the platform."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di lantai teratas kastel, keluar ke balkon dan susuri sampai ujung sebelum masuk ke bos.",
+          "Before the boss, step outside on the top floor and follow the balcony to its end."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      403,
+      448,
+      464,
+      482,
+      518,
+      537
+    ]
+  },
+  {
+    "title": "Immortal Flame",
+    "boss": "Saika Magoichi",
+    "tip": [
+      "Pakai pilar untuk memutus tembakan. Lempar shuriken saat dia terbang lalu dekati untuk serangan saat jatuh. Hindari pinggir ruangan yang terbakar.",
+      "Use pillars to stop gunfire. Throw a shuriken while he flies and close in as he drops. Avoid the burning edges."
+    ],
+    "steps": [
+      [
+        [
+          "Gerbang api",
+          "Burning gate"
+        ],
+        [
+          "Masuk gerbang kanan bertanda obor. Seberangi kolam. Pecahkan tong air di kiri gerbang berikutnya sebelum menembus api.",
+          "Enter the right torch gate. Cross the pond. Smash the water barrel left of the next gate before crossing the flames."
+        ]
+      ],
+      [
+        [
+          "Roda api",
+          "Wheel"
+        ],
+        [
+          "Lewati roda menyala menuju shrine kedua. Masuk bangunan belakang, putari pintu keluar ke kanan dan hancurkan peti yang menutup jalan.",
+          "Pass the burning wheel to shrine two. Enter the rear building, curl right outside the exit and break the crates blocking the path."
+        ]
+      ],
+      [
+        [
+          "Lantai atas",
+          "Upstairs"
+        ],
+        [
+          "Naik tangga batu ke shrine ketiga. Basahi badan lagi di pintu. Buka tangga pintas di balik api, hancurkan sekat dan naik lewat lorong Yoki.",
+          "Take the stone steps to shrine three. Soak again by the door. Open the ladder shortcut past the fire, smash screens and climb beyond the Yoki."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-homura/",
+    "video": "jYAW86yPOuM",
+    "pic": "./art/nioh/nioh-12.webp",
+    "maps": [],
+    "walk": "7UYJP2PZCi4",
+    "cover": "./art/nioh/nioh-v12.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324506.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Jangan pecahkan tong dari jauh. Tempelkan badan ke tong supaya basah, lalu segera lari menembus nyala api ke gerbang berikutnya. Siapkan air kedua sebelum balik mencari loot.",
+          "Break the barrel while standing beside it to get soaked. Immediately run through the flames to the next gate. Find more water before backtracking for loot."
+        ],
+        "pics": [
+          "./art/nioh/route-12-3.jpg",
+          "./art/nioh/route-12-4.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Naik ke lantai atas bangunan di belakang shrine, seberangi penghubung ke bangunan sebelah lalu keluar di ujung lorong. Kalau ketemu roda lagi, pancing ke tempat lebar dulu.",
+          "Climb the building behind the shrine. Cross upstairs to the adjacent building and exit at the end of the hall. Lure the next wheel into open space."
+        ],
+        "pics": [
+          "./art/nioh/route-12-9.jpg",
+          "./art/nioh/route-12-13.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Sesudah tangga pertama belok kanan ke ruangan Yoki. Ambil pintu di belakangnya, belok kanan dan naik. Isi ulang sebelum buka pintu tepat di atas tangga.",
+          "After the first staircase go right into the Yoki room. Take the door behind him, turn right and climb. Heal before opening the door at the top."
+        ],
+        "pics": [
+          "./art/nioh/route-12-19.jpg",
+          "./art/nioh/route-12-20.jpg"
+        ]
+      }
+    ],
+    "combat": [],
+    "spots": [
+      {
+        "label": [
+          "Cari puing di pinggir gang yang belum terbakar.",
+          "Look beside the rubble in the alley ahead of the flames."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sebelum gerbang bertangga, putari belakang rumah di kanan.",
+          "Go behind the house on the right before the gate with steps."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Lewati Nurikabe dekat parit kastel dan pecahkan tong di belakangnya.",
+          "Past the living wall by the moat, break the barrel."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Cari ruang kecil berbentuk kotak yang dikelilingi puing di desa terbakar.",
+          "Look inside the square of debris in the burning town."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Turun ke bawah jembatan kayu dan cek penyangganya.",
+          "Look beneath the wooden bridge by the supports."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Buka pintu di ujung lorong lantai dua. Putari bangunan di depan.",
+          "Open the door at the end of the upstairs hall and go behind the building ahead."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Naik tangga dekat Wheelmonk. Turun ke tembok di samping gudang dan ikuti sampai ujung.",
+          "Climb by the Wheelmonk, drop onto the wall beside the storehouse and follow it to the end."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Setelah shrine ketiga, turun dari jalur peti harta dan cek balik batu.",
+          "Beyond shrine three, drop off the chest path and check behind the rock."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari ruang bawah tanah, naik satu lantai. Hancurkan pintu kanan dan periksa pojok kanan dalam.",
+          "Go up one floor from the cellar. Break the door on the right and check the back right corner."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      5,
+      27,
+      52,
+      89,
+      107,
+      130,
+      168,
+      193,
+      230
+    ]
+  },
+  {
+    "title": "Sekigahara",
+    "boss": "Otani Yoshitsugu · Shima Sakon",
+    "tip": [
+      "Sakon punya jangkauan tombak panjang. Dodge menyamping saat tusukan terakhir. Saat senjata petir aktif, jaga jarak sampai ada celah setelah bantingan.",
+      "Sakon’s spear reaches far. Sidestep the last thrust. During lightning mode keep your distance until the slam recovery."
+    ],
+    "steps": [
+      [
+        [
+          "Perkemahan",
+          "Camp"
+        ],
+        [
+          "Naik ke cabang yang dijaga penembak. Seberangi jembatan ke kamp. Hindari terjangan Otani lalu pukul pedangnya saat menyala untuk mematahkan buff.",
+          "Climb toward the riflemen. Cross the bridge into camp. Dodge Otani’s rush and hit his glowing blades to break the buff."
+        ]
+      ],
+      [
+        [
+          "Medan perang",
+          "Battlefield"
+        ],
+        [
+          "Buka gerbang pintas belakang kamp. Turun jalur zigzag. Dari jembatan kecil turun ke sungai untuk menghindari tembakan. Cari shrine di kanan jauh medan perang.",
+          "Open the rear shortcut. Descend the switchbacks. Drop to the river at the small bridge to avoid gunfire. Find the far right battlefield shrine."
+        ]
+      ],
+      [
+        [
+          "Hulu",
+          "Upstream"
+        ],
+        [
+          "Dari shrine kedua, ambil kanan jauh dan ikuti aliran ke hulu sampai shrine ketiga. Setelah isi ulang, cari jalan ke jembatan.",
+          "From shrine two take the far right and head upstream to shrine three. Restock and look for the bridge."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-sekigahara/",
+    "video": "VauKN6IF9eY",
+    "pic": "./art/nioh/nioh-13.webp",
+    "maps": [],
+    "walk": "gybPyPZanv0",
+    "cover": "./art/nioh/nioh-v13.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324571.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Lewati jembatan saat penembak sedang isi ulang. Di tenda, pancing Otani menusuk lurus, dodge diagonal lalu balas dari samping. Serang bilahnya hanya saat ada celah.",
+          "Cross while riflemen reload. Inside camp, bait Otani’s straight thrust, dodge diagonally and hit his flank. Only strike the blades during an opening."
+        ],
+        "pics": [
+          "./art/nioh/route-13-2.jpg",
+          "./art/nioh/route-13-3.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau selalu mati di lapangan, jangan menyeberang lewat tengah. Dari jembatan kecil ikuti alur air dan pakai tepi sungai sebagai perlindungan. Keluar di belakang garis penembak.",
+          "If you die on the field, avoid the middle. Follow the stream below the small bridge, using its banks for cover. Climb out behind the rifle line."
+        ],
+        "pics": [
+          "./art/nioh/route-13-5.jpg",
+          "./art/nioh/route-13-6.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau tiba di ujung buntu, balik mengikuti arus dan naik ke tepi kanan. Papan dekat arena adalah jalan satu arah. Pulihkan HP dan siapkan jimat sebelum melompat.",
+          "At the dead end, turn downstream and climb the right bank. The planks into the arena are a one-way drop. Heal and ready talismans first."
+        ],
+        "pics": [
+          "./art/nioh/route-13-7.jpg",
+          "./art/nioh/route-13-8.jpg"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/route-13-9.jpg"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Belok kiri di percabangan dekat jasad terbakar. Ikuti sampai mentok.",
+          "Turn left at the burning bodies and follow that path to the end."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Susuri jalan sempit di belakang perkemahan Otani.",
+          "Check the narrow track behind Otani’s camp."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Susuri sungai ke hilir. Cari tepat sebelum tiga patung batu berjejer.",
+          "Follow the river downstream and stop just before the three stone statues."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Seberangi medan perang, ikuti pagar di samping rumah sampai menara yang roboh.",
+          "Cross the battlefield and follow the fence beside the house to the fallen tower."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Cek celah di antara dua pagar yang dijaga pasukan penembak.",
+          "Look between the two fences guarded by the rifle squad."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di ujung medan perang, ikuti air ke kanan sampai balik bebatuan.",
+          "At the far end of the battlefield, follow the water right around the rocks."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sebelum shrine ketiga, naik ke kiri. Belok kanan di antara batu sebelum jembatan.",
+          "Go uphill left just before the third shrine. Turn right into the rocks before the bridge."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      255,
+      289,
+      317,
+      360,
+      386,
+      403,
+      423
+    ]
+  },
+  {
+    "title": "The Source of Evil",
+    "boss": "Gasha-dokuro",
+    "tip": [
+      "Pukul titik kuning di kaki atau tangan sampai roboh. Segera naik ke panggung atas dan pukul kepala dengan Living Weapon. Ulangi di anggota tubuh lain.",
+      "Break a glowing foot or hand. Sprint uphill when it collapses and use Living Weapon on the skull. Repeat with another limb."
+    ],
+    "steps": [
+      [
+        [
+          "Tenkai",
+          "Tenkai"
+        ],
+        [
+          "Bicara dengan Tenkai sampai dapat item pemurnian misi. Turun dari kiri jembatan, belok kanan di barang yang bersinar.",
+          "Talk to Tenkai for the mission’s purification item. Drop left of the bridge and turn right at the glowing loot."
+        ]
+      ],
+      [
+        [
+          "Kristal",
+          "Crystals"
+        ],
+        [
+          "Seberangi lapangan ke kristal di depan bangunan. Interaksi untuk memurnikannya. Tembus bangunan dan ambil kiri menuju shrine kedua.",
+          "Cross the field to the crystal by the building. Interact to purify it. Pass through and turn left for shrine two."
+        ]
+      ],
+      [
+        [
+          "Kawah",
+          "Crater"
+        ],
+        [
+          "Kelilingi tepi kawah untuk memurnikan kristal lain sebelum turun. Hafalkan jalur menanjak ke panggung atas di depan kepala tengkorak.",
+          "Circle the rim to purify other crystals before dropping down. Locate the slope to the upper ledge facing the skull."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-oumanohara/",
+    "video": "MVLfFao9XMI",
+    "pic": "./art/nioh/nioh-14.webp",
+    "maps": [],
+    "walk": "q-cFHA3QpnE",
+    "cover": "./art/nioh/nioh-v14.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324593.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Kalau kristal tidak bisa dimurnikan, kembali ke awal dan ajak Tenkai bicara lagi. Pastikan lu sudah dapat item misi sebelum melintasi lapangan.",
+          "If you can’t purify a crystal, go back and speak to Tenkai again. Get his mission item before crossing the field."
+        ],
+        "pics": [
+          "./art/nioh/route-14-1.jpg",
+          "./art/nioh/route-14-2.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Perhatikan lingkaran di tanah. Area kuning membantu mengisi Living Weapon. Ingat letaknya untuk dipakai saat kepala bos jatuh.",
+          "Check the ground for yellow circles. They help recharge Living Weapon. Remember where to stand when the skull drops."
+        ],
+        "pics": [
+          "./art/nioh/route-14-5.jpg",
+          "./art/nioh/route-14-6.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Cari jalur naik sebelum menyerang kaki pertama. Begitu bos jatuh, lepas lock-on dari kaki agar kamera tidak menarik lu dari jalur naik.",
+          "Find the ramp before attacking a foot. Unlock the camera when the boss falls so it won’t pull you away from the uphill path."
+        ],
+        "pics": [
+          "./art/nioh/route-14-7.jpg",
+          "./art/nioh/route-14-10.jpg"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/route-14-11.jpg",
+      "./art/nioh/route-14-12.jpg"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Turun ke sungai di awal, ikuti sisi kiri memutari pagar sampai pohon patah.",
+          "At the start, go down to the river and circle left around the fence to a broken tree."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Periksa peti di dekat sumur saat masuk medan perang.",
+          "Check the crates beside the well as you enter the battlefield."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di rumah dekat tengkorak raksasa, periksa tungku.",
+          "Look inside the hearth in the house by the giant skeleton."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari kristal ketiga, turun satu undakan. Belok kiri menuju pangkal pohon.",
+          "Drop one level from the third crystal. Turn left to the base of the tree."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari pohon tadi, cari menara pengawas terdekat. Panjat sampai atas.",
+          "Climb the watchtower closest to that tree."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      452,
+      484,
+      498,
+      517,
+      540
+    ]
+  },
+  {
+    "title": "A Defiled Holy Mountain",
+    "boss": "Ishida Mitsunari",
+    "tip": [
+      "Jangan mundur lurus dari gelombang pedang. Putari sisi tubuh dan serang ekor bercahaya. Simpan Ki untuk menghindari grab.",
+      "Circle around the sword waves instead of backing straight up. Hit the glowing tail and save Ki to dodge grabs."
+    ],
+    "steps": [
+      [
+        [
+          "Gua",
+          "Cave"
+        ],
+        [
+          "Ikuti obor di gua. Naik lereng kiri aula untuk shrine kedua. Naik lagi lalu turun tangga kanan ke tebing luar.",
+          "Follow the cave torches. Climb the left slope in the chamber to shrine two. Continue uphill and descend the right ladder outside."
+        ]
+      ],
+      [
+        [
+          "Tengu",
+          "Tengu"
+        ],
+        [
+          "Lewati Tengu dan masuk gua dekat biksu besar. Belok kanan di cabang awal untuk menurunkan tangga pintas. Di aula ambil jalur bawah lewat pondok dan belok kanan.",
+          "Pass the Tengu and enter the cave by the large monk. Take the first right to lower the shortcut ladder. In the chamber take the lower hut path and turn right."
+        ]
+      ],
+      [
+        [
+          "Jembatan",
+          "Bridge"
+        ],
+        [
+          "Dari shrine ketiga turun tangga dan seberangi jembatan. Cek kiri setelah aula untuk shrine terakhir. Kembali dan naik tangga berobor.",
+          "From shrine three descend and cross the bridge. Check left beyond the hall for the final shrine. Return and climb the torchlit stairs."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-reihou/",
+    "video": "WV8YlikZlKM",
+    "pic": "./art/nioh/nioh-15.webp",
+    "maps": [],
+    "walk": "fbSi2YvrrYE",
+    "cover": "./art/nioh/nioh-v15.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324601.html",
+      "https://browsegames.net/niou/%E4%BB%81%E7%8E%8B-%E6%9C%A8%E9%9C%8A%E3%81%AE%E5%A0%B4%E6%89%80.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Kalau jalur terasa berulang, cek apakah lu sudah berdoa di shrine di atas lereng kiri. Tangga yang dicari turun ke luar gua, bukan lebih dalam ke tambang.",
+          "If you’re looping, check the shrine up the left slope. The ladder you want descends outdoors, not deeper into the mine."
+        ],
+        "pics": [
+          "./art/nioh/route-15-3.jpg",
+          "./art/nioh/route-15-6.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Pancing Tengu ke tempat lebar. Di gua kedua, tangga kanan hanya membuka pintasan. Setelah menurunkannya, kembali ke percabangan dan ambil rute bawah menuju pondok.",
+          "Pull the Tengu onto flat ground. The right ladder in the next cave is a shortcut. Lower it, double back and take the lower route to the hut."
+        ],
+        "pics": [
+          "./art/nioh/route-15-8.jpg",
+          "./art/nioh/route-15-12.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Simpan di shrine keempat sebelum mendaki tangga obor. Jika mati, lewat kembali aula yang sama dan naik, jangan menyeberangi jembatan lagi.",
+          "Pray at shrine four before climbing the torchlit stairs. After a death, go back through the hall and climb. Don’t recross the bridge."
+        ],
+        "pics": [
+          "./art/nioh/route-15-13.jpg",
+          "./art/nioh/route-15-18.jpg"
+        ]
+      }
+    ],
+    "combat": [],
+    "spots": [
+      {
+        "label": [
+          "Dari awal ikuti bebatuan kanan melewati pohon sampai buntu.",
+          "Hug the rocks on the right past the tree at the start."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di gua pertama, naik lereng kiri dan cek ceruk tempat kelelawar keluar.",
+          "In the first cave, follow the left slope to the alcove with bats."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sesudah shrine kedua, cek pijakan di bawah jalur tebing Tengu sebelum turun.",
+          "After shrine two, look down for a ledge below the Tengu cliff path."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di bawah jalur tebing itu, putari belakang gubuk rusak.",
+          "Circle behind the ruined shack below the cliff path."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari pintasan shrine kedua, lewat belakang Onyudo. Naik di cabang lalu seberangi jalan sempit ke ceruk tebing.",
+          "Take the second shrine shortcut past the Onyudo. Go uphill at the fork and cross the narrow path to a cliff alcove."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Lewati bagian sempit, naik lereng dekat Tengu sampai ujung.",
+          "Past the narrow crossing, follow the slope by the Tengu all the way up."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sesudah jembatan gantung, belok kanan dan susuri lereng pendek.",
+          "Cross the rope bridge and follow the short slope on the right."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Naik tangga dari halaman setelah jembatan, lalu ikuti sisi kanan gedung.",
+          "Climb the stairs out of the courtyard beyond the bridge. Follow the right wall of the building."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di sebelah kanan shrine keempat sebelum pintu bos.",
+          "Just right of shrine four, before the boss."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      5,
+      22,
+      54,
+      74,
+      97,
+      133,
+      157,
+      198,
+      219
+    ]
+  },
+  {
+    "title": "The Samurai from Sawayama",
+    "boss": "Obsidian Samurai",
+    "tip": [
+      "Jangan tukar pukulan dengan kapaknya. Pancing putaran dari jauh. Masuk setelah putaran atau bantingan selesai, lalu keluar sebelum serangan petir.",
+      "Bait the axe spin from range. Attack after the spin or overhead slam, then retreat before the lightning."
+    ],
+    "steps": [
+      [
+        [
+          "Jebakan",
+          "Traps"
+        ],
+        [
+          "Turun tangga dan belok kanan. Lewati sisi kiri jebakan panah api. Belok kiri di ujung lalu kiri lagi setelah ruang mesin.",
+          "Descend and turn right. Pass left of the fire arrow trap. Turn left at the end and again beyond the mechanism room."
+        ]
+      ],
+      [
+        [
+          "Rak rahasia",
+          "Hidden shelves"
+        ],
+        [
+          "Pecahkan peti di lorong dan cari jalan di balik rak setelah Yoki dua pedang untuk shrine kedua. Buka pintu belakang dan turun kanan.",
+          "Break the corridor crates. Find shrine two behind shelves past the dual-sword Yoki. Open the rear door and descend right."
+        ]
+      ],
+      [
+        [
+          "Penjara",
+          "Dungeon"
+        ],
+        [
+          "Lewati mesin, ambil kanan dekat Yoki petir dan susuri tengah ruang bawah tanah. Habisi penembak lalu iblis mata satu untuk kunci. Naik tangga spiral, hindari batu.",
+          "Pass the mechanism and turn right by the lightning Yoki. Take the central basement path. Kill the gunner then the cyclops for keys. Climb the spiral stairs and dodge the boulder."
+        ]
+      ],
+      [
+        [
+          "Laba-laba",
+          "Spiders"
+        ],
+        [
+          "Ambil kanan di belakang laba-laba besar. Lewati ruangan iblis air dan Yoki dua pedang. Buka pintu kiri tangga untuk shrine, lalu turun ke bos.",
+          "Go right behind the big spider. Pass the water demon and dual-sword Yoki. Open the door left of the stairs for a shrine, then descend to the boss."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-samurai/",
+    "video": "sGfR8ZtD78Q",
+    "pic": "./art/nioh/nioh-16.webp",
+    "maps": [
+      "./art/nioh/nioh-m16-1.webp",
+      "./art/nioh/nioh-m16-2.webp",
+      "./art/nioh/nioh-m16-3.webp"
+    ],
+    "walk": "aG6JmJS8qEk",
+    "cover": "./art/nioh/nioh-v16.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324716.html",
+      "https://browsegames.net/niou/%E4%BB%81%E7%8E%8B-%E6%9C%A8%E9%9C%8A%E3%81%AE%E5%A0%B4%E6%89%80.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Jangan menginjak pelat lantai di tengah. Tunggu panah lewat sebelum menyeberang. Kalau muncul mesin besar, cari pintu keluar di baliknya. Di foto kedua, panah lurus menunjukkan pintu rute utama. Belok kiri hanya kalau mau cek jalur samping.",
+          "Avoid the center pressure plate. Let arrows pass before crossing. At the large mechanism, locate the exit behind it. In the second picture, follow the straight arrow to the main door. The left arrow marks a detour."
+        ],
+        "pics": [
+          "./art/nioh/route-16-1.jpg",
+          "./art/nioh/route-16-3.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Tangga utama bisa dilalui langsung, tapi lorong peti menghemat perjalanan setelah mati. Kalau tidak melihat shrine, putari rak di belakang Yoki.",
+          "The main stairs progress the level, but the crate passage saves a long run back. Circle behind the shelf past the Yoki for the shrine."
+        ],
+        "pics": [
+          "./art/nioh/route-16-6.jpg",
+          "./art/nioh/route-16-8.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Di tangga melingkar, lari balik saat terdengar gemuruh. Tunggu batu jatuh sebelum lanjut. Hindari mengejar musuh ke tengah tangga.",
+          "Back off when you hear rumbling on the spiral. Let the boulder pass before climbing. Avoid chasing enemies into the middle."
+        ],
+        "pics": [
+          "./art/nioh/route-16-13.jpg",
+          "./art/nioh/route-16-14.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Pintu shrine ada di sebelah kiri tangga terakhir. Kalau lu melihat pintu besar di bawah tangga, putar balik dulu untuk menyimpan.",
+          "The shrine door sits left of the final staircase. If you see a big door at its foot, turn around and pray first."
+        ],
+        "pics": [
+          "./art/nioh/route-16-16.jpg"
+        ]
+      }
+    ],
+    "combat": [],
+    "spots": [
+      {
+        "label": [
+          "Di ruang pintasan awal, cek jalan buntu tempat musuh merayap.",
+          "In the first shortcut room, check the dead end with the crawling enemy."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Di jalur belakang menuju shrine kedua, naik tangga samping. Selip lewat celah dinding ke sel.",
+          "Take the side steps on the back route to shrine two. Slip through the wall gap into the cell."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Turun lewat jebakan lantai dekat lentera Oni-bi. Naik lereng lalu pilih kiri sampai buntu.",
+          "Drop through the trapdoor by the Oni-bi lantern. Walk uphill, then left to the dead end."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Turun ke gua kanan di pertigaan Yoki petir. Cek penjaga berpedang sebelum jalur Yoki air.",
+          "Go right at the lightning Yoki junction. Find the swordsman in the cave before the water Yoki."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sesudah gua, cek bawah meja di dekat gerbang penjara berpalang.",
+          "After the cave, look under the table by the barred prison gate."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari raksasa pemegang kunci, periksa celah sel kanan paling belakang.",
+          "From the giant with the keys, follow the gap in the rear right cell."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Pakai kunci sipir untuk membuka sel berisi dua Yoki. Pancing satu keluar dulu.",
+          "Unlock the cell with two Yoki using the jailer’s keys. Lure one out first."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari puncak tangga spiral, masuk celah tembok dan turuni tangga spiral lain ke puing.",
+          "At the top of the spiral stairs, go through the wall gap and descend the other staircase to the rubble."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Sesudah tangga spiral, putari tumpukan barang di ruang Yoki air.",
+          "Circle behind the stacked goods in the water Yoki room past the spiral stairs."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      241,
+      287,
+      329,
+      364,
+      386,
+      492,
+      556,
+      570,
+      615
+    ]
+  },
+  {
+    "title": "The Demon King Revealed",
+    "boss": "Oda Nobunaga · Kelley · Yamata-no-Orochi",
+    "tip": [
+      "Fokus satu kepala Orochi sampai tumbang. Berlindung di balik kristal dari proyektil dan pukul leher setelah kepala menghantam atap. Geser ke kepala berikutnya, jangan berdiri di tengah. Setelah kredit lanjutkan epilog.",
+      "Focus one Orochi head at a time. Use crystals for cover, hit the neck after a roof slam and rotate around the edge. Continue to the epilogue after the credits."
+    ],
+    "steps": [
+      [
+        [
+          "Reruntuhan",
+          "Ruins"
+        ],
+        [
+          "Ambil pintu kiri, naik dan tembus gedung. Buka gerbang lurus. Jalur kanan turun membuka pintasan. Naik puing di belakang Yoki lalu naik tangga luar.",
+          "Go left upstairs through the building. Open the gate ahead. Descend right for a shortcut. Climb rubble behind the Yoki, then the outdoor ladder."
+        ]
+      ],
+      [
+        [
+          "Penghalang",
+          "Barrier"
+        ],
+        [
+          "Turun dari undakan, robohkan pohon kanan untuk pintasan lalu naik tangga kiri. Bersihkan gelombang musuh bersama Hanzo dan Okatsu sampai segel terbuka. Berdoa setelah mereka pergi.",
+          "Drop down, fell the right tree for a shortcut and climb left. Clear the waves with Hanzo and Okatsu until the seal breaks. Pray after they leave."
+        ]
+      ],
+      [
+        [
+          "Empat ruangan",
+          "Four rooms"
+        ],
+        [
+          "Menghadap dari pintu masuk aula, kanan dekat Onryoki, kanan jauh Nue, kiri dekat Hino-enma, kiri jauh Joro-Gumo. Habisi empat-empatnya untuk menyalakan lift tengah.",
+          "Facing in from the hall entrance, near right is Onryoki, far right Nue, near left Hino-enma and far left Joro-Gumo. Clear all four to activate the central lift."
+        ]
+      ],
+      [
+        [
+          "Nobunaga",
+          "Nobunaga"
+        ],
+        [
+          "Naik lift. Lawan Nobunaga dengan menghindari serangan elemen dan membalas seusai kombo. Setelah duel, cari shrine di kanan belakang ruangan sebelum naik.",
+          "Ride up. Dodge Nobunaga’s elemental attacks and punish combo endings. Pray at the back right of the room before climbing."
+        ]
+      ],
+      [
+        [
+          "Kelley",
+          "Kelley"
+        ],
+        [
+          "Saat Kelley teleport, segera geser dari tempat berdiri supaya tidak tertangkap. Tekan dengan serangan cepat saat perisainya hilang. Sisakan Elixir untuk pertarungan berikutnya.",
+          "Move as soon as Kelley teleports to avoid his grab. Pressure him with quick hits when his shield drops. Save elixirs for the next fight."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-maou/",
+    "video": "4uOGFoHz_fQ",
+    "pic": "./art/nioh/nioh-17.webp",
+    "maps": [],
+    "walk": "EDH52O46OV0",
+    "cover": "./art/nioh/nioh-v17.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324792.html",
+      "https://www.gamersheroes.com/game-guides/nioh-guide-kodama-location-guide/"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Di gedung setelah puing ada Yoki dua pedang. Keluar lewat sisi belakangnya. Saat turun dari undakan jangan berlari jauh dari Hanzo dan Okatsu.",
+          "Pass the dual-sword Yoki and exit through the rear. After the drop don’t outrun Hanzo and Okatsu."
+        ],
+        "pics": [
+          "./art/nioh/route-17-2.jpg",
+          "./art/nioh/route-17-5.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau segel masih aktif, cek bagian belakang pelataran. Habisi Tengu dan musuh besar yang tertinggal, lalu isi HP sebelum lewat gerbang.",
+          "If the barrier remains, sweep the back of the yard. Finish the Tengu and remaining giants, then heal before passing the gate."
+        ],
+        "pics": [
+          "./art/nioh/route-17-7.jpg",
+          "./art/nioh/route-17-8.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Lift belum bergerak? Cek keempat ruang sudut. Pakai jarum untuk Hino-enma, tunggu petir keempat Nue, serang perut Joro-Gumo dan jauhi putaran Onryoki.",
+          "Lift still inactive? Recheck the four corners. Bring needles for Hino-enma, wait out Nue’s fourth bolt, hit Joro-Gumo’s abdomen and avoid Onryoki’s spin."
+        ],
+        "pics": [
+          "./art/nioh/route-17-9.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Pertarungan Nobunaga bisa berhenti sebelum HP habis. Setelah adegan selesai, cari shrine kanan belakang. Ini titik ulang terdekat untuk rangkaian terakhir.",
+          "Nobunaga’s fight can end with health left. Find the back-right shrine after the scene. It’s the closest restart for the last stretch."
+        ],
+        "pics": [
+          "./art/nioh/route-17-10.jpg",
+          "./art/nioh/route-17-11.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Jangan serang perisai Kelley terus. Saat dia menghilang, hentikan kombo dan sisakan Ki untuk geser. Setelah pertarungan, perhatikan kepala ular yang aktif di tepi atap.",
+          "Don’t keep hitting Kelley’s shield. End your combo as he vanishes and save Ki to dodge. After the fight, watch for the active snake head at the roof edge."
+        ],
+        "pics": [
+          "./art/nioh/route-17-12.jpg"
+        ]
+      }
+    ],
+    "combat": [
+      "./art/nioh/route-17-13.jpg"
+    ],
+    "spots": [
+      {
+        "label": [
+          "Balik badan saat mulai. Turuni tangga dan cek kiri.",
+          "Turn around at spawn. Go downstairs and look left."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Seberangi jembatan kristal dari shrine awal. Cari pijakan sempit di bawah tebing kanan.",
+          "Cross the crystal bridge from the first shrine. Look down for a shelf on the right."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Lewati pintu kayu kedua. Cek kiri puing miring sebelum memanjatnya.",
+          "Beyond the second wooden doors, look left of the slanting ruins before climbing."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Keluar gedung, turun di sisi kanan ke undakan bawah. Naik tangga kayu ke atas tembok.",
+          "Exit the building, drop to the ledge on the right and climb the ladder onto the wall."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Belakangi pintu segel merah. Turun tangga dan ikuti tembok ke kanan.",
+          "Face away from the red seal. Head downstairs and follow the right wall."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari shrine kedua turun lewat tangga kanan. Cek sudut di bagian paling bawah.",
+          "Go right from shrine two. Check around the corner at the foot of the stairs."
+        ],
+        "pic": ""
+      },
+      {
+        "label": [
+          "Dari shrine kedua ambil kiri, lalu kanan keluar pintu. Ikuti pinggir bangunan ke kiri.",
+          "From shrine two, go left and turn right through the door. Follow the ledge to the left."
+        ],
+        "pic": ""
+      }
+    ],
+    "times": [
+      677,
+      695,
+      716,
+      744,
+      780,
+      811,
+      874
+    ]
+  },
+  {
+    "title": "The Queen's Eyes",
+    "boss": "Hundred Eyes",
+    "tip": [
+      "Putari tubuhnya dan pukul punggung. Saat mata kecil muncul, bersihkan yang menghalangi gerakan sebelum kembali menyerang. Hindari jalur laser. Menang di sini menutup cerita dasar.",
+      "Circle behind and hit the back. Clear floating eyes that block your movement before returning to the boss. Avoid the laser lanes. This ends the base campaign."
+    ],
+    "steps": [
+      [
+        [
+          "London",
+          "London"
+        ],
+        [
+          "Di aula kedua ambil pintu kiri ke lantai dua. Naik lagi, lewati sel ksatria dan tembus ruang makan. Turun ke shrine kedua.",
+          "In the second hall take the left door upstairs. Climb again, pass the knight’s cell and cross the dining room. Descend to shrine two."
+        ]
+      ],
+      [
+        [
+          "Menara",
+          "Tower"
+        ],
+        [
+          "Keluar lewat gerbang kiri, masuk gedung dan naik tangga spiral kanan. Lewat kiri di dekat dua ksatria menuju shrine ketiga.",
+          "Go through the left gate, enter the building and climb the right spiral stairs. Turn left near the two knights to reach shrine three."
+        ]
+      ],
+      [
+        [
+          "Laboratorium",
+          "Lab"
+        ],
+        [
+          "Belakangi shrine, turun tangga spiral kanan. Pecahkan tabung oranye satu per satu dan habisi isinya sebelum masuk lebih dalam.",
+          "Facing away from the shrine, descend the right spiral stairs. Break orange tanks one at a time and kill each occupant before advancing."
+        ]
+      ],
+      [
+        [
+          "Klon",
+          "Clones"
+        ],
+        [
+          "Maju pelan untuk memicu klon Kelley. Mundur ke lorong supaya mereka tidak mengepung. Habisi ketiganya, ambil kunci laboratorium dan buka pintu paling ujung.",
+          "Advance slowly to trigger the Kelley clones. Fall back to the passage to avoid being surrounded. Kill all three, collect the lab key and unlock the far door."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/story-joou/",
+    "video": "gW8_EDon_KI",
+    "pic": "./art/nioh/nioh-18.webp",
+    "maps": [
+      "./art/nioh/nioh-m18-1.webp",
+      "./art/nioh/nioh-m18-2.webp",
+      "./art/nioh/nioh-m18-3.webp"
+    ],
+    "walk": "2mDzkl6wqa8",
+    "cover": "./art/nioh/nioh-v18.webp",
+    "refs": [
+      "https://www.18183.com/gonglue/202212/4324815.html"
+    ],
+    "more": [
+      {
+        "tip": [
+          "Siapkan perlengkapan dan naikkan level sebelum kembali ke London. Cek pintu sel dekat ksatria untuk dialog opsional sebelum turun dari ruang makan.",
+          "Spend levels and equip gear before returning to London. Check the cell near the knight for optional dialogue before leaving the dining room."
+        ],
+        "pics": [
+          "./art/nioh/route-18-1.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Kalau berputar di tangga, cari dua ksatria yang saling berhadapan. Lewati mereka menuju shrine ketiga, lalu putar badan sebelum mencari tangga turun.",
+          "If you loop on the stairs, find the two knights facing each other. Pass them to shrine three, then turn around to find the downward stairs."
+        ],
+        "pics": [
+          "./art/nioh/route-18-2.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Jangan maju ke ujung ruangan sebelum tabung di jalur mundur aman. Kalau beberapa musuh keluar, tarik satu ke pintu sempit.",
+          "Don’t advance to the far side until your retreat past the tanks is safe. Pull enemies back through the narrow doorway."
+        ],
+        "pics": [
+          "./art/nioh/route-18-3.jpg",
+          "./art/nioh/route-18-4.jpg"
+        ]
+      },
+      {
+        "tip": [
+          "Habisi satu klon sampai tuntas dulu. Pakai serangan cepat untuk memutus animasi dan Living Weapon kalau dikepung. Cek jatuhan kunci sebelum menuju pintu.",
+          "Focus one clone down first. Interrupt with quick hits and use Living Weapon if cornered. Pick up the dropped key before leaving."
+        ],
+        "pics": [
+          "./art/nioh/route-18-5.jpg"
+        ]
+      }
+    ],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Yokai Country",
+    "boss": "Date Shigezane",
+    "tip": [
+      "Jangan balas setelah pedang pertama, lengan kelabang masih bisa menyapu. Geser ke samping saat lengan memanjang. Pukul singkat saat dia menariknya dan mundur dari putaran.",
+      "The centipede arm follows the sword. Sidestep the long reach, punish the retraction briefly and disengage before a spin."
+    ],
+    "steps": [
+      [
+        [
+          "Dua torii",
+          "Twin gates"
+        ],
+        [
+          "Cek kanan di percabangan pertama untuk Odachi. Lewati dua torii dan bunuh Rokurokubi di depan gerbang. Ikuti jalur ke shrine kedua.",
+          "Check the first right fork for an Odachi. Cross two torii and kill the long-necked Rokurokubi at the gate. Follow the path to shrine two."
+        ]
+      ],
+      [
+        [
+          "Kolam Kappa",
+          "Kappa pond"
+        ],
+        [
+          "Balik badan dari shrine dan ambil kiri lewat torii ke kolam. Robohkan pohon kanan untuk pintasan. Lewati penjaga di ujung kolam ke shrine ketiga.",
+          "Turn around at the shrine and go left through the torii to the pond. Fell the tree on the right for a shortcut. Pass the far guard to shrine three."
+        ]
+      ],
+      [
+        [
+          "Gua",
+          "Cave"
+        ],
+        [
+          "Pancing tiga musuh leher panjang satu per satu. Di tepi air kanan turunkan tangga, jalur sempit kiri kembali ke shrine kedua. Masuk gua bertanda torii. Lewati Namahage dan jembatan ke shrine empat.",
+          "Pull the three long-necked enemies separately. Lower the ladder on the right bank. The left path loops to shrine two. Enter the torii cave, then pass the Namahage and bridge to shrine four."
+        ]
+      ],
+      [
+        [
+          "Rumah di bukit",
+          "Hillside house"
+        ],
+        [
+          "Naik ke rumah dan tebas sekat kertas di belakang. Buka gerbang di bawah penembak. Di dekat prajurit bertombak, buka dinding bermata untuk memotong jalur tiga Namahage.",
+          "Go uphill into the house and cut the rear screens. Unlock the gate below the shooter. The wall with eyes by the spearman bypasses three Namahage."
+        ]
+      ],
+      [
+        [
+          "Gerbang terakhir",
+          "Last gate"
+        ],
+        [
+          "Panjat tangga setelah gua dan ikuti jalur atas. Turun melalui tangga berikutnya ke rumah. Di luar, buka gerbang kiri sebelum naik tangga kanan ke bos.",
+          "Climb after the cave and take the high path. Descend the next ladder into a house. Open the left gate outside before climbing right to the boss."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/ayakasi/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "AAMgWZT5eG0",
+    "cover": "./art/nioh/nioh-v19.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "The One-Eyed Dragon's Castle",
+    "boss": "Katakura Shigenaga · Date Masamune",
+    "tip": [
+      "Masamune cepat menutup jarak. Bergerak melingkar, hindari tusukan terakhir lalu pukul sekali. Saat genangan air muncul pindah sisi arena. Jangan memaksa grapple ketika senjata rohnya aktif.",
+      "Circle Masamune. Evade his last thrust and hit once. Change sides when water pools appear. Don’t force a grapple during Living Weapon."
+    ],
+    "steps": [
+      [
+        [
+          "Lereng es",
+          "Snow slope"
+        ],
+        [
+          "Turun di seberang gerbang. Lewati dua Namahage dan sisi kiri pondok. Turun kanan untuk membuka pintasan, hindari bola salju lalu naik melewati gerbang kecil ke shrine kedua.",
+          "Descend opposite the gate. Pass the two Namahage and keep left of the hut. Go down right for the shortcut, avoid snowballs and climb through the small gate to shrine two."
+        ]
+      ],
+      [
+        [
+          "Empat penembak",
+          "Four shooters"
+        ],
+        [
+          "Naik ke puncak rumah kiri setelah gerbang dan habisi penembak. Dari shrine ketiga balik kiri ke rumah kedua. Susuri tembok kiri ke rumah pojok untuk penembak ketiga. Turun dan seberangi penghubung ke menara terakhir.",
+          "Clear the left rooftop after the gate. From shrine three turn back left for the second house. Follow the left wall to the corner house for the third. Descend and cross the walkway to the final tower."
+        ]
+      ],
+      [
+        [
+          "Kunci naga",
+          "Dragon key"
+        ],
+        [
+          "Buka pintu di ujung penghubung sebelum turun tangga di tengahnya. Tunggu kapak Katakura menghantam tanah lalu balas. Ambil kunci gerbang dari dia.",
+          "Unlock the door at the end of the walkway before descending the middle ladder. Punish Katakura’s axe slams. Collect the gate key."
+        ]
+      ],
+      [
+        [
+          "Halaman",
+          "Courtyard"
+        ],
+        [
+          "Balik ke shrine ketiga, buka gerbang di sebelahnya. Lewati halaman dan periksa jalur setelah gerbang besar untuk pintasan. Kembali ke gerbang besar saat siap.",
+          "Unlock the gate by shrine three. Cross the courtyard and check beyond the large gate for a shortcut. Return to the large gate when ready."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/dokuganryu/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "Xzv0cyPh_NY",
+    "cover": "./art/nioh/nioh-v20.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Spirit Stone Huntress",
+    "boss": "Maria",
+    "tip": [
+      "Suara bilah sebelum dash berarti tebasan. Dash tiba-tiba tanpa bunyi bisa jadi grab, jadi geser dari garis serang. Saat pedang bercahaya, dodge menembus gelombang lalu ambil satu hit.",
+      "A blade sound before a dash signals a slash. A silent rush can be a grab, so get off her line. Once her sword glows, dodge through a wave and take one hit."
+    ],
+    "steps": [
+      [
+        [
+          "Persiapan",
+          "Preparation"
+        ],
+        [
+          "Misi ini langsung duel. Isi Elixir di shrine dan pasang Quick-Change kalau sudah punya. Tidak perlu mencari kunci atau kembali ke arena Masamune.",
+          "This is a duel. Restock at the shrine and equip Quick-Change if unlocked. There’s no key or return trip to Masamune’s arena."
+        ]
+      ],
+      [
+        [
+          "Pintu arena",
+          "Arena door"
+        ],
+        [
+          "Buka pintu dekat shrine. Menjauh dari dinding agar kamera tetap jelas. Coba satu ronde mempelajari beda bunyi tebasan dan terjangan tanpa suara.",
+          "Open the door by the shrine. Keep away from walls to keep the camera clear. Listen for the sword cue and watch for a silent rush."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/reisekiwoouonna/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "l33tqix298Q",
+    "cover": "./art/nioh/nioh-v21.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Siege of Osaka (Winter)",
+    "boss": "Sarutobi Sasuke",
+    "tip": [
+      "Jaga jarak sedang untuk memancing lompatan. Blok proyektil, hindari grab ke samping dan tunggu kedua kakinya mendarat sebelum membalas. Jangan mengejar saat dia melompat mundur.",
+      "Bait jumps at midrange. Block projectiles, sidestep grabs and punish after both feet land. Let him retreat rather than chasing."
+    ],
+    "steps": [
+      [
+        [
+          "Parit awal",
+          "First trench"
+        ],
+        [
+          "Bunyi gong menandai hujan panah. Berlindung di balik penutup, maju antar salvo dan masuk parit. Temui Katakura untuk dua peluru meriam besar.",
+          "A gong warns of incoming arrows. Move between volleys and enter the trench. Get two large cannonballs from Katakura."
+        ]
+      ],
+      [
+        [
+          "Meriam pertama",
+          "First cannon"
+        ],
+        [
+          "Naik lereng yang dijaga penembak meriam tangan. Tembakkan meriam untuk menghentikan panah sektor ini. Keluar dari parit lewat tanjakan kanan lalu turunkan tangga di ujung lapangan.",
+          "Climb past the hand cannon guard. Fire the cannon to stop local volleys. Exit up the right ramp and lower the ladder across the field."
+        ]
+      ],
+      [
+        [
+          "Meriam kedua",
+          "Second cannon"
+        ],
+        [
+          "Masuk parit kiri, naik lereng kiri dan menyeberang kanan ke parit lain. Ambil kiri ke shrine kedua. Keluar parit lalu belok kiri dan tembakkan meriam kedua.",
+          "Take the left trench, climb left and cross right into the next trench. Turn left to shrine two. Leave the trench and turn left for cannon two."
+        ]
+      ],
+      [
+        [
+          "Jalur atas",
+          "High route"
+        ],
+        [
+          "Turun ke parit kanan belakang meriam lalu panjat tangga di ujung. Tetap di atas, ambil kanan. Di ujung turun, cek kanan untuk pintasan dan kiri menuju lorong sempit ke shrine ketiga.",
+          "Drop into the far right trench and climb the end ladder. Stay high and go right. Drop at the end, check right for a shortcut and take the narrow left route to shrine three."
+        ]
+      ],
+      [
+        [
+          "Tangga tebing",
+          "Cliff ladder"
+        ],
+        [
+          "Di ujung belok kiri dan turun. Pondok kanan berisi Nurikabe. Turunkan tangga di tebing kiri dan cek suplai sebelum turun menuju Sasuke.",
+          "Turn left at the end and descend. The right hut has a Nurikabe. Lower the left cliff ladder and check supplies before descending to Sasuke."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/osakayuhunojin/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "O_V5dYnYDCg",
+    "cover": "./art/nioh/nioh-v22.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Scion of Virtue",
+    "boss": "Sanada Yukimura",
+    "tip": [
+      "Saat tombak berapi, pukulan biasa tidak mudah menghentikannya. Gunakan beda ketinggian altar untuk memancingnya turun. Serang sesaat setelah dia mendarat. Sisakan Ki untuk menghindari proyektil api.",
+      "His flaming spear resists interruption. Use the raised altar to bait him down. Strike on landing and save Ki for fire projectiles."
+    ],
+    "steps": [
+      [
+        [
+          "Tanjakan spiral",
+          "Spiral ramp"
+        ],
+        [
+          "Masuk ruangan kecil lalu naik jalur spiral. Habisi penjaga tombak. Berdoa di shrine kedua dan naik tangga kayu.",
+          "Enter the small room and climb the spiral. Defeat the spear guard. Pray at shrine two and climb the ladder."
+        ]
+      ],
+      [
+        [
+          "Peti kamp",
+          "Camp chest"
+        ],
+        [
+          "Ambil kanan jauh di dua area berturut-turut. Kalahkan penjaga dua pedang, katana dan kusarigama. Buka peti di kamp untuk kunci benteng sebelum masuk sumur.",
+          "Take the far right in two successive areas. Defeat the dual swords, katana and kusarigama guards. Loot the fort keys from the camp chest before dropping down the well."
+        ]
+      ],
+      [
+        [
+          "Sumur",
+          "Well"
+        ],
+        [
+          "Kalahkan Saizo di bawah dan buka pintasan ke shrine awal. Dari arena Saizo belok kanan. Lewati prajurit Odachi lalu naik ke luar. Buka gerbang kanan dengan kunci dan turunkan tangga.",
+          "Beat Saizo below and open the shortcut to the first shrine. Turn right from his arena. Pass the Odachi guard and climb outside. Unlock the right gate and lower the ladder."
+        ]
+      ],
+      [
+        [
+          "Tenda",
+          "Tents"
+        ],
+        [
+          "Lanjut lewat penjaga tonfa lalu Miyoshi Seikai menuju shrine ketiga. Tembus tenda dan kalahkan Unno Rokuro. Gerbang belakang menuju Yukimura.",
+          "Pass the tonfa user and Miyoshi Seikai to reach shrine three. Cross the tents and beat Unno Rokuro. The rear gate leads to Yukimura."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/giwotugumono/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "d92bU_yCeqI",
+    "cover": "./art/nioh/nioh-v23.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "The Sanada's Resolve",
+    "boss": "Sanada Yukimura",
+    "tip": [
+      "Jangan balas di tengah rentetan tombak. Putari serangan lurus, tunggu hit terakhir lalu serang dari samping. Saat dia terbang, simpan dodge sampai dia mulai menukik.",
+      "Circle straight spear attacks and wait for the last hit before punishing from the side. When he flies, save your dodge until the dive begins."
+    ],
+    "steps": [
+      [
+        [
+          "Gerbang bawah",
+          "Lower gate"
+        ],
+        [
+          "Turun ke lapangan. Kalahkan Nezu Jinpachi di depan gerbang, naik dan singkirkan Miyoshi Isa. Jangan ledakkan tong merah sebelum memakai meriam yang mau lu gunakan.",
+          "Descend into the field. Beat Nezu Jinpachi at the gate, climb and defeat Miyoshi Isa. Don’t blow up red barrels before using nearby cannons."
+        ]
+      ],
+      [
+        [
+          "Bukit",
+          "Hill"
+        ],
+        [
+          "Lorong kanan memutar ke meriam dan Kakei Juzo. Untuk lanjut langsung naik menuju Mochizuki Rokuro. Turunkan tangga tebing kiri. Tangga kanan menuju Yuri Kamanosuke. Naik lagi ke shrine kedua.",
+          "The right tunnel detours to a cannon and Kakei Juzo. Climb straight to Mochizuki Rokuro. Lower the left cliff ladder. The right ladder leads to Yuri Kamanosuke. Keep climbing to shrine two."
+        ]
+      ],
+      [
+        [
+          "Kunci benteng",
+          "Fort key"
+        ],
+        [
+          "Buka gerbang di atas shrine. Kalahkan Miyoshi Seikai dan ambil kunci di pondok kanan. Bila ingin menyingkirkan menara, gunakan meriam sebelum menghancurkannya.",
+          "Open the gate uphill. Beat Miyoshi Seikai and get the key from the right hut. Fire the cannon at the tower before destroying it."
+        ]
+      ],
+      [
+        [
+          "Pertahanan terakhir",
+          "Last defense"
+        ],
+        [
+          "Buka gerbang, lewati Anayama Kosuke, turun ke Kirigakure Saizo. Masuk pondok kiri belakang gerbang berikutnya untuk Unno Rokuro. Shrine ketiga ada di kiri sebelum duel.",
+          "Unlock the gate, pass Anayama Kosuke and descend to Kirigakure Saizo. Enter the rear left hut past the next gate for Unno Rokuro. Pray on the left before the duel."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/dlc-3-1/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "AOOZ5X3lWuA",
+    "cover": "./art/nioh/nioh-v24.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "Resentment Unleashed",
+    "boss": "Onmoraki",
+    "tip": [
+      "Serang dari belakang kaki. Begitu ekor terangkat, mundur jauh. Saat burung terbang, bidik tanduknya dengan senapan untuk menjatuhkannya atau bertahan sampai dia mendarat.",
+      "Attack behind the legs. Retreat when the tail rises. Shoot the horn in flight for a knockdown or defend until the bird lands."
+    ],
+    "steps": [
+      [
+        [
+          "Prajurit empat lengan",
+          "Four-armed warrior"
+        ],
+        [
+          "Kalahkan Magatsu Warrior, naik tangga lalu lewati pondok dan gerbang. Date Masamune dan Shigezane akan menemani lu.",
+          "Beat the Magatsu Warrior. Climb through the hut and gate to meet Masamune and Shigezane."
+        ]
+      ],
+      [
+        [
+          "Segel pertama",
+          "First seal"
+        ],
+        [
+          "Bergerak ke gerbang dan bersihkan seluruh gelombang. Masuk lumbung, buka pintasan kanan lalu ambil kiri untuk naik ke rumah besar.",
+          "Head for the gate and clear every wave. Enter the barn. Open the right shortcut and climb left to the manor."
+        ]
+      ],
+      [
+        [
+          "Taman",
+          "Garden"
+        ],
+        [
+          "Di rumah ambil kiri menuju taman. Masuk pondok kanan dan kalahkan penjaganya. Setelah keluar, berdoa di shrine kedua.",
+          "Go left inside the manor toward the garden. Enter the right hut and defeat its guards. Pray at shrine two outside."
+        ]
+      ],
+      [
+        [
+          "Jembatan",
+          "Bridge"
+        ],
+        [
+          "Turun tangga ke lapangan. Biarkan kedua teman menarik perhatian musuh berat, habisi penembak dulu. Setelah mereka pergi, seberangi jembatan dan buka gerbang.",
+          "Descend to the yard. Let your allies occupy heavy enemies while you pick off shooters. Cross the bridge and open the gate after they leave."
+        ]
+      ]
+    ],
+    "url": "https://jp.samurai-gamers.com/nioh/dlc-3-2/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "tcZAY6kd6-Y",
+    "cover": "./art/nioh/nioh-v25.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  },
+  {
+    "title": "The Last Samurai",
+    "boss": "Toyotomi Hideyori · Nine-Tailed Fox",
+    "tip": [
+      "Dekati dari sisi kaki depan setelah rubah melompat. Hindari berdiri di belakang ekor atau tepat di depan moncong. Saat api menutup lantai, pindah ke sisi kosong sebelum menyembuhkan diri.",
+      "Approach the front flank after a leap. Avoid the tails and the space directly in front of the muzzle. Move to clear ground before healing when flames spread."
+    ],
+    "steps": [
+      [
+        [
+          "Cabang Amrita",
+          "Amrita branches"
+        ],
+        [
+          "Dari awal balik dan turun ke tembok kiri untuk Kodama opsional. Untuk lanjut, panjat cabang kristal ke area Magatsu Warrior dan Namahage. Pancing bergantian.",
+          "Turn back and descend to the left wall for an optional Kodama. To progress, climb the crystal branches to the Magatsu Warriors and Namahage. Pull them separately."
+        ]
+      ],
+      [
+        [
+          "Atap runtuh",
+          "Broken roof"
+        ],
+        [
+          "Susuri kiri melewati reruntuhan dan roh rubah. Tembak prajurit senapan di jalur cabang sebelum naik. Turun lewat lubang atap. Hancurkan alat pemanggil musuh sebelum duel panjang.",
+          "Keep left past rubble and the fox spirit. Shoot the rifleman before climbing the next branch. Drop through the roof. Break enemy spawners before committing to fights."
+        ]
+      ],
+      [
+        [
+          "Otani dan Ishida",
+          "Otani and Ishida"
+        ],
+        [
+          "Naik melalui cabang ke jalan datar dan terus ke Otani. Hindari tusukan terakhir lalu balas. Buka pintasan shrine setelah menang. Naik satu lantai lagi ke Ishida, serang ekor setelah gelombang pedangnya lewat.",
+          "Climb the branch to the walkway and continue to Otani. Punish the final thrust and open the shrine shortcut afterward. Climb another floor to Ishida and hit his tail after the sword waves."
+        ]
+      ],
+      [
+        [
+          "Hideyori",
+          "Hideyori"
+        ],
+        [
+          "Naik ke ruangan Hideyori. Hindari rentetan tebasan dan serang hanya setelah kombo berhenti. Sesudah duel dia ikut membantu. Cek balik tangga kanan untuk Kodama sebelum lanjut.",
+          "Climb to Hideyori. Evade his slashes and punish only the combo ending. He joins you afterward. Check behind the right stairs for a Kodama before moving on."
+        ]
+      ],
+      [
+        [
+          "Lantai akhir",
+          "Final floor"
+        ],
+        [
+          "Biarkan Hideyori menahan musuh kuat sambil lu menghabisi penembak dan Yoki satu per satu. Isi Elixir, siapkan pelindung api dan simpan Living Weapon untuk rubah.",
+          "Let Hideyori occupy heavy enemies while you clear shooters and Yoki separately. Restock, ready fire protection and save Living Weapon for the fox."
+        ]
+      ]
+    ],
+    "url": "https://www.fuzionbyte.com/nioh-bloodsheds-end-dlc-trophy-guide/",
+    "video": "",
+    "pic": "",
+    "maps": [],
+    "walk": "m6vus8Z-Dg8",
+    "cover": "./art/nioh/nioh-v26.webp",
+    "refs": [],
+    "more": [],
+    "combat": [],
+    "spots": [],
+    "times": []
+  }
+]

@@ -247,7 +247,7 @@ test("Confidant, dialog, romansa, peta dan Strength", async ({ page }) => {
 })
 test("Semua ilustrasi lokal berhasil dimuat", async ({ page }) => {
   const paths = [
-    ...readFileSync("src/assets.ts", "utf8").matchAll(
+    ...readFileSync("src/features/reader/assets.ts", "utf8").matchAll(
       /\.\/art\/[\w-]+\.(?:jpg|png|webp)/g,
     ),
   ].map((m) => m[0])

@@ -10,7 +10,7 @@ test("Bilingual sections, checklists and images line up", () => {
     dangan: 18,
     zero: 8,
   }
-  const places = JSON.parse(readFileSync("src/places.json", "utf8"))
+  const places = JSON.parse(readFileSync("src/features/reader/places.json", "utf8"))
   for (const [key, groups] of Object.entries(files)) {
     const read = (dir: string) =>
       readFileSync("src/data/" + dir + key + ".txt", "utf8")

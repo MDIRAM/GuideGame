@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "test": "playwright test",
+    "screenshots": "node scripts/screenshots.mjs",
     "dev": "vite",
     "start": "node scripts/start.mjs",
     "build": "tsc --noEmit && vite build && node scripts/cache.mjs",

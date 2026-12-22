@@ -1,13 +1,19 @@
 import { readdirSync, writeFileSync } from "node:fs"
+function staticFiles(dir) {
+  return readdirSync("dist/" + dir, { withFileTypes: true }).flatMap(
+    (entry) => {
+      const name = dir + "/" + entry.name
+      return entry.isDirectory() ? staticFiles(name) : ["./" + name]
+    },
+  )
+}
 const files = [
   "./",
   "./mark.svg",
   "./icon-192.png",
   "./icon-512.png",
   "./app.webmanifest",
-  ...["art", "assets"].flatMap((dir) =>
-    readdirSync("dist/" + dir).map((name) => "./" + dir + "/" + name),
-  ),
+  ...["art", "assets"].flatMap(staticFiles),
 ]
 writeFileSync(
   "dist/sw.js",

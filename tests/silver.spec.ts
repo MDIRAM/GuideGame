@@ -10,7 +10,7 @@ import {
   tiers,
   motiveNotes,
   notes,
-} from "../src/silver"
+} from "../src/features/silver-palace/silver"
 
 test("Silver Palace 1.0 · data karakter, tim, art dan jumlah material lengkap", () => {
   expect(all).toHaveLength(20)

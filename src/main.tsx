@@ -1,11 +1,14 @@
+import nioSide from "./features/nioh/side.json"
+import { Nioh, NiohCard, banner as nioBanner } from "./features/nioh/Nioh"
+import nioMissions from "./features/nioh/nioh.json"
 import { Sparkles } from "lucide-react"
-import { Silver, SilverCard } from "./SilverGuide"
+import { Silver, SilverCard } from "./features/silver-palace/SilverGuide"
 import {
   all as palaceCast,
   base as palaceURL,
   chars as palaceChars,
-} from "./silver"
-import { Places, routeImages } from "./places"
+} from "./features/silver-palace/silver"
+import { Places, routeImages } from "./features/reader/places"
 import {
   useState,
   useEffect,
@@ -68,8 +71,8 @@ import {
 import "@fontsource-variable/inter/index.css"
 import "@fontsource-variable/plus-jakarta-sans/index.css"
 import "./style.css"
-import "./reader.css"
-import "./library.css"
+import "./features/reader/reader.css"
+import "./features/library/library.css"
 import {
   shelf,
   editionAt,
@@ -80,10 +83,10 @@ import {
   type Language,
   type Edition,
 } from "./library"
-import { Toolbox, Warning, Note } from "./tools"
-import covers from "./picks.json"
-import { GuestPanel, More, Extra, Feedback } from "./more"
-import { Day, Directory, Portrait, pretty } from "./calendar"
+import { Toolbox, Warning, Note } from "./features/reader/tools"
+import covers from "./features/library/picks.json"
+import { GuestPanel, More, Extra, Feedback } from "./features/library/more"
+import { Day, Directory, Portrait, pretty } from "./features/reader/calendar"
 
 import {
   State,
@@ -425,7 +428,15 @@ function Library({ page }: { page: string }) {
     norm(
       "Silver Palace Gacha " + palaceCast.map((x) => x.name).join(" "),
     ).includes(norm(q))
+  const nio =
+    (!saved || data.saved.includes("nioh")) &&
+    (!filter || filter === "Action RPG") &&
+    norm(
+      "Nioh 1 Action RPG " +
+        nioMissions.map((x) => x.title + " " + x.boss).join(" "),
+    ).includes(norm(q))
   const hasExtra =
+    nio ||
     silver ||
     catalogs[data.lang].extras.some(
       (x) =>
@@ -466,6 +477,7 @@ function Library({ page }: { page: string }) {
               >
                 <option value="">{en ? "All genres" : "Semua Genre"}</option>
                 <option>Gacha</option>
+                <option>Action RPG</option>
                 {games.map((g) => (
                   <option key={g.id}>{g.genre}</option>
                 ))}
@@ -553,6 +565,7 @@ function Library({ page }: { page: string }) {
           </div>
         )}
       </section>
+      {nio && <NiohCard />}
       {silver && <SilverCard />}
       <More q={q} saved={saved} genre={filter} />
     </main>
@@ -576,6 +589,40 @@ function findResults(q: string, lang: Language) {
   const { games, social, searchDay } = catalogs[lang]
   const term = norm(q)
   if (term) {
+    if (norm("Nioh Kodama").includes(term))
+      output.push({
+        g: games[0],
+        title: "Nioh · Kodama",
+        url: "#/nioh/kodama",
+        sub: en ? "150 locations · Base game" : "150 lokasi · Game dasar",
+        priority: 1,
+      })
+    if (norm("Nioh Build Spear Katana Odachi Tonfa").includes(term))
+      output.push({
+        g: games[0],
+        title: "Nioh · Build",
+        url: "#/nioh/build",
+        sub: en ? "Starter builds" : "Build pemula",
+        priority: 1,
+      })
+    for (const [j, t] of nioSide.entries())
+      if (norm(t.title).includes(term))
+        output.push({
+          g: games[0],
+          title: t.title,
+          url: "#/nioh/side/" + (j + 1),
+          sub: en ? "Nioh · Side mission" : "Nioh · Misi sampingan",
+          priority: 2,
+        })
+    for (const [j, t] of nioMissions.entries())
+      if (norm("Nioh " + t.title + " " + t.boss).includes(term))
+        output.push({
+          g: games[0],
+          title: t.title,
+          url: "#/nioh/" + (j + 1),
+          sub: "Nioh · " + t.boss,
+          priority: 1,
+        })
     if (norm("Silver Palace Gacha").includes(term))
       output.push({
         g: games[0],
@@ -823,12 +870,14 @@ function Finder({ close }: { close: () => void }) {
             <img
               alt=""
               src={
-                url.startsWith(palaceURL)
-                  ? palaceChars[url.split("/")[3]]?.pic ||
-                    palaceChars.cinderella.art
-                  : url.startsWith("#/extra/")
-                    ? covers[url.split("/")[2] as keyof typeof covers]
-                    : editionAt(g, Number(url.split("/")[2]) || 0).cover
+                url.startsWith("#/nioh/")
+                  ? nioBanner
+                  : url.startsWith(palaceURL)
+                    ? palaceChars[url.split("/")[3]]?.pic ||
+                      palaceChars.cinderella.art
+                    : url.startsWith("#/extra/")
+                      ? covers[url.split("/")[2] as keyof typeof covers]
+                      : editionAt(g, Number(url.split("/")[2]) || 0).cover
               }
             />
             <span>
@@ -1884,13 +1933,15 @@ function App() {
   const catalog = catalogs[data.lang]
   const g = catalog.games.find((g) => g.id === id)
   const page =
-    id === "gacha"
-      ? "gacha"
-      : g
-        ? "panduan"
-        : ["tersimpan", "panduan"].includes(id)
-          ? id
-          : ""
+    id === "nioh"
+      ? "panduan"
+      : id === "gacha"
+        ? "gacha"
+        : g
+          ? "panduan"
+          : ["tersimpan", "panduan"].includes(id)
+            ? id
+            : ""
   const legacy = g?.id === "royal" && ["12", "13", "14"].includes(index)
   const mapped =
     index === "13"
@@ -1970,25 +2021,27 @@ function App() {
   const en = data.lang === "en"
   useLayoutEffect(() => {
     document.title =
-      (id === "gacha"
-        ? [palaceCast.find((c) => c.id === step)?.name, "Silver Palace"]
-            .filter(Boolean)
-            .join(" · ")
-        : id === "extra"
-          ? catalog.extras.find((b) => b.key === index)?.title || "Guiding"
-          : g
-            ? editionAt(g, c).title + " · " + g.chapters[c].name
-            : page === "tersimpan"
-              ? en
-                ? "Saved"
-                : "Tersimpan"
-              : page
+      (id === "nioh"
+        ? "Nioh"
+        : id === "gacha"
+          ? [palaceCast.find((c) => c.id === step)?.name, "Silver Palace"]
+              .filter(Boolean)
+              .join(" · ")
+          : id === "extra"
+            ? catalog.extras.find((b) => b.key === index)?.title || "Guiding"
+            : g
+              ? editionAt(g, c).title + " · " + g.chapters[c].name
+              : page === "tersimpan"
                 ? en
-                  ? "All guides"
-                  : "Semua Panduan"
-                : en
-                  ? "Game guides"
-                  : "Panduan Game") + " — Guiding"
+                  ? "Saved"
+                  : "Tersimpan"
+                : page
+                  ? en
+                    ? "All guides"
+                    : "Semua Panduan"
+                  : en
+                    ? "Game guides"
+                    : "Panduan Game") + " — Guiding"
   }, [hash, en])
   useLayoutEffect(() => {
     const el = document.getElementById(
@@ -2024,7 +2077,9 @@ function App() {
             ↶ {en ? "Quick back" : "Kembali cepat"}
           </a>
         )}
-        {id === "gacha" ? (
+        {id === "nioh" ? (
+          <Nioh key={hash} index={index} focus={step} />
+        ) : id === "gacha" ? (
           <Silver view={step || ""} tab={hash.split("/")[4] || "build"} />
         ) : id === "extra" ? (
           <Extra id={index} />
